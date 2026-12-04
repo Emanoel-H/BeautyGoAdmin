@@ -98,7 +98,7 @@ begin
   Profissional.Nome              := trim(edtNome.Text);
   Profissional.Bio               := trim(mmBio.Text);
   Profissional.Email             := trim(edtEmail.Text);
-  Profissional.Telefone          := trim(edtTelefone.Text);
+  Profissional.Telefone          := TRegEx.Replace(trim(edtTelefone.Text), '/D', '');
   Profissional.Senha             := trim(edtSenha.Text);
   Profissional.RaioAtendimentoKm := nbRaioAtendimento.ValueFloat;
   Profissional.Endereco          := trim(edtEndereco.Text);
