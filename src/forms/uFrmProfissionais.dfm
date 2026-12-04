@@ -281,7 +281,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 6
-      OnChange = edtTelefoneChange
       ExplicitWidth = 425
     end
     object btnLocalizar: TButton
@@ -312,7 +311,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 8
-      OnChange = edtTelefoneChange
       ExplicitWidth = 121
     end
     object edtLongitude: TEdit
@@ -332,7 +330,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 9
-      OnChange = edtTelefoneChange
       ExplicitWidth = 121
     end
     object nbRaioAtendimento: TNumberBox
