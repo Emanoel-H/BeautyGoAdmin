@@ -54,6 +54,7 @@ type
     procedure btnPesquisarClick(Sender: TObject);
     procedure btnLocalizarClick(Sender: TObject);
     procedure btnServicosClick(Sender: TObject);
+    procedure edtTelefoneExit(Sender: TObject);
   private
     { Private declarations }
     Profissional: TProfissional;
@@ -190,10 +191,9 @@ begin
     edtSenha.PasswordChar := '*';
 end;
 
-procedure TfrmProfissionaisRegistrar.edtTelefoneChange(Sender: TObject);
+procedure TfrmProfissionaisRegistrar.edtTelefoneExit(Sender: TObject);
 begin
-  if Length(edtTelefone.Text) >= 10 then
-    edtTelefone.Text := FormatarTelefone(edtTelefone.Text);
+  edtTelefone.Text := FormatarTelefone(edtTelefone.Text);
 end;
 
 procedure TfrmProfissionaisRegistrar.estadoEdicao;

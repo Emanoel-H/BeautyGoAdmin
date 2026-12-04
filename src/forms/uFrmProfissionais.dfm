@@ -179,7 +179,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 335
+      Width = 329
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -191,21 +191,21 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 329
+      ExplicitWidth = 323
     end
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 333
+      Width = 327
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 1
-      ExplicitWidth = 327
+      ExplicitWidth = 321
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 335
+      Width = 329
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -217,12 +217,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 2
-      ExplicitWidth = 329
+      ExplicitWidth = 323
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 114
+      Width = 108
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -235,12 +235,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 3
-      ExplicitWidth = 108
+      ExplicitWidth = 102
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 133
+      Width = 127
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -253,8 +253,8 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 4
-      OnChange = edtTelefoneChange
-      ExplicitWidth = 127
+      OnExit = edtTelefoneExit
+      ExplicitWidth = 121
     end
     object cbxMostrarSenha: TCheckBox
       Left = 152
@@ -268,7 +268,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 326
-      Width = 437
+      Width = 431
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -282,10 +282,10 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       TabOrder = 6
       OnChange = edtTelefoneChange
-      ExplicitWidth = 431
+      ExplicitWidth = 425
     end
     object btnLocalizar: TButton
-      Left = 463
+      Left = 457
       Top = 326
       Width = 65
       Height = 24
@@ -293,12 +293,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Caption = 'Localizar'
       TabOrder = 7
       OnClick = btnLocalizarClick
-      ExplicitLeft = 457
+      ExplicitLeft = 451
     end
     object edtLatitude: TEdit
       Left = 14
       Top = 377
-      Width = 133
+      Width = 127
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -313,12 +313,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ReadOnly = True
       TabOrder = 8
       OnChange = edtTelefoneChange
-      ExplicitWidth = 127
+      ExplicitWidth = 121
     end
     object edtLongitude: TEdit
       Left = 182
       Top = 377
-      Width = 133
+      Width = 127
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -333,16 +333,16 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ReadOnly = True
       TabOrder = 9
       OnChange = edtTelefoneChange
-      ExplicitWidth = 127
+      ExplicitWidth = 121
     end
     object nbRaioAtendimento: TNumberBox
       Left = 14
       Top = 426
-      Width = 115
+      Width = 109
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 10
-      ExplicitWidth = 109
+      ExplicitWidth = 103
     end
   end
   object tbCategorias: TToolBar
