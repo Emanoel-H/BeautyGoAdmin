@@ -97,9 +97,9 @@ begin
         JSON.Free;
       end;
     except
-      on E: Exception do
+      on E: ENetHttpClientException do
       begin
-        raise Exception.Create(PChar('Erro ao buscar endereço: ' + E.Message));
+        raise Exception.Create(PChar('Não foi possível acessar o serviço de localização: ' + E.Message));
       end;
     end;
   finally
