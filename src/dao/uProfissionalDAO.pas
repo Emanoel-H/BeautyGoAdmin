@@ -291,7 +291,7 @@ begin
     fSet.ParamByName('endereco').AsString := AEntidade.Endereco;
     fSet.Open;
 
-    Result := fSet.FieldByName('id').AsInteger;
+    Result := fSet.FieldByName('id').AsLargeInt;
   finally
     fSet.Close;
     fSet.Free;
