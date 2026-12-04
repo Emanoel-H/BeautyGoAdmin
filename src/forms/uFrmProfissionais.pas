@@ -241,7 +241,7 @@ function TfrmProfissionaisRegistrar.FormatarTelefone(sTelefone: string): string;
 var
   sPattern: string;
 begin
-  sPattern := IfThen(sTelefone.Length = 11, '(\d{2})(\d{5})(\d{4})', '(\d{2})(\d{4})(\d{4})');
+  sPattern  := IfThen(sTelefone.Length = 11, '(\d{2})(\d{5})(\d{4})', '(\d{2})(\d{4})(\d{4})');
 
   Result := TRegEx.Replace(sTelefone, sPattern, '($1) $2-$3');
 end;
@@ -319,7 +319,7 @@ begin
 
   edtNome.Text                 := Profissional.Nome;
   edtEmail.Text                := Profissional.Email;
-  edtTelefone.Text             := Profissional.Telefone;
+  edtTelefone.Text             := FormatarTelefone(Profissional.Telefone);
   mmBio.Text                   := Profissional.Bio;
   edtLongitude.Text            := FloatToStr(Profissional.Longitude).Replace('.', FormatSettings.DecimalSeparator);
   edtLatitude.Text             := FloatToStr(Profissional.Latitude).Replace('.', FormatSettings.DecimalSeparator);
