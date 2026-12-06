@@ -67,9 +67,6 @@ var
 
 implementation
 
-uses
-  uFrmCategorias;
-
 {$R *.dfm}
 
 procedure TfrmServicosPesquisar.btnAtualizarClick(Sender: TObject);
