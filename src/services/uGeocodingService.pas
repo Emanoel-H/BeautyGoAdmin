@@ -44,7 +44,7 @@ begin
 
       JSON := TJSONObject.ParseJSONValue(Response.ContentAsString()) as TJSONArray;
       try
-        if (JSON = nil) and (JSON.Count = 0) then
+        if (JSON = nil) or (JSON.Count = 0) then
           raise Exception.Create('Endereço não encontrado. Tente ser mais específico.');
 
         Result.Latitude  := StrToFloat(JSON.Items[0].GetValue<string>('lat'), TFormatSettings.Invariant);
