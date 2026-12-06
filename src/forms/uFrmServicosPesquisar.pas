@@ -91,6 +91,7 @@ begin
   try
     Service.Salvar(ServicoOferecido);
     estadoInicial;
+    limparCampos;
     btnPesquisar.Click;
   except
     on E: Exception do
