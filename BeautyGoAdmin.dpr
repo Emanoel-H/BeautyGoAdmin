@@ -20,7 +20,8 @@ uses
   uFrmProfissionaisPesquisar in 'src\forms\uFrmProfissionaisPesquisar.pas' {frmProfissionaisPesquisar},
   uFrmServicosPesquisar in 'src\forms\uFrmServicosPesquisar.pas' {frmServicosPesquisar},
   uGeocodingService in 'src\services\uGeocodingService.pas',
-  uCliente in 'src\model\uCliente.pas';
+  uCliente in 'src\model\uCliente.pas',
+  uClienteDAO in 'src\dao\uClienteDAO.pas';
 
 {$R *.res}
 
