@@ -10,7 +10,7 @@ uses
 type
   TClienteDAO = class(TInterfacedObject, IRepositorio.Repositorio<TCliente>)
     private
-
+      FConexao: TFDConnection;
     public
       function Inserir(AEntidade: TCliente): int64;
       procedure Atualizar(AEntidade: TCliente);
