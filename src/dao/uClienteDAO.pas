@@ -38,7 +38,7 @@ end;
 
 constructor TClienteDAO.Create(AConexao: TFDConnection);
 begin
-
+  FConexao := AConexao;
 end;
 
 procedure TClienteDAO.Deletar(AEntidade: TCliente);
