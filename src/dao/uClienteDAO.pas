@@ -12,6 +12,8 @@ type
     private
       FConexao: TFDConnection;
     public
+      constructor Create(AConexao: TFDConnection);
+
       function Inserir(AEntidade: TCliente): int64;
       procedure Atualizar(AEntidade: TCliente);
       procedure Deletar(AEntidade: TCliente);
@@ -30,6 +32,11 @@ begin
 end;
 
 function TClienteDAO.BuscarPorCodigo(ACodigo: string): TCliente;
+begin
+
+end;
+
+constructor TClienteDAO.Create(AConexao: TFDConnection);
 begin
 
 end;
