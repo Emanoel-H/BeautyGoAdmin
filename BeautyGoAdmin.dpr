@@ -19,7 +19,8 @@ uses
   uFrmProfissionais in 'src\forms\uFrmProfissionais.pas' {frmProfissionaisRegistrar},
   uFrmProfissionaisPesquisar in 'src\forms\uFrmProfissionaisPesquisar.pas' {frmProfissionaisPesquisar},
   uFrmServicosPesquisar in 'src\forms\uFrmServicosPesquisar.pas' {frmServicosPesquisar},
-  uGeocodingService in 'src\services\uGeocodingService.pas';
+  uGeocodingService in 'src\services\uGeocodingService.pas',
+  uCliente in 'src\model\uCliente.pas';
 
 {$R *.res}
 
