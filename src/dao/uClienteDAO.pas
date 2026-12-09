@@ -27,8 +27,45 @@ implementation
 { TClienteDAO }
 
 procedure TClienteDAO.Atualizar(AEntidade: TCliente);
+var
+  sSQL: string;
+  fSet: TFDQuery;
 begin
+  fSet := TFDQuery.Create(nil);
+  try
+    fSet.Connection := FConexao;
 
+    sSQL := 'UPDATE clientes SET                                '+
+            'nome = :nome,                                      '+
+            'email = :email,                                    '+
+            'telefone = :telefone,                              '+
+            'localizacao = ST_MakePoint(:lng, :lat)::geography, '+
+            'endereco = :endereco                               '+
+
+            IfThen(AEntidade.Senha <> '',
+            ', senha = crypt(:senha, gen_salt(''bf'')) ', '')+
+
+            'WHERE id = :id                                     ';
+
+    fSet.Close;
+    fSet.SQL.Clear;
+    fSet.SQL.Text := sSQL;
+    fSet.ParamByName('nome').AsString     := AEntidade.Nome;
+    fSet.ParamByName('email').AsString    := AEntidade.Email;
+    fSet.ParamByName('telefone').AsString := AEntidade.Telefone;
+
+    if AEntidade.Senha <> '' then
+      fSet.ParamByName('senha').AsString  := AEntidade.Senha;
+
+    fSet.ParamByName('lng').AsFloat       := AEntidade.Longitude;
+    fSet.ParamByName('lat').AsFloat       := AEntidade.Latitude;
+    fSet.ParamByName('endereco').AsString := AEntidade.Endereco;
+    fSet.ParamByName('id').AsInteger      := AEntidade.Id;
+    fSet.ExecSQL;
+  finally
+    fSet.Close;
+    fSet.Free;
+  end;
 end;
 
 function TClienteDAO.BuscarPorCodigo(ACodigo: string): TCliente;
