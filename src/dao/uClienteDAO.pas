@@ -144,8 +144,28 @@ begin
 end;
 
 function TClienteDAO.Existe(AEntidade: TCliente): boolean;
+var
+  sSQL: string;
+  fGet: TFDQuery;
 begin
+  fGet := TFDQuery.Create(nil);
+  try
+    fGet.Connection := FConexao;
 
+    sSQL :=
+    'SELECT id FROM pedidos WHERE cliente_id = :cliente_id ';
+
+    fGet.Close;
+    fGet.SQL.Clear;
+    fGet.SQL.Text := sSQL;
+    fGet.ParamByName('cliente_id').AsInteger := AEntidade.Id;
+    fGet.Open;
+
+    Result := not (fGet.IsEmpty);
+  finally
+    fGet.Close;
+    fGet.Free;
+  end;
 end;
 
 function TClienteDAO.Inserir(AEntidade: TCliente): int64;
