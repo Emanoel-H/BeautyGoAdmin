@@ -143,6 +143,7 @@
         <DCCReference Include="src\services\uGeocodingService.pas"/>
         <DCCReference Include="src\model\uCliente.pas"/>
         <DCCReference Include="src\dao\uClienteDAO.pas"/>
+        <DCCReference Include="src\services\uClienteService.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

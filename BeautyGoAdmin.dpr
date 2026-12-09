@@ -21,7 +21,8 @@ uses
   uFrmServicosPesquisar in 'src\forms\uFrmServicosPesquisar.pas' {frmServicosPesquisar},
   uGeocodingService in 'src\services\uGeocodingService.pas',
   uCliente in 'src\model\uCliente.pas',
-  uClienteDAO in 'src\dao\uClienteDAO.pas';
+  uClienteDAO in 'src\dao\uClienteDAO.pas',
+  uClienteService in 'src\services\uClienteService.pas';
 
 {$R *.res}
 
