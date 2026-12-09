@@ -16,9 +16,9 @@ type
       constructor Create(AConexao: TFDConnection);
       destructor Destroy; override;
 
-      function Salvar(AProfissional: TCliente): Int64;
-      procedure Excluir(AProfissional: TCliente);
-      function Listar(AProfissional: TCliente): TFDQuery;
+      function Salvar(ACliente: TCliente): Int64;
+      procedure Excluir(ACliente: TCliente);
+      function Listar(ACliente: TCliente): TFDQuery;
   end;
 implementation
 
@@ -35,17 +35,20 @@ begin
   inherited;
 end;
 
-procedure TClienteService.Excluir(AProfissional: TCliente);
+procedure TClienteService.Excluir(ACliente: TCliente);
+begin
+  if FDAO.Existe(ACliente) then
+    raise Exception.Create('Este cliente possui pedidos vinculados e não pode ser excluído.');
+
+  FDAO.Deletar(ACliente);
+end;
+
+function TClienteService.Listar(ACliente: TCliente): TFDQuery;
 begin
 
 end;
 
-function TClienteService.Listar(AProfissional: TCliente): TFDQuery;
-begin
-
-end;
-
-function TClienteService.Salvar(AProfissional: TCliente): Int64;
+function TClienteService.Salvar(ACliente: TCliente): Int64;
 begin
 
 end;
