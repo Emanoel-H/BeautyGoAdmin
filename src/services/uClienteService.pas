@@ -26,7 +26,7 @@ implementation
 
 constructor TClienteService.Create(AConexao: TFDConnection);
 begin
-
+  FDAO := TClienteDAO.Create(AConexao);
 end;
 
 destructor TClienteService.Destroy;
