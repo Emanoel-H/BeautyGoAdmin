@@ -169,8 +169,37 @@ begin
 end;
 
 function TClienteDAO.Inserir(AEntidade: TCliente): int64;
+var
+  sSQL: string;
+  fSet: TFDQuery;
 begin
+  fSet := TFDQuery.Create(nil);
+  try
+    fSet.Connection := FConexao;
 
+    sSQL := 'INSERT INTO profissionais                                                       '+
+            '(nome, email, telefone, senha, localizacao, endereco)              '+
+            'VALUES(:nome,  :email, :telefone, crypt(:senha, gen_salt(''bf'')), '+
+            'ST_MakePoint(:lng, :lat)::geography, :endereco)                    '+
+            'RETURNING id;                                                      ';
+
+    fSet.Close;
+    fSet.SQL.Clear;
+    fSet.SQL.Text := sSQL;
+    fSet.ParamByName('nome').AsString     := AEntidade.Nome;
+    fSet.ParamByName('email').AsString    := AEntidade.Email;
+    fSet.ParamByName('telefone').AsString := AEntidade.Telefone;
+    fSet.ParamByName('senha').AsString    := AEntidade.Senha;
+    fSet.ParamByName('lng').AsFloat       := AEntidade.Longitude;
+    fSet.ParamByName('lat').AsFloat       := AEntidade.Latitude;
+    fSet.ParamByName('endereco').AsString := AEntidade.Endereco;
+    fSet.Open;
+
+    Result := fSet.FieldByName('id').AsLargeInt;
+  finally
+    fSet.Close;
+    fSet.Free;
+  end;
 end;
 
 function TClienteDAO.Listar(AEntidade: TCliente): TFDQuery;
