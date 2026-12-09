@@ -203,8 +203,59 @@ begin
 end;
 
 function TClienteDAO.Listar(AEntidade: TCliente): TFDQuery;
+var
+  sSQL: string;
+  fGet: TFDQuery;
 begin
+  fGet := TFDQuery.Create(nil);
+    try
+      fGet.Connection := FConexao;
 
+      sSQL := 'SELECT                                   '+
+              'id,                                      '+
+              'code as codigo,                          '+
+              'nome,                                    '+
+              'email,                                   '+
+              'telefone,                                '+
+              'ST_Y(localizacao::geometry) AS latitude, '+
+              'ST_X(localizacao::geometry) AS longitude '+
+              'FROM clientes                            '+
+              'WHERE 1=1                                ';
+
+      if (AEntidade.Codigo <> '') then
+        sSQL := sSQL + 'AND code = :codigo ';
+
+      if (AEntidade.Nome <> '') then
+        sSQL := sSQL + 'AND nome ILIKE :nome ';
+
+      if (AEntidade.Email <> '') then
+        sSQL := sSQL + 'AND email ILIKE :email ';
+
+      if (AEntidade.Telefone <> '') then
+        sSQL := sSQL + 'AND telefone ILIKE :telefone ';
+
+      sSQL := sSQL + 'ORDER BY nome DESC';
+
+      fGet.Close;
+      fGet.SQL.Clear;
+      fGet.SQL.Text := sSQL;
+
+      if (AEntidade.Nome <> '') then
+        fGet.ParamByName('nome').AsString   := '%' + AEntidade.Nome + '%';
+
+      if (AEntidade.Codigo <> '') then
+        fGet.ParamByName('codigo').AsString := AEntidade.Codigo;
+
+      if (AEntidade.Email <> '') then
+        fGet.ParamByName('email').AsString := AEntidade.Email;
+
+      if (AEntidade.Telefone <> '') then
+        fGet.ParamByName('telefone').AsString := TRegEx.Replace(AEntidade.Telefone, '\D', '');
+
+      fGet.Open;
+    finally
+      Result := fGet;
+    end;
 end;
 
 end.
