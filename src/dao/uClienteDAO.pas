@@ -69,8 +69,51 @@ begin
 end;
 
 function TClienteDAO.BuscarPorCodigo(ACodigo: string): TCliente;
+var
+  sSQL: string;
+  fGet: TFDQuery;
+  Cliente: TCliente;
 begin
+  fGet := TFDQuery.Create(nil);
+  try
+    fGet.Connection := FConexao;
 
+    sSQL := 'SELECT                                   '+
+            'id,                                      '+
+            'code as codigo,                          '+
+            'nome,                                    '+
+            'email,                                   '+
+            'senha,                                   '+
+            'telefone,                                '+
+            'ST_Y(localizacao::geometry) AS latitude, '+
+            'ST_X(localizacao::geometry) AS longitude '+
+            'FROM clientes                            '+
+            'WHERE code = :codigo                     ';
+
+    fGet.Close;
+    fGet.SQL.Clear;
+    fGet.SQL.Text := sSQL;
+    fGet.ParamByName('codigo').AsString := ACodigo;
+    fGet.Open;
+
+    if not fGet.IsEmpty then
+    begin
+      Cliente                   := TCliente.Create;
+      Cliente.Id                := fGet.FieldByName('id').AsInteger;
+      Cliente.Nome              := fGet.FieldByName('nome').AsString;
+      Cliente.Codigo            := fGet.FieldByName('codigo').AsString;
+      Cliente.Email             := fGet.FieldByName('email').AsString;
+      Cliente.Telefone          := fGet.FieldByName('telefone').AsString;
+      Cliente.Latitude          := fGet.FieldByName('latitude').AsFloat;
+      Cliente.Longitude         := fGet.FieldByName('longitude').AsFloat;
+
+      Result := Cliente;
+    end;
+
+  finally
+    fGet.Close;
+    fGet.Free;
+  end;
 end;
 
 constructor TClienteDAO.Create(AConexao: TFDConnection);
