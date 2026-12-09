@@ -122,8 +122,25 @@ begin
 end;
 
 procedure TClienteDAO.Deletar(AEntidade: TCliente);
+var
+  sSQL: string;
+  fSet: TFDQuery;
 begin
+  fSet := TFDQuery.Create(nil);
+  try
+    fSet.Connection := FConexao;
 
+    sSQL := 'DELETE FROM clientes WHERE id = :id ';
+
+    fSet.Close;
+    fSet.SQL.Clear;
+    fSet.SQL.Text := sSQL;
+    fSet.ParamByName('id').AsInteger := AEntidade.Id;
+    fSet.ExecSQL;
+  finally
+    fSet.Close;
+    fSet.Free;
+  end;
 end;
 
 function TClienteDAO.Existe(AEntidade: TCliente): boolean;
