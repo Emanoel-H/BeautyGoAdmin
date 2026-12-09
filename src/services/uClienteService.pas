@@ -10,7 +10,8 @@ type
   TClienteService = class
 
     private
-
+      FDAO: Repositorio<TCliente>;
+      ClienteDAO: TClienteDAO;
     public
 
   end;
