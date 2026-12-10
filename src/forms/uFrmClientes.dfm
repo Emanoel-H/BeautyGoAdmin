@@ -1,9 +1,9 @@
 object frmClientesRegistrar: TfrmClientesRegistrar
   Left = 0
   Top = 0
-  Caption = 'frmClientesRegistrar'
-  ClientHeight = 442
-  ClientWidth = 628
+  Caption = 'Clientes'
+  ClientHeight = 500
+  ClientWidth = 561
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -11,4 +11,394 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   Font.Name = 'Segoe UI'
   Font.Style = []
   TextHeight = 15
+  object pnPrincipal: TPanel
+    Left = 0
+    Top = 56
+    Width = 561
+    Height = 444
+    Align = alClient
+    Color = clBlack
+    Enabled = False
+    ParentBackground = False
+    TabOrder = 0
+    ExplicitTop = -17
+    ExplicitWidth = 591
+    ExplicitHeight = 459
+    DesignSize = (
+      561
+      444)
+    object lblName: TLabel
+      Left = 14
+      Top = 14
+      Width = 41
+      Height = 17
+      Caption = 'Nome:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblBio: TLabel
+      Left = 14
+      Top = 189
+      Width = 24
+      Height = 17
+      Caption = 'Bio:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblEmail: TLabel
+      Left = 14
+      Top = 59
+      Width = 38
+      Height = 17
+      Caption = 'Email:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblSenha: TLabel
+      Left = 14
+      Top = 104
+      Width = 41
+      Height = 17
+      Caption = 'Senha:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label1: TLabel
+      Left = 14
+      Top = 147
+      Width = 57
+      Height = 17
+      Caption = 'Telefone:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label2: TLabel
+      Left = 14
+      Top = 307
+      Width = 60
+      Height = 17
+      Caption = 'Endere'#231'o:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblLatitude: TLabel
+      Left = 14
+      Top = 354
+      Width = 55
+      Height = 17
+      Caption = 'Latitude:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object Label3: TLabel
+      Left = 134
+      Top = 354
+      Width = 67
+      Height = 17
+      Caption = 'Longitude:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object edtNome: TEdit
+      Left = 14
+      Top = 33
+      Width = 281
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtValue2'
+      MaxLength = 150
+      ParentFont = False
+      TabOrder = 0
+      ExplicitWidth = 311
+    end
+    object mmBio: TMemo
+      Left = 14
+      Top = 209
+      Width = 279
+      Height = 89
+      Anchors = [akLeft, akTop, akRight]
+      TabOrder = 1
+      ExplicitWidth = 309
+    end
+    object edtEmail: TEdit
+      Left = 14
+      Top = 78
+      Width = 281
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtValue2'
+      MaxLength = 150
+      ParentFont = False
+      TabOrder = 2
+      ExplicitWidth = 311
+    end
+    object edtSenha: TEdit
+      Left = 14
+      Top = 123
+      Width = 60
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtValue2'
+      MaxLength = 150
+      ParentFont = False
+      PasswordChar = '*'
+      TabOrder = 3
+      ExplicitWidth = 90
+    end
+    object edtTelefone: TEdit
+      Left = 14
+      Top = 166
+      Width = 79
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 11
+      NumbersOnly = True
+      ParentFont = False
+      TabOrder = 4
+      ExplicitWidth = 109
+    end
+    object cbxMostrarSenha: TCheckBox
+      Left = 120
+      Top = 126
+      Width = 97
+      Height = 17
+      Caption = 'Mostrar Senha'
+      TabOrder = 5
+    end
+    object edtEndereco: TEdit
+      Left = 14
+      Top = 326
+      Width = 383
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 11
+      NumbersOnly = True
+      ParentFont = False
+      TabOrder = 6
+      ExplicitWidth = 413
+    end
+    object btnLocalizar: TButton
+      Left = 409
+      Top = 326
+      Width = 65
+      Height = 24
+      Anchors = [akTop, akRight]
+      Caption = 'Localizar'
+      TabOrder = 7
+      ExplicitLeft = 439
+    end
+    object edtLatitude: TEdit
+      Left = 14
+      Top = 377
+      Width = 79
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 11
+      NumbersOnly = True
+      ParentFont = False
+      ReadOnly = True
+      TabOrder = 8
+      ExplicitWidth = 109
+    end
+    object edtLongitude: TEdit
+      Left = 134
+      Top = 377
+      Width = 79
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 11
+      NumbersOnly = True
+      ParentFont = False
+      ReadOnly = True
+      TabOrder = 9
+      ExplicitWidth = 109
+    end
+  end
+  object tbCategorias: TToolBar
+    Left = 0
+    Top = 0
+    Width = 561
+    Height = 56
+    ButtonHeight = 62
+    ButtonWidth = 67
+    Caption = 'tbCategorias'
+    Color = 6765239
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = 6765239
+    Font.Height = -12
+    Font.Name = 'Segoe UI'
+    Font.Style = []
+    Images = dmConexao.VirtualImageList1
+    ParentColor = False
+    ParentFont = False
+    TabOrder = 1
+    ExplicitWidth = 585
+    object btnVoltar: TToolButton
+      Left = 0
+      Top = 0
+      Hint = 'Voltar'
+      Caption = 'btnVoltar'
+      ImageIndex = 6
+      ImageName = 'back'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnCancelar: TToolButton
+      Left = 67
+      Top = 0
+      Hint = 'Cancelar'
+      Caption = 'cancel 72'
+      Enabled = False
+      ImageIndex = 20
+      ImageName = 'cancel 72'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnDeletar: TToolButton
+      Left = 134
+      Top = 0
+      Hint = 'Deletar'
+      Caption = 'recycle'
+      ImageIndex = 10
+      ImageName = 'recycle'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnAtualizar: TToolButton
+      Left = 201
+      Top = 0
+      Hint = 'Editar'
+      Caption = 'btnAtualizar'
+      ImageIndex = 22
+      ImageName = 'asterisk 72'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnInserir: TToolButton
+      Left = 268
+      Top = 0
+      Hint = 'Inserir'
+      Caption = 'btnInserir'
+      ImageIndex = 19
+      ImageName = 'plus 72'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnPesquisar: TToolButton
+      Left = 335
+      Top = 0
+      Hint = 'Pesquisar'
+      Caption = 'btnPesquisar'
+      ImageIndex = 24
+      ImageName = 'search 72'
+      ParentShowHint = False
+      ShowHint = True
+    end
+    object btnConfirmar: TToolButton
+      Left = 402
+      Top = 0
+      Hint = 'Confirmar'
+      Caption = 'btnConfirmar'
+      Enabled = False
+      ImageIndex = 11
+      ImageName = 'checkmark 72'
+      ParentShowHint = False
+      ShowHint = True
+    end
+  end
 end
