@@ -21,9 +21,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     Enabled = False
     ParentBackground = False
     TabOrder = 0
-    ExplicitTop = -17
-    ExplicitWidth = 591
-    ExplicitHeight = 459
+    ExplicitWidth = 555
+    ExplicitHeight = 435
     DesignSize = (
       561
       444)
@@ -158,7 +157,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 281
+      Width = 275
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -170,21 +169,21 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 311
+      ExplicitWidth = 269
     end
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 279
+      Width = 273
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 1
-      ExplicitWidth = 309
+      ExplicitWidth = 267
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 281
+      Width = 275
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -196,12 +195,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 2
-      ExplicitWidth = 311
+      ExplicitWidth = 269
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 60
+      Width = 54
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -214,12 +213,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 3
-      ExplicitWidth = 90
+      ExplicitWidth = 48
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 79
+      Width = 73
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -232,7 +231,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 4
-      ExplicitWidth = 109
+      ExplicitWidth = 67
     end
     object cbxMostrarSenha: TCheckBox
       Left = 120
@@ -245,7 +244,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 326
-      Width = 383
+      Width = 377
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -258,22 +257,22 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 6
-      ExplicitWidth = 413
+      ExplicitWidth = 371
     end
     object btnLocalizar: TButton
-      Left = 409
+      Left = 403
       Top = 326
       Width = 65
       Height = 24
       Anchors = [akTop, akRight]
       Caption = 'Localizar'
       TabOrder = 7
-      ExplicitLeft = 439
+      ExplicitLeft = 397
     end
     object edtLatitude: TEdit
       Left = 14
       Top = 377
-      Width = 79
+      Width = 73
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -287,12 +286,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 8
-      ExplicitWidth = 109
+      ExplicitWidth = 67
     end
     object edtLongitude: TEdit
       Left = 134
       Top = 377
-      Width = 79
+      Width = 73
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -306,7 +305,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 9
-      ExplicitWidth = 109
+      ExplicitWidth = 67
     end
   end
   object tbCategorias: TToolBar
@@ -327,7 +326,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     ParentColor = False
     ParentFont = False
     TabOrder = 1
-    ExplicitWidth = 585
+    ExplicitWidth = 555
     object btnVoltar: TToolButton
       Left = 0
       Top = 0

@@ -4,8 +4,9 @@ interface
 
 uses
   Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
-  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ComCtrls, Vcl.ToolWin, Vcl.StdCtrls,
-  Vcl.ExtCtrls;
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.ComCtrls, Vcl.ToolWin, Vcl.StdCtrls, System.Math,
+  Vcl.ExtCtrls, System.RegularExpressions, System.StrUtils, uCliente, uClienteService,
+  uDmConexao, Vcl.NumberBox, System.Net.HttpClient, System.JSON, System.NetEncoding, uGeocodingService;
 
 type
   TfrmClientesRegistrar = class(TForm)
