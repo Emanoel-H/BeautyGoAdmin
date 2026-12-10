@@ -88,7 +88,22 @@ end;
 
 procedure TfrmClientesRegistrar.limparCampos;
 begin
+  Cliente.Id                := 0;
+  Cliente.Nome              := '';
+  Cliente.Telefone          := '';
+  Cliente.Email             := '';
+  Cliente.Senha             := '';
+  Cliente.Codigo            := '';
+  Cliente.Latitude          := 0;
+  Cliente.Longitude         := 0;
 
+  edtNome.Text            := '';
+  edtEmail.Text           := '';
+  edtSenha.Text           := '';
+  edtTelefone.Text        := '';
+  edtEndereco.Text        := '';
+  edtLatitude.Text        := '';
+  edtLongitude.Text       := '';
 end;
 
 end.
