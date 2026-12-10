@@ -2,8 +2,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   Left = 0
   Top = 0
   Caption = 'Clientes'
-  ClientHeight = 500
-  ClientWidth = 561
+  ClientHeight = 491
+  ClientWidth = 555
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -14,18 +14,16 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   object pnPrincipal: TPanel
     Left = 0
     Top = 56
-    Width = 561
-    Height = 444
+    Width = 555
+    Height = 435
     Align = alClient
     Color = clBlack
     Enabled = False
     ParentBackground = False
     TabOrder = 0
-    ExplicitWidth = 555
-    ExplicitHeight = 435
     DesignSize = (
-      561
-      444)
+      555
+      435)
     object lblName: TLabel
       Left = 14
       Top = 14
@@ -157,7 +155,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 275
+      Width = 263
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -169,21 +167,19 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 269
     end
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 273
+      Width = 261
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 1
-      ExplicitWidth = 267
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 275
+      Width = 263
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -195,12 +191,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 2
-      ExplicitWidth = 269
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 54
+      Width = 42
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -213,12 +208,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 3
-      ExplicitWidth = 48
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 73
+      Width = 61
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -231,7 +225,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 4
-      ExplicitWidth = 67
     end
     object cbxMostrarSenha: TCheckBox
       Left = 120
@@ -244,7 +237,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 326
-      Width = 377
+      Width = 365
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -257,22 +250,20 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 6
-      ExplicitWidth = 371
     end
     object btnLocalizar: TButton
-      Left = 403
+      Left = 391
       Top = 326
       Width = 65
       Height = 24
       Anchors = [akTop, akRight]
       Caption = 'Localizar'
       TabOrder = 7
-      ExplicitLeft = 397
     end
     object edtLatitude: TEdit
       Left = 14
       Top = 377
-      Width = 73
+      Width = 61
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -286,12 +277,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 8
-      ExplicitWidth = 67
     end
     object edtLongitude: TEdit
       Left = 134
       Top = 377
-      Width = 73
+      Width = 61
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -305,13 +295,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 9
-      ExplicitWidth = 67
     end
   end
   object tbCategorias: TToolBar
     Left = 0
     Top = 0
-    Width = 561
+    Width = 555
     Height = 56
     ButtonHeight = 62
     ButtonWidth = 67
@@ -326,7 +315,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     ParentColor = False
     ParentFont = False
     TabOrder = 1
-    ExplicitWidth = 555
     object btnVoltar: TToolButton
       Left = 0
       Top = 0
