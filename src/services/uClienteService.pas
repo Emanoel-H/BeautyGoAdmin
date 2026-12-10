@@ -50,7 +50,30 @@ end;
 
 function TClienteService.Salvar(ACliente: TCliente): Int64;
 begin
+  if ACliente.Nome = '' then
+    raise Exception.Create('O Cliente deve possuir um nome!');
 
+  if ACliente.Email = '' then
+    raise Exception.Create('O Cliente deve possuir um email!');
+
+  if (ACliente.Id = 0) and (ACliente.Senha = '') then
+    raise Exception.Create('O Cliente deve possuir uma senha!');
+
+  if ACliente.Telefone = '' then
+    raise Exception.Create('O Cliente deve possuir um telefone!');
+
+  if Length(ACliente.Telefone) < 10 then
+    raise Exception.Create('O número de telefone deve conter no mínimo 10 dígitos!');
+
+  if (ACliente.Latitude = 0) and (ACliente.Longitude = 0) then
+    raise Exception.Create('Informe a localização do Cliente!');
+
+  if ACliente.Id = 0 then
+    ACliente.Id := FDAO.Inserir(ACliente)
+  else
+    FDAO.Atualizar(ACliente);
+
+  Result := ACliente.Id;
 end;
 
 end.
