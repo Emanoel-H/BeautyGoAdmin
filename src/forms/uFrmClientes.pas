@@ -39,6 +39,15 @@ type
     btnConfirmar: TToolButton;
   private
     { Private declarations }
+    Cliente: TCliente;
+    Service: TClienteService;
+    GeocodingService: TGeocodingService;
+    Coordenada: TCoordenada;
+    function FormatarTelefone(sTelefone: string): string;
+    procedure estadoInicial;
+    procedure estadoEdicao;
+    procedure estadoPesquisar;
+    procedure limparCampos;
   public
     { Public declarations }
   end;
@@ -49,5 +58,32 @@ var
 implementation
 
 {$R *.dfm}
+
+{ TfrmClientesRegistrar }
+
+procedure TfrmClientesRegistrar.estadoEdicao;
+begin
+
+end;
+
+procedure TfrmClientesRegistrar.estadoInicial;
+begin
+
+end;
+
+procedure TfrmClientesRegistrar.estadoPesquisar;
+begin
+
+end;
+
+function TfrmClientesRegistrar.FormatarTelefone(sTelefone: string): string;
+begin
+
+end;
+
+procedure TfrmClientesRegistrar.limparCampos;
+begin
+
+end;
 
 end.
