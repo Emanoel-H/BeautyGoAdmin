@@ -144,6 +144,10 @@
         <DCCReference Include="src\model\uCliente.pas"/>
         <DCCReference Include="src\dao\uClienteDAO.pas"/>
         <DCCReference Include="src\services\uClienteService.pas"/>
+        <DCCReference Include="src\forms\uFrmClientes.pas">
+            <Form>frmClientesRegistrar</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

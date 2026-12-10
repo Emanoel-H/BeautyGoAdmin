@@ -22,7 +22,8 @@ uses
   uGeocodingService in 'src\services\uGeocodingService.pas',
   uCliente in 'src\model\uCliente.pas',
   uClienteDAO in 'src\dao\uClienteDAO.pas',
-  uClienteService in 'src\services\uClienteService.pas';
+  uClienteService in 'src\services\uClienteService.pas',
+  uFrmClientes in 'src\forms\uFrmClientes.pas' {frmClientesRegistrar};
 
 {$R *.res}
 
