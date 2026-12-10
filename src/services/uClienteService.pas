@@ -45,7 +45,7 @@ end;
 
 function TClienteService.Listar(ACliente: TCliente): TFDQuery;
 begin
-
+  Result := FDAO.Listar(ACliente);
 end;
 
 function TClienteService.Salvar(ACliente: TCliente): Int64;
