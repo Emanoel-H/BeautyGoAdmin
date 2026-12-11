@@ -36,6 +36,7 @@ type
     btnPesquisar: TToolButton;
     btnConfirmar: TToolButton;
     procedure FormCreate(Sender: TObject);
+    procedure FormClose(Sender: TObject; var Action: TCloseAction);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -103,6 +104,25 @@ begin
   sPattern  := IfThen(sTelefone.Length = 11, '(\d{2})(\d{5})(\d{4})', '(\d{2})(\d{4})(\d{4})');
 
   Result := TRegEx.Replace(sTelefone, sPattern, '($1) $2-$3');
+end;
+
+procedure TfrmClientesRegistrar.FormClose(Sender: TObject;
+  var Action: TCloseAction);
+begin
+  if Parent <> nil then
+  begin
+    Action := caNone;
+    Exit;
+  end;
+
+  try
+    Cliente.Free;
+    Service.Free;
+    GeocodingService.Free;
+  finally
+    Action               := caFree;
+    frmClientesRegistrar := nil;
+  end;
 end;
 
 procedure TfrmClientesRegistrar.FormCreate(Sender: TObject);
