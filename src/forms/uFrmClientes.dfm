@@ -242,6 +242,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Anchors = [akTop, akRight]
       Caption = 'Localizar'
       TabOrder = 6
+      OnClick = btnLocalizarClick
     end
     object edtLatitude: TEdit
       Left = 14

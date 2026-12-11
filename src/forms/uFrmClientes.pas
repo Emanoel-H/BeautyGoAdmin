@@ -46,6 +46,7 @@ type
     procedure btnConfirmarClick(Sender: TObject);
     procedure cbxMostrarSenhaClick(Sender: TObject);
     procedure edtTelefoneExit(Sender: TObject);
+    procedure btnLocalizarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -121,6 +122,23 @@ procedure TfrmClientesRegistrar.btnInserirClick(Sender: TObject);
 begin
   limparCampos;
   estadoEdicao;
+end;
+
+procedure TfrmClientesRegistrar.btnLocalizarClick(Sender: TObject);
+begin
+  try
+    Coordenada        := GeocodingService.Geocodificar(edtEndereco.Text);
+    Cliente.Latitude  := Coordenada.Latitude;
+    Cliente.Longitude := Coordenada.Longitude;
+
+    edtLatitude.Text  := FloatToStr(Cliente.Latitude);
+    edtLongitude.Text := FloatToStr(Cliente.Longitude);
+  except
+    on E: Exception do
+    begin
+      Application.MessageBox(PChar(E.Message), 'Atenção!', MB_OK + MB_ICONWARNING)
+    end;
+  end;
 end;
 
 procedure TfrmClientesRegistrar.btnVoltarClick(Sender: TObject);
