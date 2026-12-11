@@ -259,7 +259,30 @@ end;
 
 procedure TfrmClientesRegistrar.recebeCliente(ACliente: TCliente);
 begin
+  edtSenha.Text := '';
 
+  Cliente.Id        := ACliente.Id;
+  Cliente.Nome      := ACliente.Nome;
+  Cliente.Email     := ACliente.Email;
+  Cliente.Telefone  := ACliente.Telefone;
+  Cliente.Latitude  := ACliente.Latitude;
+  Cliente.Longitude := ACliente.Longitude;
+
+  edtNome.Text      := Cliente.Nome;
+  edtEmail.Text     := Cliente.Email;
+  edtTelefone.Text  := FormatarTelefone(Cliente.Telefone);
+  edtLongitude.Text := FloatToStr(Cliente.Longitude).Replace('.', FormatSettings.DecimalSeparator);
+  edtLatitude.Text  := FloatToStr(Cliente.Latitude).Replace('.', FormatSettings.DecimalSeparator);
+
+  try
+    edtEndereco.Text := GeocodingService.getEndereco(Cliente.Latitude, Cliente.Longitude);
+  except
+    on E: Exception do
+    begin
+      edtEndereco.Text := '';
+      Application.MessageBox(PChar(E.Message), 'Atenção', MB_OK + MB_ICONWARNING);
+    end;
+  end;
 end;
 
 end.
