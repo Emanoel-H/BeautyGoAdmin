@@ -27,6 +27,7 @@ type
     btnVoltar: TToolButton;
     btnPesquisar: TToolButton;
     btnConfirmar: TToolButton;
+    procedure FormCreate(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -55,6 +56,21 @@ begin
   sPattern  := IfThen(sTelefone.Length = 11, '(\d{2})(\d{5})(\d{4})', '(\d{2})(\d{4})(\d{4})');
 
   Result := TRegEx.Replace(sTelefone, sPattern, '($1) $2-$3');
+end;
+
+procedure TfrmClientesPesquisar.FormCreate(Sender: TObject);
+begin
+  Cliente     := TCliente.Create;
+  Service     := TClienteService.Create(dmConexao.FDConnection);
+  dsClientes  := TDataSource.Create(nil);
+
+  dbgClientes.Color           := clBlack;
+  dbgClientes.FixedColor      := $00202020;
+  dbgClientes.Font.Color      := clWhite;
+  dbgClientes.TitleFont.Color := clWhite;
+  dbgClientes.TitleFont.Style := [fsBold];
+  dbgClientes.DrawingStyle    := gdsClassic;
+  dbgClientes.ParentColor     := False;
 end;
 
 end.

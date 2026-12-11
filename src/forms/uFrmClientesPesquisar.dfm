@@ -4,8 +4,8 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Pesquisar Clientes'
-  ClientHeight = 571
-  ClientWidth = 627
+  ClientHeight = 580
+  ClientWidth = 633
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -13,12 +13,13 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   Font.Name = 'Segoe UI'
   Font.Style = []
   Position = poScreenCenter
+  OnCreate = FormCreate
   TextHeight = 15
   object dbgClientes: TDBGrid
     Left = 0
     Top = 129
-    Width = 627
-    Height = 392
+    Width = 633
+    Height = 401
     Align = alClient
     Color = clBlack
     FixedColor = clBlack
@@ -112,12 +113,13 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   object pnMenu: TPanel
     Left = 0
     Top = 56
-    Width = 627
+    Width = 633
     Height = 73
     Align = alTop
     Color = clBlack
     ParentBackground = False
     TabOrder = 1
+    ExplicitWidth = 627
     object lblCodigo: TLabel
       Left = 6
       Top = 2
@@ -188,13 +190,15 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   end
   object pnRodape: TPanel
     Left = 0
-    Top = 521
-    Width = 627
+    Top = 530
+    Width = 633
     Height = 50
     Align = alBottom
     Color = clBlack
     ParentBackground = False
     TabOrder = 2
+    ExplicitTop = 521
+    ExplicitWidth = 627
     object pnRegistros: TPanel
       Left = 1
       Top = 1
@@ -243,7 +247,7 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   object tbPesquisar: TToolBar
     Left = 0
     Top = 0
-    Width = 627
+    Width = 633
     Height = 56
     ButtonHeight = 62
     ButtonWidth = 75
@@ -258,6 +262,7 @@ object frmClientesPesquisar: TfrmClientesPesquisar
     ParentColor = False
     ParentFont = False
     TabOrder = 3
+    ExplicitWidth = 627
     object btnVoltar: TToolButton
       Left = 0
       Top = 0
