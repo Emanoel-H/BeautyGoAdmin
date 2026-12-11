@@ -1,7 +1,9 @@
 object frmClientesPesquisar: TfrmClientesPesquisar
   Left = 0
   Top = 0
-  Caption = 'frmClientesPesquisar'
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsSingle
+  Caption = 'Pesquisar Clientes'
   ClientHeight = 442
   ClientWidth = 628
   Color = clBtnFace
@@ -10,5 +12,6 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   Font.Height = -12
   Font.Name = 'Segoe UI'
   Font.Style = []
+  Position = poScreenCenter
   TextHeight = 15
 end
