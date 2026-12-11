@@ -144,7 +144,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 273
+      Width = 364
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -160,7 +160,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 273
+      Width = 364
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -176,7 +176,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 126
+      Width = 141
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -193,7 +193,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 126
+      Width = 141
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -208,7 +208,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       TabOrder = 3
     end
     object cbxMostrarSenha: TCheckBox
-      Left = 146
+      Left = 176
       Top = 126
       Width = 97
       Height = 17
@@ -218,7 +218,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 222
-      Width = 273
+      Width = 364
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -231,17 +231,15 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 5
-      ExplicitWidth = 281
     end
     object btnLocalizar: TButton
-      Left = 299
+      Left = 391
       Top = 222
       Width = 65
       Height = 24
       Anchors = [akTop, akRight]
       Caption = 'Localizar'
       TabOrder = 6
-      ExplicitLeft = 307
     end
     object edtLatitude: TEdit
       Left = 14
