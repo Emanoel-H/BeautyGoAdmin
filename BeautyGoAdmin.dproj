@@ -148,6 +148,10 @@
             <Form>frmClientesRegistrar</Form>
             <FormType>dfm</FormType>
         </DCCReference>
+        <DCCReference Include="src\forms\uFrmClientesPesquisar.pas">
+            <Form>frmClientesPesquisar</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

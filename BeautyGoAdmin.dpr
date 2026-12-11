@@ -23,7 +23,8 @@ uses
   uCliente in 'src\model\uCliente.pas',
   uClienteDAO in 'src\dao\uClienteDAO.pas',
   uClienteService in 'src\services\uClienteService.pas',
-  uFrmClientes in 'src\forms\uFrmClientes.pas' {frmClientesRegistrar};
+  uFrmClientes in 'src\forms\uFrmClientes.pas' {frmClientesRegistrar},
+  uFrmClientesPesquisar in 'src\forms\uFrmClientesPesquisar.pas' {frmClientesPesquisar};
 
 {$R *.res}
 
@@ -33,5 +34,6 @@ begin
   TStyleManager.TrySetStyle('Windows11 Dark');
   Application.CreateForm(TdmConexao, dmConexao);
   Application.CreateForm(TfrmMain, frmMain);
+  Application.CreateForm(TfrmClientesPesquisar, frmClientesPesquisar);
   Application.Run;
 end.
