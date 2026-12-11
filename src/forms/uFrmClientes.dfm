@@ -206,6 +206,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 3
+      OnExit = edtTelefoneExit
     end
     object cbxMostrarSenha: TCheckBox
       Left = 176

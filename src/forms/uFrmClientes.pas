@@ -45,6 +45,7 @@ type
     procedure btnInserirClick(Sender: TObject);
     procedure btnConfirmarClick(Sender: TObject);
     procedure cbxMostrarSenhaClick(Sender: TObject);
+    procedure edtTelefoneExit(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -133,6 +134,11 @@ begin
     edtSenha.PasswordChar := #0
   else
     edtSenha.PasswordChar := '*';
+end;
+
+procedure TfrmClientesRegistrar.edtTelefoneExit(Sender: TObject);
+begin
+  edtTelefone.Text := FormatarTelefone(edtTelefone.Text);
 end;
 
 procedure TfrmClientesRegistrar.estadoEdicao;
