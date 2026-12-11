@@ -60,6 +60,7 @@ type
     procedure limparCampos;
   public
     { Public declarations }
+    procedure recebeCliente(ACliente: TCliente);
   end;
 
 var
@@ -254,6 +255,11 @@ begin
   edtEndereco.Text        := '';
   edtLatitude.Text        := '';
   edtLongitude.Text       := '';
+end;
+
+procedure TfrmClientesRegistrar.recebeCliente(ACliente: TCliente);
+begin
+
 end;
 
 end.
