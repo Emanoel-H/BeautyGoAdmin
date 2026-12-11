@@ -41,6 +41,7 @@ type
     procedure btnVoltarClick(Sender: TObject);
     procedure btnCancelarClick(Sender: TObject);
     procedure btnDeletarClick(Sender: TObject);
+    procedure btnAtualizarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -64,6 +65,11 @@ implementation
 {$R *.dfm}
 
 { TfrmClientesRegistrar }
+
+procedure TfrmClientesRegistrar.btnAtualizarClick(Sender: TObject);
+begin
+  estadoEdicao;
+end;
 
 procedure TfrmClientesRegistrar.btnCancelarClick(Sender: TObject);
 begin
