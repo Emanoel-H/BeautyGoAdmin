@@ -10,6 +10,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   Font.Height = -12
   Font.Name = 'Segoe UI'
   Font.Style = []
+  OnCreate = FormCreate
   TextHeight = 15
   object pnPrincipal: TPanel
     Left = 0
