@@ -44,6 +44,7 @@ type
     procedure btnAtualizarClick(Sender: TObject);
     procedure btnInserirClick(Sender: TObject);
     procedure btnConfirmarClick(Sender: TObject);
+    procedure cbxMostrarSenhaClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -124,6 +125,14 @@ end;
 procedure TfrmClientesRegistrar.btnVoltarClick(Sender: TObject);
 begin
   Close;
+end;
+
+procedure TfrmClientesRegistrar.cbxMostrarSenhaClick(Sender: TObject);
+begin
+  if cbxMostrarSenha.Checked then
+    edtSenha.PasswordChar := #0
+  else
+    edtSenha.PasswordChar := '*';
 end;
 
 procedure TfrmClientesRegistrar.estadoEdicao;

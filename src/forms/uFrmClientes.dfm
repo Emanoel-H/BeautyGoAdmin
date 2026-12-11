@@ -214,6 +214,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Height = 17
       Caption = 'Mostrar Senha'
       TabOrder = 4
+      OnClick = cbxMostrarSenhaClick
     end
     object edtEndereco: TEdit
       Left = 14
