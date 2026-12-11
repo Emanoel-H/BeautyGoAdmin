@@ -42,6 +42,7 @@ type
     procedure btnCancelarClick(Sender: TObject);
     procedure btnDeletarClick(Sender: TObject);
     procedure btnAtualizarClick(Sender: TObject);
+    procedure btnInserirClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -92,6 +93,12 @@ begin
       end;
     end;
   end;
+end;
+
+procedure TfrmClientesRegistrar.btnInserirClick(Sender: TObject);
+begin
+  limparCampos;
+  estadoEdicao;
 end;
 
 procedure TfrmClientesRegistrar.btnVoltarClick(Sender: TObject);

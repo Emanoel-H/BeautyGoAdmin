@@ -353,6 +353,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImageName = 'plus 72'
       ParentShowHint = False
       ShowHint = True
+      OnClick = btnInserirClick
     end
     object btnPesquisar: TToolButton
       Left = 335
