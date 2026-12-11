@@ -152,7 +152,6 @@ begin
       Application.MessageBox(PChar(E.Message), 'Atenção!', MB_OK + MB_ICONWARNING)
     end;
   end;
-
 end;
 
 procedure TfrmProfissionaisRegistrar.btnPesquisarClick(Sender: TObject);
