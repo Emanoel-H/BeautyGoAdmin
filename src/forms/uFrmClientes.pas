@@ -43,6 +43,7 @@ type
     procedure btnDeletarClick(Sender: TObject);
     procedure btnAtualizarClick(Sender: TObject);
     procedure btnInserirClick(Sender: TObject);
+    procedure btnConfirmarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -76,6 +77,25 @@ procedure TfrmClientesRegistrar.btnCancelarClick(Sender: TObject);
 begin
   limparCampos;
   estadoInicial;
+end;
+
+procedure TfrmClientesRegistrar.btnConfirmarClick(Sender: TObject);
+begin
+  Cliente.Nome              := trim(edtNome.Text);
+  Cliente.Email             := trim(edtEmail.Text);
+  Cliente.Telefone          := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
+  Cliente.Senha             := trim(edtSenha.Text);
+  Cliente.Endereco          := trim(edtEndereco.Text);
+
+  try
+    Cliente.Id := Service.Salvar(Cliente);
+    estadoInicial;
+  except
+    on E: Exception do
+    begin
+      Application.MessageBox(PChar(E.Message), 'Atenção!', MB_OK + MB_ICONWARNING)
+    end;
+  end;
 end;
 
 procedure TfrmClientesRegistrar.btnDeletarClick(Sender: TObject);
