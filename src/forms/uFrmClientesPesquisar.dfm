@@ -14,6 +14,7 @@ object frmClientesPesquisar: TfrmClientesPesquisar
   Font.Style = []
   Position = poScreenCenter
   OnCreate = FormCreate
+  OnShow = FormShow
   TextHeight = 15
   object dbgClientes: TDBGrid
     Left = 0

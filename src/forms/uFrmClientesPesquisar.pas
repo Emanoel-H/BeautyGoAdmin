@@ -28,6 +28,7 @@ type
     btnPesquisar: TToolButton;
     btnConfirmar: TToolButton;
     procedure FormCreate(Sender: TObject);
+    procedure FormShow(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -71,6 +72,18 @@ begin
   dbgClientes.TitleFont.Style := [fsBold];
   dbgClientes.DrawingStyle    := gdsClassic;
   dbgClientes.ParentColor     := False;
+end;
+
+procedure TfrmClientesPesquisar.FormShow(Sender: TObject);
+begin
+  dbgClientes.DataSource := dsClientes;
+  fdqClientes            := Service.Listar(Cliente);
+
+  if fdqClientes.IsEmpty then
+    Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
+
+  dsClientes.DataSet       := fdqClientes;
+  lblQtdeRegistros.Caption := fdqClientes.RecordCount.ToString;
 end;
 
 end.
