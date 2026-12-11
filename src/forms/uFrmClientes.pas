@@ -39,6 +39,7 @@ type
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormShow(Sender: TObject);
     procedure btnVoltarClick(Sender: TObject);
+    procedure btnCancelarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -62,6 +63,12 @@ implementation
 {$R *.dfm}
 
 { TfrmClientesRegistrar }
+
+procedure TfrmClientesRegistrar.btnCancelarClick(Sender: TObject);
+begin
+  limparCampos;
+  estadoInicial;
+end;
 
 procedure TfrmClientesRegistrar.btnVoltarClick(Sender: TObject);
 begin
