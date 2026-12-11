@@ -40,6 +40,7 @@ type
     procedure FormShow(Sender: TObject);
     procedure btnVoltarClick(Sender: TObject);
     procedure btnCancelarClick(Sender: TObject);
+    procedure btnDeletarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -68,6 +69,23 @@ procedure TfrmClientesRegistrar.btnCancelarClick(Sender: TObject);
 begin
   limparCampos;
   estadoInicial;
+end;
+
+procedure TfrmClientesRegistrar.btnDeletarClick(Sender: TObject);
+begin
+  if MessageBox(Handle, PChar('Tem certeza que deseja excluir esse Cliente?'), PChar('Atenção!'), MB_YESNO + MB_ICONQUESTION) = IDYES then
+  begin
+    try
+      Service.Excluir(Cliente);
+      limparCampos;
+      estadoInicial;
+    except
+      on E: Exception do
+      begin
+        Application.MessageBox(PChar(E.Message), 'Atenção!', MB_OK + MB_ICONWARNING)
+      end;
+    end;
+  end;
 end;
 
 procedure TfrmClientesRegistrar.btnVoltarClick(Sender: TObject);
