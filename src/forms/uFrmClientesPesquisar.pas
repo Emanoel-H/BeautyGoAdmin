@@ -29,6 +29,11 @@ type
     btnConfirmar: TToolButton;
   private
     { Private declarations }
+    Cliente: TCliente;
+    Service: TClienteService;
+    dsClientes: TDataSource;
+    fdqClientes: TFDQuery;
+    function FormatarTelefone(sTelefone: string): string;
   public
     { Public declarations }
   end;
