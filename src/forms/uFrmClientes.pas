@@ -12,7 +12,6 @@ type
   TfrmClientesRegistrar = class(TForm)
     pnPrincipal: TPanel;
     lblName: TLabel;
-    lblBio: TLabel;
     lblEmail: TLabel;
     lblSenha: TLabel;
     Label1: TLabel;
@@ -20,7 +19,6 @@ type
     lblLatitude: TLabel;
     Label3: TLabel;
     edtNome: TEdit;
-    mmBio: TMemo;
     edtEmail: TEdit;
     edtSenha: TEdit;
     edtTelefone: TEdit;
