@@ -12,6 +12,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   Font.Style = []
   OnClose = FormClose
   OnCreate = FormCreate
+  OnShow = FormShow
   TextHeight = 15
   object pnPrincipal: TPanel
     Left = 0

@@ -37,6 +37,7 @@ type
     btnConfirmar: TToolButton;
     procedure FormCreate(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
+    procedure FormShow(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -130,6 +131,12 @@ begin
   Cliente          := TCliente.Create;
   Service          := TClienteService.Create(dmConexao.FDConnection);
   GeocodingService := TGeocodingService.Create;
+end;
+
+procedure TfrmClientesRegistrar.FormShow(Sender: TObject);
+begin
+  btnVoltar.Visible := Parent = nil;
+  estadoInicial;
 end;
 
 procedure TfrmClientesRegistrar.limparCampos;
