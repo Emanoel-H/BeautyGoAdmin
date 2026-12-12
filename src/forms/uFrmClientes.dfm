@@ -4,8 +4,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Clientes'
-  ClientHeight = 369
-  ClientWidth = 476
+  ClientHeight = 360
+  ClientWidth = 470
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -20,18 +20,16 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   object pnPrincipal: TPanel
     Left = 0
     Top = 56
-    Width = 476
-    Height = 313
+    Width = 470
+    Height = 304
     Align = alClient
     Color = clBlack
     Enabled = False
     ParentBackground = False
     TabOrder = 0
-    ExplicitWidth = 555
-    ExplicitHeight = 435
     DesignSize = (
-      476
-      313)
+      470
+      304)
     object lblName: TLabel
       Left = 14
       Top = 14
@@ -147,7 +145,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 371
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -159,12 +157,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 444
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 371
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -176,12 +173,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 1
-      ExplicitWidth = 444
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 148
+      Width = 136
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -194,12 +190,11 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 2
-      ExplicitWidth = 221
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 148
+      Width = 136
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -213,7 +208,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       TabOrder = 3
       OnExit = edtTelefoneExit
-      ExplicitWidth = 221
     end
     object cbxMostrarSenha: TCheckBox
       Left = 176
@@ -227,7 +221,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 222
-      Width = 371
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -240,10 +234,9 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 5
-      ExplicitWidth = 444
     end
     object btnLocalizar: TButton
-      Left = 398
+      Left = 386
       Top = 222
       Width = 65
       Height = 24
@@ -251,10 +244,27 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Caption = 'Localizar'
       TabOrder = 6
       OnClick = btnLocalizarClick
-      ExplicitLeft = 471
     end
     object edtLatitude: TEdit
       Left = 14
+      Top = 273
+      Width = 136
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 11
+      NumbersOnly = True
+      ParentFont = False
+      ReadOnly = True
+      TabOrder = 7
+    end
+    object edtLongitude: TEdit
+      Left = 169
       Top = 273
       Width = 148
       Height = 23
@@ -269,33 +279,13 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       NumbersOnly = True
       ParentFont = False
       ReadOnly = True
-      TabOrder = 7
-      ExplicitWidth = 221
-    end
-    object edtLongitude: TEdit
-      Left = 169
-      Top = 273
-      Width = 160
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ImeName = 'edtTelefone'
-      MaxLength = 11
-      NumbersOnly = True
-      ParentFont = False
-      ReadOnly = True
       TabOrder = 8
-      ExplicitWidth = 233
     end
   end
   object tbCategorias: TToolBar
     Left = 0
     Top = 0
-    Width = 476
+    Width = 470
     Height = 56
     ButtonHeight = 62
     ButtonWidth = 67
@@ -310,7 +300,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     ParentColor = False
     ParentFont = False
     TabOrder = 1
-    ExplicitWidth = 549
     object btnVoltar: TToolButton
       Left = 0
       Top = 0

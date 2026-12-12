@@ -68,6 +68,9 @@ var
 
 implementation
 
+uses
+  uFrmClientesPesquisar;
+
 {$R *.dfm}
 
 { TfrmClientesRegistrar }
