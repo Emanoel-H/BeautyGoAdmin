@@ -27,7 +27,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     Enabled = False
     ParentBackground = False
     TabOrder = 0
-    ExplicitWidth = 585
+    ExplicitWidth = 531
     ExplicitHeight = 450
     DesignSize = (
       537
@@ -179,7 +179,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 434
+      Width = 428
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -191,21 +191,21 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 482
+      ExplicitWidth = 422
     end
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 434
+      Width = 428
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 1
-      ExplicitWidth = 482
+      ExplicitWidth = 422
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 434
+      Width = 428
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -217,12 +217,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 2
-      ExplicitWidth = 482
+      ExplicitWidth = 422
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 153
+      Width = 147
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -235,12 +235,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 3
-      ExplicitWidth = 201
+      ExplicitWidth = 141
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 153
+      Width = 147
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -254,7 +254,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       TabOrder = 4
       OnExit = edtTelefoneExit
-      ExplicitWidth = 201
+      ExplicitWidth = 141
     end
     object cbxMostrarSenha: TCheckBox
       Left = 179
@@ -268,7 +268,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 326
-      Width = 434
+      Width = 428
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -278,13 +278,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Font.Style = []
       ImeName = 'edtTelefone'
       MaxLength = 11
-      NumbersOnly = True
       ParentFont = False
       TabOrder = 6
-      ExplicitWidth = 482
+      ExplicitWidth = 422
     end
     object btnLocalizar: TButton
-      Left = 457
+      Left = 451
       Top = 326
       Width = 65
       Height = 24
@@ -292,12 +291,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Caption = 'Localizar'
       TabOrder = 7
       OnClick = btnLocalizarClick
-      ExplicitLeft = 505
+      ExplicitLeft = 445
     end
     object edtLatitude: TEdit
       Left = 14
       Top = 377
-      Width = 155
+      Width = 149
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -311,12 +310,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 8
-      ExplicitWidth = 203
+      ExplicitWidth = 143
     end
     object edtLongitude: TEdit
       Left = 182
       Top = 377
-      Width = 155
+      Width = 149
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -330,16 +329,16 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 9
-      ExplicitWidth = 203
+      ExplicitWidth = 143
     end
     object nbRaioAtendimento: TNumberBox
       Left = 14
       Top = 426
-      Width = 155
+      Width = 149
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 10
-      ExplicitWidth = 203
+      ExplicitWidth = 143
     end
   end
   object tbCategorias: TToolBar
@@ -360,7 +359,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     ParentColor = False
     ParentFont = False
     TabOrder = 1
-    ExplicitWidth = 591
+    ExplicitWidth = 531
     object btnVoltar: TToolButton
       Left = 0
       Top = 0
