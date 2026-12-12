@@ -57,18 +57,16 @@ uses
 
 procedure TfrmClientesPesquisar.btnConfirmarClick(Sender: TObject);
 begin
-  if (frmProfissionaisRegistrar <> nil) and not (fdqProfissionais.IsEmpty) then
+  if (frmClientesRegistrar <> nil) and not (fdqClientes.IsEmpty) then
   begin
-    Profissional.Id                := dbgProfissionais.DataSource.DataSet.FieldByName('id').AsInteger;
-    Profissional.Nome              := dbgProfissionais.DataSource.DataSet.FieldByName('nome').AsString;
-    Profissional.Bio               := dbgProfissionais.DataSource.DataSet.FieldByName('bio').AsString;
-    Profissional.Email             := dbgProfissionais.DataSource.DataSet.FieldByName('email').AsString;
-    Profissional.Telefone          := dbgProfissionais.DataSource.DataSet.FieldByName('telefone').AsString;
-    Profissional.Latitude          := dbgProfissionais.DataSource.DataSet.FieldByName('latitude').AsFloat;
-    Profissional.Longitude         := dbgProfissionais.DataSource.DataSet.FieldByName('longitude').AsFloat;
-    Profissional.RaioAtendimentoKm := dbgProfissionais.DataSource.DataSet.FieldByName('raio').AsFloat;
+    Cliente.Id                := dbgClientes.DataSource.DataSet.FieldByName('id').AsInteger;
+    Cliente.Nome              := dbgClientes.DataSource.DataSet.FieldByName('nome').AsString;
+    Cliente.Email             := dbgClientes.DataSource.DataSet.FieldByName('email').AsString;
+    Cliente.Telefone          := dbgClientes.DataSource.DataSet.FieldByName('telefone').AsString;
+    Cliente.Latitude          := dbgClientes.DataSource.DataSet.FieldByName('latitude').AsFloat;
+    Cliente.Longitude         := dbgClientes.DataSource.DataSet.FieldByName('longitude').AsFloat;
 
-    frmProfissionaisRegistrar.recebeProfissional(Profissional);
+    frmClientesRegistrar.recebeCliente(Cliente);
     Close;
   end;
 end;
