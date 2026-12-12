@@ -48,6 +48,8 @@ var
 
 implementation
 
+uses
+  uFrmProfissionais;
 {$R *.dfm}
 
 { TfrmClientesPesquisar }
