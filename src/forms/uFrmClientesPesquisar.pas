@@ -34,6 +34,8 @@ type
     procedure btnPesquisarClick(Sender: TObject);
     procedure btnConfirmarClick(Sender: TObject);
     procedure dbgClientesDblClick(Sender: TObject);
+    procedure dbgClientesDrawColumnCell(Sender: TObject; const Rect: TRect;
+      DataCol: Integer; Column: TColumn; State: TGridDrawState);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -98,6 +100,27 @@ end;
 procedure TfrmClientesPesquisar.dbgClientesDblClick(Sender: TObject);
 begin
   btnConfirmar.Click;
+end;
+
+procedure TfrmClientesPesquisar.dbgClientesDrawColumnCell(Sender: TObject;
+  const Rect: TRect; DataCol: Integer; Column: TColumn; State: TGridDrawState);
+var
+  sTexto: string;
+begin
+  if gdSelected in State then
+  begin
+    dbgClientes.Canvas.Brush.Color := clNavy;
+    dbgClientes.Canvas.Font.Color  := clWhite;
+  end
+  else if dbgClientes.DataSource.DataSet.RecNo mod 2 = 0 then
+    dbgClientes.Canvas.Brush.Color := $00673AB7;
+  if Column.FieldName = 'telefone' then
+  begin
+    dbgClientes.Canvas.FillRect(Rect);
+    dbgClientes.Canvas.TextRect(Rect, Rect.Left + 2, Rect.Top + 2, FormatarTelefone(Column.Field.AsString));
+    Exit;
+  end;
+  dbgClientes.DefaultDrawColumnCell(Rect, DataCol, Column, State);
 end;
 
 function TfrmClientesPesquisar.FormatarTelefone(sTelefone: string): string;
