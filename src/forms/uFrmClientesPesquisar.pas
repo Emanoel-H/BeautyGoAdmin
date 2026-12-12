@@ -31,6 +31,7 @@ type
     procedure FormShow(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure btnVoltarClick(Sender: TObject);
+    procedure btnPesquisarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -50,6 +51,24 @@ implementation
 {$R *.dfm}
 
 { TfrmClientesPesquisar }
+
+procedure TfrmClientesPesquisar.btnPesquisarClick(Sender: TObject);
+begin
+  Cliente.Nome   := edtNome.Text;
+  Cliente.Codigo := edtCodigo.Text;
+
+  dsClientes.DataSet     := nil;
+  FreeAndNil(fdqClientes);
+
+  fdqClientes    := Service.Listar(Cliente);
+
+  if fdqClientes.IsEmpty then
+    Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
+
+  dsClientes.DataSet       := fdqClientes;
+  dbgClientes.DataSource   := dsClientes;
+  lblQtdeRegistros.Caption := fdqClientes.RecordCount.ToString;
+end;
 
 procedure TfrmClientesPesquisar.btnVoltarClick(Sender: TObject);
 begin
@@ -106,8 +125,8 @@ begin
   if fdqClientes.IsEmpty then
     Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
 
-  dsClientes.DataSet     := fdqClientes;
-  dbgClientes.DataSource := dsClientes;
+  dsClientes.DataSet       := fdqClientes;
+  dbgClientes.DataSource   := dsClientes;
   lblQtdeRegistros.Caption := fdqClientes.RecordCount.ToString;
 end;
 
