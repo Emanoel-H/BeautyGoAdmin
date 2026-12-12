@@ -39,6 +39,8 @@ end;
 
 procedure TfrmMain.FormShow(Sender: TObject);
 begin
+  pcMain.TabIndex := 1;
+
   frmCategoriasRegistrar             := TfrmCategoriasRegistrar.Create(Self);
   frmCategoriasRegistrar.Parent      := Categorias;
   frmCategoriasRegistrar.Align       := alClient;

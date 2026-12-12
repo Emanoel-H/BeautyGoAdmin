@@ -5,7 +5,7 @@ object frmMain: TfrmMain
   BorderStyle = bsSingle
   Caption = 'Tela Principal'
   ClientHeight = 579
-  ClientWidth = 495
+  ClientWidth = 505
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -21,7 +21,7 @@ object frmMain: TfrmMain
     Top = 8
     Width = 490
     Height = 564
-    ActivePage = Clientes
+    ActivePage = Categorias
     TabOrder = 0
     object Categorias: TTabSheet
       Caption = 'Categorias'
