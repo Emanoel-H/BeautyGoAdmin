@@ -21,7 +21,7 @@ object frmMain: TfrmMain
     Top = 8
     Width = 630
     Height = 564
-    ActivePage = Profissionais
+    ActivePage = Clientes
     TabOrder = 0
     object Categorias: TTabSheet
       Caption = 'Categorias'
@@ -30,6 +30,10 @@ object frmMain: TfrmMain
       AlignWithMargins = True
       Caption = 'Profissionais'
       ImageIndex = 1
+    end
+    object Clientes: TTabSheet
+      Caption = 'Clientes'
+      ImageIndex = 2
     end
   end
 end

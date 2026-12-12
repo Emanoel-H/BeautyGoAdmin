@@ -11,6 +11,7 @@ type
     pcMain: TPageControl;
     Categorias: TTabSheet;
     Profissionais: TTabSheet;
+    Clientes: TTabSheet;
     procedure FormShow(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
   private
@@ -48,8 +49,13 @@ begin
   frmProfissionaisRegistrar.Parent      := Profissionais;
   frmProfissionaisRegistrar.Align       := alClient;
   frmProfissionaisRegistrar.BorderStyle := bsNone;
-
   frmProfissionaisRegistrar.Show;
+
+  frmClientesRegistrar             := TfrmClientesRegistrar.Create(Self);
+  frmClientesRegistrar.Parent      := Clientes;
+  frmClientesRegistrar.Align       := alClient;
+  frmClientesRegistrar.BorderStyle := bsNone;
+  frmClientesRegistrar.Show;
 end;
 
 end.
