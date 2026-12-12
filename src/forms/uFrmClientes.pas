@@ -47,6 +47,7 @@ type
     procedure cbxMostrarSenhaClick(Sender: TObject);
     procedure edtTelefoneExit(Sender: TObject);
     procedure btnLocalizarClick(Sender: TObject);
+    procedure btnPesquisarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -142,6 +143,18 @@ begin
     begin
       Application.MessageBox(PChar(E.Message), 'Atenção!', MB_OK + MB_ICONWARNING)
     end;
+  end;
+end;
+
+procedure TfrmClientesRegistrar.btnPesquisarClick(Sender: TObject);
+begin
+  if frmClientesPesquisar = nil then
+  begin
+    frmClientesPesquisar := TFrmClientesPesquisar.Create(Self);
+    frmClientesPesquisar.ShowModal;
+
+    if Cliente.Id <> 0 then
+      estadoPesquisar;
   end;
 end;
 
