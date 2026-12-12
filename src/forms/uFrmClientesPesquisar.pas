@@ -30,6 +30,7 @@ type
     procedure FormCreate(Sender: TObject);
     procedure FormShow(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
+    procedure btnVoltarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -49,6 +50,11 @@ implementation
 {$R *.dfm}
 
 { TfrmClientesPesquisar }
+
+procedure TfrmClientesPesquisar.btnVoltarClick(Sender: TObject);
+begin
+  Close;
+end;
 
 function TfrmClientesPesquisar.FormatarTelefone(sTelefone: string): string;
 var
