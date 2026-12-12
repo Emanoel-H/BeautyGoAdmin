@@ -237,7 +237,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Font.Style = []
       ImeName = 'edtTelefone'
       MaxLength = 11
-      NumbersOnly = True
       ParentFont = False
       TabOrder = 5
       ExplicitWidth = 359
