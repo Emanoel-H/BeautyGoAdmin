@@ -39,6 +39,7 @@ object frmClientesPesquisar: TfrmClientesPesquisar
     TitleFont.Height = -12
     TitleFont.Name = 'Segoe UI'
     TitleFont.Style = []
+    OnDblClick = dbgClientesDblClick
     Columns = <
       item
         Expanded = False

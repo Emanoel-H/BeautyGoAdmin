@@ -33,6 +33,7 @@ type
     procedure btnVoltarClick(Sender: TObject);
     procedure btnPesquisarClick(Sender: TObject);
     procedure btnConfirmarClick(Sender: TObject);
+    procedure dbgClientesDblClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -92,6 +93,11 @@ end;
 procedure TfrmClientesPesquisar.btnVoltarClick(Sender: TObject);
 begin
   Close;
+end;
+
+procedure TfrmClientesPesquisar.dbgClientesDblClick(Sender: TObject);
+begin
+  btnConfirmar.Click;
 end;
 
 function TfrmClientesPesquisar.FormatarTelefone(sTelefone: string): string;
