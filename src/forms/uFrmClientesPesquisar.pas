@@ -32,6 +32,7 @@ type
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure btnVoltarClick(Sender: TObject);
     procedure btnPesquisarClick(Sender: TObject);
+    procedure btnConfirmarClick(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -49,10 +50,28 @@ var
 implementation
 
 uses
-  uFrmProfissionais;
+  uFrmClientes;
 {$R *.dfm}
 
 { TfrmClientesPesquisar }
+
+procedure TfrmClientesPesquisar.btnConfirmarClick(Sender: TObject);
+begin
+  if (frmProfissionaisRegistrar <> nil) and not (fdqProfissionais.IsEmpty) then
+  begin
+    Profissional.Id                := dbgProfissionais.DataSource.DataSet.FieldByName('id').AsInteger;
+    Profissional.Nome              := dbgProfissionais.DataSource.DataSet.FieldByName('nome').AsString;
+    Profissional.Bio               := dbgProfissionais.DataSource.DataSet.FieldByName('bio').AsString;
+    Profissional.Email             := dbgProfissionais.DataSource.DataSet.FieldByName('email').AsString;
+    Profissional.Telefone          := dbgProfissionais.DataSource.DataSet.FieldByName('telefone').AsString;
+    Profissional.Latitude          := dbgProfissionais.DataSource.DataSet.FieldByName('latitude').AsFloat;
+    Profissional.Longitude         := dbgProfissionais.DataSource.DataSet.FieldByName('longitude').AsFloat;
+    Profissional.RaioAtendimentoKm := dbgProfissionais.DataSource.DataSet.FieldByName('raio').AsFloat;
+
+    frmProfissionaisRegistrar.recebeProfissional(Profissional);
+    Close;
+  end;
+end;
 
 procedure TfrmClientesPesquisar.btnPesquisarClick(Sender: TObject);
 begin
