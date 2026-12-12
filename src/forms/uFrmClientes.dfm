@@ -211,7 +211,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 11
       NumbersOnly = True
       ParentFont = False
-      TabOrder = 3
+      TabOrder = 4
       OnExit = edtTelefoneExit
       ExplicitWidth = 136
     end
@@ -221,7 +221,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Width = 97
       Height = 17
       Caption = 'Mostrar Senha'
-      TabOrder = 4
+      TabOrder = 3
       OnClick = cbxMostrarSenhaClick
     end
     object edtEndereco: TEdit
