@@ -1,0 +1,25 @@
+name: migrations
+on: [push, pull_request]
+jobs:
+  flyway:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_DB: db_beautygo_app
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Flyway migrate
+        run: >
+          docker run --rm --network host
+          -v "${{ github.workspace }}/database:/flyway/migrations"
+          flyway/flyway:10
+          -url=jdbc:postgresql://localhost:5432/db_beautygo_app
+          -user=postgres -password=postgres
+          -locations=filesystem:/flyway/migrations migrate
