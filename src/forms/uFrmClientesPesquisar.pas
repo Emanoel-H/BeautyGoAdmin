@@ -76,13 +76,16 @@ end;
 
 procedure TfrmClientesPesquisar.FormShow(Sender: TObject);
 begin
-  dbgClientes.DataSource := dsClientes;
+  dsClientes.DataSet     := nil;
+  FreeAndNil(fdqClientes);
+
   fdqClientes            := Service.Listar(Cliente);
 
   if fdqClientes.IsEmpty then
     Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
 
-  dsClientes.DataSet       := fdqClientes;
+  dsClientes.DataSet     := fdqClientes;
+  dbgClientes.DataSource := dsClientes;
   lblQtdeRegistros.Caption := fdqClientes.RecordCount.ToString;
 end;
 
