@@ -4,8 +4,8 @@ object frmMain: TfrmMain
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Tela Principal'
-  ClientHeight = 580
-  ClientWidth = 646
+  ClientHeight = 579
+  ClientWidth = 495
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -19,7 +19,7 @@ object frmMain: TfrmMain
   object pcMain: TPageControl
     Left = 8
     Top = 8
-    Width = 630
+    Width = 490
     Height = 564
     ActivePage = Clientes
     TabOrder = 0
