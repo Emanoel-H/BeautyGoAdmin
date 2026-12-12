@@ -199,7 +199,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Width = 428
       Height = 89
       Anchors = [akLeft, akTop, akRight]
-      TabOrder = 1
+      TabOrder = 5
       ExplicitWidth = 422
     end
     object edtEmail: TEdit
@@ -216,7 +216,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ImeName = 'edtValue2'
       MaxLength = 150
       ParentFont = False
-      TabOrder = 2
+      TabOrder = 1
       ExplicitWidth = 422
     end
     object edtSenha: TEdit
@@ -234,7 +234,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       PasswordChar = '*'
-      TabOrder = 3
+      TabOrder = 2
       ExplicitWidth = 141
     end
     object edtTelefone: TEdit
@@ -262,7 +262,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Width = 97
       Height = 17
       Caption = 'Mostrar Senha'
-      TabOrder = 5
+      TabOrder = 3
       OnClick = cbxMostrarSenhaClick
     end
     object edtEndereco: TEdit
