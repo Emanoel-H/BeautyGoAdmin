@@ -236,7 +236,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Font.Name = 'Segoe UI'
       Font.Style = []
       ImeName = 'edtTelefone'
-      MaxLength = 11
+      MaxLength = 150
       ParentFont = False
       TabOrder = 5
       ExplicitWidth = 359
@@ -264,7 +264,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Font.Name = 'Segoe UI'
       Font.Style = []
       ImeName = 'edtTelefone'
-      MaxLength = 11
+      MaxLength = 150
       NumbersOnly = True
       ParentFont = False
       ReadOnly = True
@@ -283,7 +283,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Font.Name = 'Segoe UI'
       Font.Style = []
       ImeName = 'edtTelefone'
-      MaxLength = 11
+      MaxLength = 150
       NumbersOnly = True
       ParentFont = False
       ReadOnly = True
