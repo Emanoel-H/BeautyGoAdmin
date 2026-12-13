@@ -45,3 +45,7 @@ ALTER TABLE profissionais ADD COLUMN IF NOT EXISTS atendimento tipo_atendimento;
 CONSTRAINT fk_profissionais_enderecos FOREIGN KEY (endereco_id) 
 	REFERENCES enderecos(id) 
 	ON DELETE CASCADE;
+
+CONSTRAINT fk_clientes_enderecos FOREIGN KEY (endereco_id) 
+	REFERENCES enderecos(id) 
+	ON DELETE CASCADE;
