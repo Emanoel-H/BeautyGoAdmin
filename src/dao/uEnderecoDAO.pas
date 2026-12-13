@@ -26,8 +26,45 @@ implementation
 { TEnderecoDAO }
 
 procedure TEnderecoDAO.Atualizar(AEntidade: TEndereco);
+var
+  sSQL: string;
+  fSet: TFDQuery;
 begin
+  fSet := TFDQuery.Create(nil);
+  try
+    fSet.Connection := FConexao;
 
+    sSQL := 'UPDATE enderecos SET        '+
+            'logradouro = :logradouro,   '+
+            'bairro = :bairro,           '+
+            'numero = :numero,           '+
+            'cep = :cep,                 '+
+            'referencia = :referencia,   '+
+            'cidade = :cidade,           '+
+            'codigo_ibge = :codigo_ibge, '+
+            'estado = :estado,           '+
+            'longitude = :longitude,     '+
+            'latitude = :latitude        '+
+            'WHERE id = :id              ';
+
+    fSet.Close;
+    fSet.SQL.Clear;
+    fSet.SQL.Text := sSQL;
+    fSet.ParamByName('logradouro').AsString  := AEntidade.Logradouro;
+    fSet.ParamByName('bairro').AsString      := AEntidade.Bairro;
+    fSet.ParamByName('numero').AsString      := AEntidade.Numero;
+    fSet.ParamByName('cep').AsString         := AEntidade.Cep;
+    fSet.ParamByName('cidade').AsString      := AEntidade.Cidade;
+    fSet.ParamByName('codigo_ibge').AsString := AEntidade.CodigoIBGE;
+    fSet.ParamByName('estado').AsString      := AEntidade.Estado;
+    fSet.ParamByName('longitude').AsFloat    := AEntidade.Longitude;
+    fSet.ParamByName('latitude').AsFloat     := AEntidade.Latitude;
+    fSet.ParamByName('id').AsInteger         := AEntidade.Id;
+    fSet.ExecSQL;
+  finally
+    fSet.Close;
+    fSet.Free;
+  end;
 end;
 
 function TEnderecoDAO.BuscarPorCodigo(ACodigo: string): TEndereco;
