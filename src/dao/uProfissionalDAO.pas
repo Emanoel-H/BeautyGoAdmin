@@ -47,7 +47,7 @@ begin
             'telefone = :telefone,                              '+
             'raio_atendimento_km = :raio,                       '+
             'localizacao = ST_MakePoint(:lng, :lat)::geography, '+
-            'endereco = :endereco                               '+
+            'endereco_id = :endereco_id                         '+
 
             IfThen(AEntidade.Senha <> '',
             ', senha = crypt(:senha, gen_salt(''bf'')) ', '')+
@@ -57,19 +57,19 @@ begin
     fSet.Close;
     fSet.SQL.Clear;
     fSet.SQL.Text := sSQL;
-    fSet.ParamByName('nome').AsString     := AEntidade.Nome;
-    fSet.ParamByName('bio').AsString      := AEntidade.Bio;
-    fSet.ParamByName('email').AsString    := AEntidade.Email;
-    fSet.ParamByName('telefone').AsString := AEntidade.Telefone;
+    fSet.ParamByName('nome').AsString         := AEntidade.Nome;
+    fSet.ParamByName('bio').AsString          := AEntidade.Bio;
+    fSet.ParamByName('email').AsString        := AEntidade.Email;
+    fSet.ParamByName('telefone').AsString     := AEntidade.Telefone;
 
     if AEntidade.Senha <> '' then
-      fSet.ParamByName('senha').AsString  := AEntidade.Senha;
+      fSet.ParamByName('senha').AsString      := AEntidade.Senha;
 
-    fSet.ParamByName('raio').AsFloat      := AEntidade.RaioAtendimentoKm;
-    fSet.ParamByName('lng').AsFloat       := AEntidade.Longitude;
-    fSet.ParamByName('lat').AsFloat       := AEntidade.Latitude;
-    fSet.ParamByName('endereco').AsString := AEntidade.Endereco;
-    fSet.ParamByName('id').AsInteger      := AEntidade.Id;
+    fSet.ParamByName('raio').AsFloat          := AEntidade.RaioAtendimentoKm;
+    fSet.ParamByName('lng').AsFloat           := AEntidade.Endereco.Longitude;
+    fSet.ParamByName('lat').AsFloat           := AEntidade.Endereco.Latitude;
+    fSet.ParamByName('endereco_id').AsInteger := AEntidade.Endereco.Id;
+    fSet.ParamByName('id').AsInteger          := AEntidade.Id;
     fSet.ExecSQL;
   finally
     fSet.Close;
