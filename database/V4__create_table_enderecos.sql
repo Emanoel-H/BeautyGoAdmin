@@ -28,3 +28,5 @@ CREATE TRIGGER trg_generate_enderecos_code
     BEFORE INSERT ON enderecos
     FOR EACH ROW EXECUTE FUNCTION generate_code();
 
+ALTER TABLE clientes DROP COLUMN endereco;
+
