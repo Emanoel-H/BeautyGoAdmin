@@ -8,7 +8,6 @@ type
   TEndereco = class
   private
     iId: Int64;
-    sNome: string;
     sCodigo: string;
     sLogradouro: string;
     sBairro: string;
