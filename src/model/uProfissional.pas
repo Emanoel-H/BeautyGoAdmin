@@ -15,7 +15,7 @@ type
       sTelefone: string;
       sSenha: string;
       dRaioAtendimentoKm: Double;
-      sEndereco: string;
+      Endereco: TEndereco;
     public
       property Id: Int64 read iId write iId;
       property Nome: string read sNome write sNome;
@@ -25,7 +25,7 @@ type
       property Telefone: string read sTelefone write sTelefone;
       property Senha: string read sSenha write sSenha;
       property RaioAtendimentoKm: Double read dRaioAtendimentoKm write dRaioAtendimentoKm;
-      property Endereco: string read sEndereco write sEndereco;
+      property Endereco: TEndereco read Endereco write Endereco;
   end;
 
 implementation
