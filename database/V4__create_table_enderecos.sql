@@ -16,3 +16,8 @@ create table enderecos (
 	data_alteracao timestamp(6) NULL
 );
 
+CREATE TYPE tipo_atendimento as ENUM(
+'local',
+'a_domicilio',
+'ambos'
+);
