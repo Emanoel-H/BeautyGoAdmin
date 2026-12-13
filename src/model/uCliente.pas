@@ -3,7 +3,7 @@ unit uCliente;
 interface
 
 uses
-  System.SysUtils;
+  System.SysUtils, uEndereco;
 type
   TCliente = class
     private
