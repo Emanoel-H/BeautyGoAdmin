@@ -15,8 +15,6 @@ type
       sTelefone: string;
       sSenha: string;
       dRaioAtendimentoKm: Double;
-      dLatitude: Double;
-      dLongitude: Double;
       sEndereco: string;
     public
       property Id: Int64 read iId write iId;
@@ -27,8 +25,6 @@ type
       property Telefone: string read sTelefone write sTelefone;
       property Senha: string read sSenha write sSenha;
       property RaioAtendimentoKm: Double read dRaioAtendimentoKm write dRaioAtendimentoKm;
-      property Latitude: Double read dLatitude write dLatitude;
-      property Longitude: Double read dLongitude write dLongitude;
       property Endereco: string read sEndereco write sEndereco;
   end;
 
