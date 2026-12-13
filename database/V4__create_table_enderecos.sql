@@ -42,10 +42,12 @@ ALTER TABLE profissionais ADD COLUMN IF NOT EXISTS endereco_id BIGINT;
 
 ALTER TABLE profissionais ADD COLUMN IF NOT EXISTS atendimento tipo_atendimento;
 
-CONSTRAINT fk_profissionais_enderecos FOREIGN KEY (endereco_id) 
+ALTER TABLE profissionais
+ADD CONSTRAINT fk_profissionais_enderecos FOREIGN KEY (endereco_id) 
 	REFERENCES enderecos(id) 
 	ON DELETE CASCADE;
 
-CONSTRAINT fk_clientes_enderecos FOREIGN KEY (endereco_id) 
+ALTER TABLE clientes
+ADD CONSTRAINT fk_clientes_enderecos FOREIGN KEY (endereco_id) 
 	REFERENCES enderecos(id) 
 	ON DELETE CASCADE;
