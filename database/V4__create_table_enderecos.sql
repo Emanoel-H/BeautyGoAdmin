@@ -30,3 +30,5 @@ CREATE TRIGGER trg_generate_enderecos_code
 
 ALTER TABLE clientes DROP COLUMN endereco;
 
+ALTER TABLE clientes DROP COLUMN localizacao;
+
