@@ -9,7 +9,7 @@ uses
 type
   TEnderecoDAO = class(TInterfacedObject, IRepositorio.Repositorio<TEndereco>)
   private
-
+    FConexao: TFDConnection;
   public
     constructor Create(AConexao: TFDConnection);
 
