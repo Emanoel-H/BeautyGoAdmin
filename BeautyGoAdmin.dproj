@@ -153,6 +153,7 @@
             <FormType>dfm</FormType>
         </DCCReference>
         <DCCReference Include="src\model\uEndereco.pas"/>
+        <DCCReference Include="src\dao\uEnderecoDAO.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
