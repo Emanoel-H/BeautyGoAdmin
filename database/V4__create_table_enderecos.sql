@@ -38,3 +38,5 @@ ALTER TABLE profissionais DROP COLUMN localizacao;
 
 ALTER TABLE clientes ADD COLUMN IF NOT EXISTS endereco_id BIGINT;
 
+ALTER TABLE profissionais ADD COLUMN IF NOT EXISTS endereco_id BIGINT;
+
