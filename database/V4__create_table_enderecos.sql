@@ -32,3 +32,5 @@ ALTER TABLE clientes DROP COLUMN endereco;
 
 ALTER TABLE clientes DROP COLUMN localizacao;
 
+ALTER TABLE profissionais DROP COLUMN endereco;
+
