@@ -152,6 +152,7 @@
             <Form>frmClientesPesquisar</Form>
             <FormType>dfm</FormType>
         </DCCReference>
+        <DCCReference Include="src\model\uEndereco.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

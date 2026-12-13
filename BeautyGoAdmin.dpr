@@ -24,7 +24,8 @@ uses
   uClienteDAO in 'src\dao\uClienteDAO.pas',
   uClienteService in 'src\services\uClienteService.pas',
   uFrmClientes in 'src\forms\uFrmClientes.pas' {frmClientesRegistrar},
-  uFrmClientesPesquisar in 'src\forms\uFrmClientesPesquisar.pas' {frmClientesPesquisar};
+  uFrmClientesPesquisar in 'src\forms\uFrmClientesPesquisar.pas' {frmClientesPesquisar},
+  uEndereco in 'src\model\uEndereco.pas';
 
 {$R *.res}
 
