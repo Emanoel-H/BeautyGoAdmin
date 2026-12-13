@@ -23,3 +23,8 @@ CREATE TYPE tipo_atendimento as ENUM(
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS uq_enderecos_code ON enderecos (code);
+
+CREATE TRIGGER trg_generate_enderecos_code
+    BEFORE INSERT ON enderecos
+    FOR EACH ROW EXECUTE FUNCTION generate_code();
+
