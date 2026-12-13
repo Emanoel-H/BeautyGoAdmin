@@ -37,7 +37,7 @@ end;
 
 constructor TEnderecoDAO.Create(AConexao: TFDConnection);
 begin
-
+  FConexao := AConexao;
 end;
 
 procedure TEnderecoDAO.Deletar(AEntidade: TEndereco);
