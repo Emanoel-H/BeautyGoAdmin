@@ -21,3 +21,5 @@ CREATE TYPE tipo_atendimento as ENUM(
 'a_domicilio',
 'ambos'
 );
+
+CREATE UNIQUE INDEX IF NOT EXISTS uq_enderecos_code ON enderecos (code);
