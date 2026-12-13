@@ -1,0 +1,18 @@
+create table enderecos (
+	id BIGSERIAL PRIMARY KEY,
+	code VARCHAR(10) NOT NULL,
+        logradouro VARCHAR(100) NOT NULL,
+        bairro VARCHAR(100) NOT NULL,
+        cep VARCHAR(10) NOT NULL,
+        numero VARCHAR(10) DEFAULT 'S/N' NOT NULL,
+        complemento VARCHAR(20) DEFAULT 'Casa' NOT NULL,
+        referencia TEXT,
+        cidade VARCHAR(100) NOT NULL,
+        codigo_ibge INT NOT NULL,
+        estado CHAR(2),
+        latitude FLOAT(8) NOT NULL,
+        longitude FLOAT(8) NOT NULL,
+	data_cadastro TIMESTAMP DEFAULT NOW(),
+	data_alteracao timestamp(6) NULL
+);
+
