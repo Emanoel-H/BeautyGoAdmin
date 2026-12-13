@@ -67,60 +67,10 @@ begin
   end;
 end;
 
-function TEnderecoDAO.BuscarPorCodigo(ACodigo: string): TEndereco;
-var
-  sSQL: string;
-  fGet: TFDQuery;
-  Endereco: TEndereco;
-begin
-  fGet := TFDQuery.Create(nil);
-  try
-    fGet.Connection := FConexao;
-
-    sSQL := 'SELECT               '+
-            'id,                  '+
-            'code as codigo,      '+
-            'logradouro,          '+
-            'bairro,              '+
-            'numero,              '+
-            'cep,                 '+
-            'cidade,              '+
-            'codigo_ibge,         '+
-            'estado,              '+
-            'latitude,            '+
-            'longitude            '+
-            'FROM enderecos       '+
-            'WHERE code = :codigo ';
-
-    fGet.Close;
-    fGet.SQL.Clear;
-    fGet.SQL.Text := sSQL;
-    fGet.ParamByName('codigo').AsString := ACodigo;
-    fGet.Open;
-
-    if not fGet.IsEmpty then
-    begin
-      Endereco                   := TEndereco.Create;
-      Endereco.Id                := fGet.FieldByName('id').AsInteger;
-      Endereco.Codigo            := fGet.FieldByName('codigo').AsString;
-      Endereco.Logradouro        := fGet.FieldByName('logradouro').AsString;
-      Endereco.Bairro            := fGet.FieldByName('bairro').AsString;
-      Endereco.Numero            := fGet.FieldByName('numero').AsString;
-      Endereco.Cep               := fGet.FieldByName('cep').AsString;
-      Endereco.Cidade            := fGet.FieldByName('cidade').AsString;
-      Endereco.CodigoIBGE        := fGet.FieldByName('codigo_ibge').AsString;
-      Endereco.Estado            := fGet.FieldByName('estado').AsString;
-      Endereco.Latitude          := fGet.FieldByName('latitude').AsFloat;
-      Endereco.Longitude         := fGet.FieldByName('longitude').AsFloat;
-
-      Result := Endereco;
-    end;
-
-  finally
-    fGet.Close;
-    fGet.Free;
-  end;
-end;
+//function TEnderecoDAO.BuscarPorCodigo(ACodigo: string): TEndereco;
+//begin
+//
+//end;
 
 constructor TEnderecoDAO.Create(AConexao: TFDConnection);
 begin
@@ -179,7 +129,7 @@ begin
     fSet.ParamByName('referencia').AsString  := AEntidade.Referencia;
     fSet.ParamByName('cidade').AsString      := AEntidade.Cidade;
     fSet.ParamByName('codigo_ibge').AsString := AEntidade.CodigoIBGE;
-    fSet.ParamByName('estado').AsString := AEntidade.Estado;
+    fSet.ParamByName('estado').AsString      := AEntidade.Estado;
     fSet.ParamByName('longitude').AsFloat    := AEntidade.Longitude;
     fSet.ParamByName('latidade').AsFloat     := AEntidade.Latitude;
     fSet.Open;
@@ -192,8 +142,8 @@ begin
 end;
 
 function TEnderecoDAO.Listar(AEntidade: TEndereco): TFDQuery;
-begin
-
-end;
+//begin
+//
+//end;
 
 end.
