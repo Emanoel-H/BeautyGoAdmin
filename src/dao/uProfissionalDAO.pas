@@ -40,19 +40,17 @@ begin
   try
     fSet.Connection := FConexao;
 
-    sSQL := 'UPDATE profissionais SET                           '+
-            'nome = :nome,                                      '+
-            'bio = :bio,                                        '+
-            'email = :email,                                    '+
-            'telefone = :telefone,                              '+
-            'raio_atendimento_km = :raio,                       '+
-            'localizacao = ST_MakePoint(:lng, :lat)::geography, '+
-            'endereco_id = :endereco_id                         '+
+    sSQL := 'UPDATE profissionais SET                       '+
+            'nome = :nome,                                  '+
+            'bio = :bio,                                    '+
+            'email = :email,                                '+
+            'telefone = :telefone,                          '+
+            'raio_atendimento_km = :raio                    '+
 
             IfThen(AEntidade.Senha <> '',
             ', senha = crypt(:senha, gen_salt(''bf'')) ', '')+
 
-            'WHERE id = :id                                     ';
+            'WHERE id = :id                                 ';
 
     fSet.Close;
     fSet.SQL.Clear;
@@ -66,9 +64,6 @@ begin
       fSet.ParamByName('senha').AsString      := AEntidade.Senha;
 
     fSet.ParamByName('raio').AsFloat          := AEntidade.RaioAtendimentoKm;
-    fSet.ParamByName('lng').AsFloat           := AEntidade.Endereco.Longitude;
-    fSet.ParamByName('lat').AsFloat           := AEntidade.Endereco.Latitude;
-    fSet.ParamByName('endereco_id').AsInteger := AEntidade.Endereco.Id;
     fSet.ParamByName('id').AsInteger          := AEntidade.Id;
     fSet.ExecSQL;
   finally
