@@ -17,6 +17,8 @@ type
       dRaioAtendimentoKm: Double;
       Endereco: TEndereco;
     public
+      constructor Create();
+
       property Id: Int64 read iId write iId;
       property Nome: string read sNome write sNome;
       property Bio: string read sBio write sBio;
@@ -29,5 +31,12 @@ type
   end;
 
 implementation
+
+{ TProfissional }
+
+constructor TProfissional.Create;
+begin
+  Endereco := TEndereco.Create;
+end;
 
 end.
