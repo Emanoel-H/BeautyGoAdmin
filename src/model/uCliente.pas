@@ -15,6 +15,8 @@ type
       sSenha: string;
       Endereco: TEndereco;
     public
+      constructor Create();
+
       property Id: Int64 read iId write iId;
       property Nome: string read sNome write sNome;
       property Codigo: string read sCodigo write sCodigo;
@@ -24,5 +26,12 @@ type
       property Endereco: TEndereco read Endereco write Endereco;
   end;
 implementation
+
+{ TCliente }
+
+constructor TCliente.Create;
+begin
+  Endereco := TEndereco.Create;
+end;
 
 end.
