@@ -76,17 +76,25 @@ begin
   try
     fGet.Connection := FConexao;
 
-    sSQL := 'SELECT                                   '+
-            'id,                                      '+
-            'code as codigo,                          '+
-            'nome,                                    '+
-            'email,                                   '+
-            'senha,                                   '+
-            'telefone,                                '+
-            'ST_Y(localizacao::geometry) AS latitude, '+
-            'ST_X(localizacao::geometry) AS longitude '+
-            'FROM clientes                            '+
-            'WHERE code = :codigo                     ';
+    sSQL := 'SELECT                                             '+
+            'clientes.id,                                       '+
+            'clientes.code as codigo,                           '+
+            'clientes.nome,                                     '+
+            'clientes.email,                                    '+
+            'clientes.telefone,                                 '+
+            'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
+            'ST_X(clientes.localizacao::geometry) AS longitude, '+
+            'enderecos.logradouro,                              '+
+            'enderecos.bairro,                                  '+
+            'enderecos.numero,                                  '+
+            'enderecos.referencia,                              '+
+            'enderecos.cidade,                                  '+
+            'enderecos.codigo_ibge,                             '+
+            'enderecos.estado                                   '+
+            'FROM clientes                                      '+
+            'LEFT JOIN enderecos                                '+
+            'ON clientes.endereco_id = enderecos.id             '+
+            'WHERE clientes.code = :codigo                      ';
 
     fGet.Close;
     fGet.SQL.Clear;
@@ -96,15 +104,21 @@ begin
 
     if not fGet.IsEmpty then
     begin
-      Cliente                    := TCliente.Create;
-      Cliente.Id                 := fGet.FieldByName('id').AsInteger;
-      Cliente.Nome               := fGet.FieldByName('nome').AsString;
-      Cliente.Codigo             := fGet.FieldByName('codigo').AsString;
-      Cliente.Email              := fGet.FieldByName('email').AsString;
-      Cliente.Telefone           := fGet.FieldByName('telefone').AsString;
-      Cliente.Endereco.Latitude  := fGet.FieldByName('latitude').AsFloat;
-      Cliente.Endereco.Longitude := fGet.FieldByName('longitude').AsFloat;
-
+      Cliente                     := TCliente.Create;
+      Cliente.Id                  := fGet.FieldByName('id').AsInteger;
+      Cliente.Nome                := fGet.FieldByName('nome').AsString;
+      Cliente.Codigo              := fGet.FieldByName('codigo').AsString;
+      Cliente.Email               := fGet.FieldByName('email').AsString;
+      Cliente.Telefone            := fGet.FieldByName('telefone').AsString;
+      Cliente.Endereco.Latitude   := fGet.FieldByName('latitude').AsFloat;
+      Cliente.Endereco.Longitude  := fGet.FieldByName('longitude').AsFloat;
+      Cliente.Endereco.Logradouro := fGet.FieldByName('logradouro').AsString;
+      Cliente.Endereco.Bairro     := fGet.FieldByName('bairro').AsString;
+      Cliente.Endereco.Numero     := fGet.FieldByName('bairro').AsString;
+      Cliente.Endereco.Referencia := fGet.FieldByName('referencia').AsString;
+      Cliente.Endereco.Cidade     := fGet.FieldByName('cidade').AsString;
+      Cliente.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsString;
+      Cliente.Endereco.Estado     := fGet.FieldByName('estado').AsString;
       Result := Cliente;
     end;
 
