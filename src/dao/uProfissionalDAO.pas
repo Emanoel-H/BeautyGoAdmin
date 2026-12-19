@@ -114,19 +114,28 @@ begin
   try
     fGet.Connection := FConexao;
 
-    sSQL := 'SELECT                                   '+
-            'id,                                      '+
-            'code as codigo,                          '+
-            'nome,                                    '+
-            'bio::VARCHAR(200),                       '+
-            'email,                                   '+
-            'senha,                                   '+
-            'telefone,                                '+
-            'raio_atendimento_km as raio,             '+
-            'ST_Y(localizacao::geometry) AS latitude, '+
-            'ST_X(localizacao::geometry) AS longitude '+
-            'FROM profissionais                       '+
-            'WHERE code = :codigo                     ';
+    sSQL := 'SELECT                                                  '+
+            'profissionais.id,                                       '+
+            'profissionais.code as codigo,                           '+
+            'profissionais.nome,                                     '+
+            'profissionais.bio::VARCHAR(200),                        '+
+            'profissionais.email,                                    '+
+            'profissionais.senha,                                    '+
+            'profissionais.telefone,                                 '+
+            'profissionais.raio_atendimento_km as raio,              '+
+            'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
+            'ST_X(profissionais.localizacao::geometry) AS longitude, '+
+            'enderecos.logradouro,                                   '+
+            'enderecos.bairro,                                       '+
+            'enderecos.numero,                                       '+
+            'enderecos.referencia,                                   '+
+            'enderecos.cidade,                                       '+
+            'enderecos.codigo_ibge,                                  '+
+            'enderecos.estado                                        '+
+            'FROM profissionais                                      '+
+            'LEFT JOIN enderecos                                     '+
+            'ON profissionais.endereco_id = enderecos.id             '+
+            'WHERE profissionais.code = :codigo                      ';
 
     fGet.Close;
     fGet.SQL.Clear;
@@ -136,17 +145,22 @@ begin
 
     if not fGet.IsEmpty then
     begin
-      Profissional                   := TProfissional.Create;
-      Profissional.Id                := fGet.FieldByName('id').AsInteger;
-      Profissional.Nome              := fGet.FieldByName('nome').AsString;
-      Profissional.Bio               := fGet.FieldByName('bio').AsString;
-      Profissional.Codigo            := fGet.FieldByName('codigo').AsString;
-      Profissional.Email             := fGet.FieldByName('email').AsString;
-      Profissional.Telefone          := fGet.FieldByName('telefone').AsString;
-      Profissional.RaioAtendimentoKm := fGet.FieldByName('raio').AsFloat;
-      Profissional.Latitude          := fGet.FieldByName('latitude').AsFloat;
-      Profissional.Longitude         := fGet.FieldByName('longitude').AsFloat;
-
+      Profissional                     := TProfissional.Create;
+      Profissional.Id                  := fGet.FieldByName('id').AsInteger;
+      Profissional.Nome                := fGet.FieldByName('nome').AsString;
+      Profissional.Bio                 := fGet.FieldByName('bio').AsString;
+      Profissional.Codigo              := fGet.FieldByName('codigo').AsString;
+      Profissional.Email               := fGet.FieldByName('email').AsString;
+      Profissional.Telefone            := fGet.FieldByName('telefone').AsString;
+      Profissional.RaioAtendimentoKm   := fGet.FieldByName('raio').AsFloat;
+      Profissional.Endereco.Latitude   := fGet.FieldByName('latitude').AsFloat;
+      Profissional.Endereco.Longitude  := fGet.FieldByName('longitude').AsFloat;
+      Profissional.Endereco.Bairro     := fGet.FieldByName('bairro').AsString;
+      Profissional.Endereco.Numero     := fGet.FieldByName('numero').AsString;
+      Profissional.Endereco.Referencia := fGet.FieldByName('referencia').AsString;
+      Profissional.Endereco.Cidade     := fGet.FieldByName('cidade').AsString;
+      Profissional.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsString;
+      Profissional.Endereco.Estado     := fGet.FieldByName('estado').AsString;
       Result := Profissional;
     end;
 
