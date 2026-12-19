@@ -67,6 +67,8 @@ begin
   if Length(ACliente.Telefone) < 10 then
     raise Exception.Create('O número de telefone deve conter no mínimo 10 dígitos!');
 
+  ACliente.Endereco.Id := EnderecoService.Salvar(ACliente.Endereco);
+
   if ACliente.Id = 0 then
     ACliente.Id := FDAO.Inserir(ACliente)
   else
