@@ -345,18 +345,28 @@ begin
     try
       fGet.Connection := FConexao;
 
-      sSQL := 'SELECT                                    '+
-              'id,                                       '+
-              'code as codigo,                           '+
-              'nome,                                     '+
-              'bio::VARCHAR(200),                        '+
-              'email,                                    '+
-              'telefone,                                 '+
-              'ST_Y(localizacao::geometry) AS latitude,  '+
-              'ST_X(localizacao::geometry) AS longitude, '+
-              'raio_atendimento_km as raio               '+
-              'FROM profissionais                        '+
-              'WHERE 1=1                                 ';
+      sSQL := 'SELECT                                                  '+
+              'profissionais.id,                                       '+
+              'profissionais.code as codigo,                           '+
+              'profissionais.nome,                                     '+
+              'profissionais.bio::VARCHAR(200),                        '+
+              'profissionais.email,                                    '+
+              'profissionais.senha,                                    '+
+              'profissionais.telefone,                                 '+
+              'profissionais.raio_atendimento_km as raio,              '+
+              'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
+              'ST_X(profissionais.localizacao::geometry) AS longitude, '+
+              'enderecos.logradouro,                                   '+
+              'enderecos.bairro,                                       '+
+              'enderecos.numero,                                       '+
+              'enderecos.referencia,                                   '+
+              'enderecos.cidade,                                       '+
+              'enderecos.codigo_ibge,                                  '+
+              'enderecos.estado                                        '+
+              'FROM profissionais                                      '+
+              'LEFT JOIN enderecos                                     '+
+              'ON profissionais.endereco_id = enderecos.id             '+
+              'WHERE 1=1                                               ';
 
       if (AEntidade.Codigo <> '') then
         sSQL := sSQL + 'AND code = :codigo ';
