@@ -12,6 +12,7 @@ type
     private
       FDAO: Repositorio<TCliente>;
       ClienteDAO: TClienteDAO;
+      EnderecoService: TEnderecoService;
     public
       constructor Create(AConexao: TFDConnection);
       destructor Destroy; override;
@@ -26,8 +27,8 @@ implementation
 
 constructor TClienteService.Create(AConexao: TFDConnection);
 begin
-  FDAO := TClienteDAO.Create(AConexao);
-
+  FDAO            := TClienteDAO.Create(AConexao);
+  EnderecoService := TEnderecoService.Create(AConexao);
 end;
 
 destructor TClienteService.Destroy;
