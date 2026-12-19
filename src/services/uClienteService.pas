@@ -4,7 +4,7 @@ interface
 
 uses
   System.SysUtils, IRepositorio, uCliente, FireDAC.Comp.Client, uClienteDAO,
-  Vcl.Forms, Winapi.Windows;
+  Vcl.Forms, Winapi.Windows, uEnderecoService;
 
 type
   TClienteService = class
@@ -27,6 +27,7 @@ implementation
 constructor TClienteService.Create(AConexao: TFDConnection);
 begin
   FDAO := TClienteDAO.Create(AConexao);
+
 end;
 
 destructor TClienteService.Destroy;
