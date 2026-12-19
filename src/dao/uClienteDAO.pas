@@ -96,14 +96,14 @@ begin
 
     if not fGet.IsEmpty then
     begin
-      Cliente                   := TCliente.Create;
-      Cliente.Id                := fGet.FieldByName('id').AsInteger;
-      Cliente.Nome              := fGet.FieldByName('nome').AsString;
-      Cliente.Codigo            := fGet.FieldByName('codigo').AsString;
-      Cliente.Email             := fGet.FieldByName('email').AsString;
-      Cliente.Telefone          := fGet.FieldByName('telefone').AsString;
-      Cliente.Latitude          := fGet.FieldByName('latitude').AsFloat;
-      Cliente.Longitude         := fGet.FieldByName('longitude').AsFloat;
+      Cliente                    := TCliente.Create;
+      Cliente.Id                 := fGet.FieldByName('id').AsInteger;
+      Cliente.Nome               := fGet.FieldByName('nome').AsString;
+      Cliente.Codigo             := fGet.FieldByName('codigo').AsString;
+      Cliente.Email              := fGet.FieldByName('email').AsString;
+      Cliente.Telefone           := fGet.FieldByName('telefone').AsString;
+      Cliente.Endereco.Latitude  := fGet.FieldByName('latitude').AsFloat;
+      Cliente.Endereco.Longitude := fGet.FieldByName('longitude').AsFloat;
 
       Result := Cliente;
     end;
