@@ -39,8 +39,7 @@ begin
             'nome = :nome,                                      '+
             'email = :email,                                    '+
             'telefone = :telefone,                              '+
-            'localizacao = ST_MakePoint(:lng, :lat)::geography, '+
-            'endereco = :endereco                               '+
+            'localizacao = ST_MakePoint(:lng, :lat)::geography  '+
 
             IfThen(AEntidade.Senha <> '',
             ', senha = crypt(:senha, gen_salt(''bf'')) ', '')+
@@ -59,7 +58,6 @@ begin
 
     fSet.ParamByName('lng').AsFloat       := AEntidade.Longitude;
     fSet.ParamByName('lat').AsFloat       := AEntidade.Latitude;
-    fSet.ParamByName('endereco').AsString := AEntidade.Endereco;
     fSet.ParamByName('id').AsInteger      := AEntidade.Id;
     fSet.ExecSQL;
   finally
