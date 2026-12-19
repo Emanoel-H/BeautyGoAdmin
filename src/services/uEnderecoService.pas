@@ -25,7 +25,7 @@ implementation
 
 constructor TEnderecoService.Create(AConexao: TFDConnection);
 begin
-
+  FDAO := TEnderecoDAO.Create(AConexao);
 end;
 
 destructor TEnderecoService.Destroy;
