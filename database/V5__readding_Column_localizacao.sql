@@ -1,2 +1,4 @@
 ALTER TABLE clientes ADD COLUMN localizacao GEOGRAPHY(POINT, 4326);
 
+ALTER TABLE profissionais ADD COLUMN localizacao GEOGRAPHY(POINT, 4326);
+
