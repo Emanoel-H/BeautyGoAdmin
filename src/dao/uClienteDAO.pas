@@ -175,11 +175,12 @@ begin
   try
     fSet.Connection := FConexao;
 
-    sSQL := 'INSERT INTO clientes                           '+
-            '(nome, email, telefone, senha, endereco_id)    '+
-            'VALUES(:nome,  :email, :telefone,              '+
-            'crypt(:senha, gen_salt(''bf'')), :endereco_id) '+
-            'RETURNING id;                                  ';
+    sSQL := 'INSERT INTO clientes                                     '+
+            '(nome, email, telefone, senha, endereco_id, localizacao) '+
+            'VALUES(:nome,  :email, :telefone,                        '+
+            'crypt(:senha, gen_salt(''bf'')),                         '+
+            ' :endereco_id, ST_MakePoint(:lng, :lat)::geography)      '+
+            'RETURNING id;                                            ';
 
     fSet.Close;
     fSet.SQL.Clear;
@@ -189,6 +190,8 @@ begin
     fSet.ParamByName('telefone').AsString     := AEntidade.Telefone;
     fSet.ParamByName('senha').AsString        := AEntidade.Senha;
     fSet.ParamByName('endereco_id').AsInteger := AEntidade.Endereco.Id;
+    fSet.ParamByName('lng').AsFloat           := AEntidade.Endereco.Longitude;
+    fSet.ParamByName('lat').AsFloat           := AEntidade.Endereco.Latitude;
     fSet.Open;
 
     Result := fSet.FieldByName('id').AsLargeInt;
