@@ -67,9 +67,6 @@ begin
   if Length(ACliente.Telefone) < 10 then
     raise Exception.Create('O número de telefone deve conter no mínimo 10 dígitos!');
 
-  if (ACliente.Latitude = 0) and (ACliente.Longitude = 0) then
-    raise Exception.Create('Informe a localização do Cliente!');
-
   if ACliente.Id = 0 then
     ACliente.Id := FDAO.Inserir(ACliente)
   else
