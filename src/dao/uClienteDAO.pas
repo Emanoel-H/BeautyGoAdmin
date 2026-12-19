@@ -56,8 +56,8 @@ begin
     if AEntidade.Senha <> '' then
       fSet.ParamByName('senha').AsString  := AEntidade.Senha;
 
-    fSet.ParamByName('lng').AsFloat       := AEntidade.Longitude;
-    fSet.ParamByName('lat').AsFloat       := AEntidade.Latitude;
+    fSet.ParamByName('lng').AsFloat       := AEntidade.Endereco.Longitude;
+    fSet.ParamByName('lat').AsFloat       := AEntidade.Endereco.Latitude;
     fSet.ParamByName('id').AsInteger      := AEntidade.Id;
     fSet.ExecSQL;
   finally
