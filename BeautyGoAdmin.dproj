@@ -154,6 +154,7 @@
         </DCCReference>
         <DCCReference Include="src\model\uEndereco.pas"/>
         <DCCReference Include="src\dao\uEnderecoDAO.pas"/>
+        <DCCReference Include="src\services\uEnderecoService.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>
