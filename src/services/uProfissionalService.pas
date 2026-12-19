@@ -3,7 +3,7 @@ unit uProfissionalService;
 interface
 uses
   System.SysUtils, IRepositorio, uProfissional, FireDAC.Comp.Client, uProfissionalDAO,
-  Vcl.Forms, Winapi.Windows, uServicoOferecido;
+  Vcl.Forms, Winapi.Windows, uServicoOferecido, uEnderecoService;
 type
   TProfissionalService = class
     private
