@@ -9,6 +9,7 @@ type
     private
       FDAO: Repositorio<TProfissional>;
       ProfissionalDAO: TProfissionalDAO;
+      EnderecoService: TEnderecoService;
     public
       constructor Create(AConexao: TFDConnection);
       destructor Destroy; override;
@@ -33,6 +34,7 @@ begin
   DAO             := TProfissionalDAO.Create(AConexao);
   FDAO            := DAO;
   ProfissionalDAO := DAO;
+  EnderecoService := TEnderecoService.Create(AConexao);
 end;
 
 destructor TProfissionalService.Destroy;
