@@ -216,6 +216,7 @@ begin
               'nome,                                    '+
               'email,                                   '+
               'telefone,                                '+
+              'endereco_id,                             '+
               'ST_Y(localizacao::geometry) AS latitude, '+
               'ST_X(localizacao::geometry) AS longitude '+
               'FROM clientes                            '+
