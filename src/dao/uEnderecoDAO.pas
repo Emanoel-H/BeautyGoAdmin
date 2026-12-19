@@ -141,9 +141,7 @@ begin
   end;
 end;
 
-function TEnderecoDAO.Listar(AEntidade: TEndereco): TFDQuery;
-//begin
-//
-//end;
+//function TEnderecoDAO.Listar(AEntidade: TEndereco): TFDQuery;
+
 
 end.

@@ -210,29 +210,37 @@ begin
     try
       fGet.Connection := FConexao;
 
-      sSQL := 'SELECT                                   '+
-              'id,                                      '+
-              'code as codigo,                          '+
-              'nome,                                    '+
-              'email,                                   '+
-              'telefone,                                '+
-              'endereco_id,                             '+
-              'ST_Y(localizacao::geometry) AS latitude, '+
-              'ST_X(localizacao::geometry) AS longitude '+
-              'FROM clientes                            '+
-              'WHERE 1=1                                ';
+      sSQL := 'SELECT                                             '+
+              'clientes.id,                                       '+
+              'clientes.code as codigo,                           '+
+              'clientes.nome,                                     '+
+              'clientes.email,                                    '+
+              'clientes.telefone,                                 '+
+              'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
+              'ST_X(clientes.localizacao::geometry) AS longitude, '+
+              'enderecos.logradouro,                              '+
+              'enderecos.bairro,                                  '+
+              'enderecos.numero,                                  '+
+              'enderecos.referencia,                              '+
+              'enderecos.cidade,                                  '+
+              'enderecos.codigo_ibge,                             '+
+              'enderecos.estado                                   '+
+              'FROM clientes                                      '+
+              'LEFT JOIN enderecos                                '+
+              'ON clientes.endereco_id = enderecos.id             '+
+              'WHERE 1=1                                          ';
 
       if (AEntidade.Codigo <> '') then
-        sSQL := sSQL + 'AND code = :codigo ';
+        sSQL := sSQL + 'AND clientes.code = :codigo ';
 
       if (AEntidade.Nome <> '') then
-        sSQL := sSQL + 'AND nome ILIKE :nome ';
+        sSQL := sSQL + 'AND clientes.nome ILIKE :nome ';
 
       if (AEntidade.Email <> '') then
-        sSQL := sSQL + 'AND email ILIKE :email ';
+        sSQL := sSQL + 'AND clientes.email ILIKE :email ';
 
       if (AEntidade.Telefone <> '') then
-        sSQL := sSQL + 'AND telefone ILIKE :telefone ';
+        sSQL := sSQL + 'AND clientes.telefone ILIKE :telefone ';
 
       sSQL := sSQL + 'ORDER BY nome DESC';
 
