@@ -233,6 +233,7 @@ begin
               'clientes.nome,                                     '+
               'clientes.email,                                    '+
               'clientes.telefone,                                 '+
+              'clientes.endereco_id,                              '+
               'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
               'ST_X(clientes.localizacao::geometry) AS longitude, '+
               'enderecos.logradouro,                              '+
