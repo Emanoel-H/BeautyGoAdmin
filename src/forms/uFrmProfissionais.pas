@@ -38,7 +38,6 @@ type
     lblLatitude: TLabel;
     Label3: TLabel;
     edtLongitude: TEdit;
-    nbRaioAtendimento: TNumberBox;
     lblRaioAtendimento: TLabel;
     tbRaioAtendimento: TTrackBar;
     procedure FormCreate(Sender: TObject);

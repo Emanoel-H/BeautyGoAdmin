@@ -331,15 +331,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       TabOrder = 9
       ExplicitWidth = 137
     end
-    object nbRaioAtendimento: TNumberBox
-      Left = 14
-      Top = 426
-      Width = 156
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      TabOrder = 10
-      ExplicitWidth = 137
-    end
     object tbRaioAtendimento: TTrackBar
       Left = 216
       Top = 426
@@ -347,7 +338,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
-      TabOrder = 11
+      TabOrder = 10
     end
   end
   object tbCategorias: TToolBar
