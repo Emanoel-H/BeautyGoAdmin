@@ -4,7 +4,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Profissionais'
-  ClientHeight = 647
+  ClientHeight = 699
   ClientWidth = 537
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -21,7 +21,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     Left = 0
     Top = 56
     Width = 537
-    Height = 591
+    Height = 643
     Align = alClient
     Color = clBlack
     Enabled = False
@@ -31,7 +31,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     ExplicitHeight = 450
     DesignSize = (
       537
-      591)
+      643)
     object lblName: TLabel
       Left = 14
       Top = 14
@@ -162,7 +162,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object lblRaioAtendimento: TLabel
       Left = 14
-      Top = 499
+      Top = 547
       Width = 169
       Height = 17
       Caption = 'Raio de Atendimento (KM):'
@@ -178,7 +178,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object lblRaioValor: TLabel
       Left = 14
-      Top = 563
+      Top = 611
       Width = 148
       Height = 17
       Caption = 'Valor Raio Atendimento'
@@ -214,6 +214,22 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Width = 41
       Height = 17
       Caption = 'Bairro:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblNumero: TLabel
+      Left = 14
+      Top = 458
+      Width = 54
+      Height = 17
+      Caption = 'N'#250'mero:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
@@ -343,14 +359,13 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object tbRaioAtendimento: TTrackBar
       Left = 14
-      Top = 522
+      Top = 570
       Width = 318
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
       TabOrder = 8
       OnChange = tbRaioAtendimentoChange
-      ExplicitWidth = 323
     end
     object edtCidade: TEdit
       Left = 14
