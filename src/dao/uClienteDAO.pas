@@ -121,6 +121,7 @@ begin
       Cliente.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
       Cliente.Endereco.CodigoIBGE  := fGet.FieldByName('codigo_ibge').AsInteger;
       Cliente.Endereco.Estado      := fGet.FieldByName('estado').AsString;
+
       Result := Cliente;
     end;
 
@@ -235,6 +236,7 @@ begin
               'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
               'ST_X(clientes.localizacao::geometry) AS longitude, '+
               'enderecos.logradouro,                              '+
+              'enderecos.complemento,                             '+
               'enderecos.bairro,                                  '+
               'enderecos.numero,                                  '+
               'enderecos.referencia,                              '+
