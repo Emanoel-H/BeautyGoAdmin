@@ -41,8 +41,8 @@ begin
     try
       Http.CustomHeaders['User-Agent'] := 'BeautyGoAdmin/1.0';
 
-      sUrl := 'https://nominatim.openstreetmap.org/search?format=json&limit=1&q=' +
-              TNetEncoding.URL.Encode(Trim(sEndereco));
+      sUrl := 'https://cep.awesomeapi.com.br/json/' +
+              TNetEncoding.URL.Encode(Trim(sCep));
 
       Response := Http.Get(sURL);
       if Response.StatusCode <> 200 then
