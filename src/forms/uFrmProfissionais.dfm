@@ -498,6 +498,14 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       TabOrder = 14
     end
+    object mmReferencia: TMemo
+      Left = 189
+      Top = 481
+      Width = 332
+      Height = 60
+      Anchors = [akLeft, akTop, akRight]
+      TabOrder = 15
+    end
   end
   object tbCategorias: TToolBar
     Left = 0
