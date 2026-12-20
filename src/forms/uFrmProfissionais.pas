@@ -55,6 +55,7 @@ type
     procedure btnLocalizarClick(Sender: TObject);
     procedure btnServicosClick(Sender: TObject);
     procedure edtTelefoneExit(Sender: TObject);
+    procedure tbRaioAtendimentoChange(Sender: TObject);
   private
     { Private declarations }
     Profissional: TProfissional;
@@ -334,6 +335,11 @@ begin
       Application.MessageBox(PChar(E.Message), 'Atenção', MB_OK + MB_ICONWARNING);
     end;
   end;
+end;
+
+procedure TfrmProfissionaisRegistrar.tbRaioAtendimentoChange(Sender: TObject);
+begin
+  lblRaioValor.Caption := Format('Atende até %d km do Endereço', [tbRaioAtendimento.Position]);
 end;
 
 end.

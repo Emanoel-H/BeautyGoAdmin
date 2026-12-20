@@ -355,6 +355,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Anchors = [akLeft, akTop, akRight]
       Max = 50
       TabOrder = 10
+      OnChange = tbRaioAtendimentoChange
     end
   end
   object tbCategorias: TToolBar
