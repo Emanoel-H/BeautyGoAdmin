@@ -96,7 +96,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object Label1: TLabel
+    object lblTelefone: TLabel
       Left = 14
       Top = 147
       Width = 57

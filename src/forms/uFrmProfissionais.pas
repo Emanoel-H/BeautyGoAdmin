@@ -27,7 +27,7 @@ type
     edtEmail: TEdit;
     lblSenha: TLabel;
     edtSenha: TEdit;
-    Label1: TLabel;
+    lblTelefone: TLabel;
     edtTelefone: TEdit;
     btnServicos: TToolButton;
     cbxMostrarSenha: TCheckBox;
