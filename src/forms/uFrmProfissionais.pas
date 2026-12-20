@@ -32,7 +32,7 @@ type
     btnServicos: TToolButton;
     cbxMostrarSenha: TCheckBox;
     edtEndereco: TEdit;
-    Label2: TLabel;
+    lblCEP: TLabel;
     btnLocalizar: TButton;
     edtLatitude: TEdit;
     lblCidade: TLabel;
