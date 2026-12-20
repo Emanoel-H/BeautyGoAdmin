@@ -71,7 +71,7 @@ type
     Profissional: TProfissional;
     Service: TProfissionalService;
     GeocodingService: TGeocodingService;
-    Coordenada: TCoordenada;
+    EnderecoResponse: TEnderecoResponse;
     function FormatarTelefone(sTelefone: string): string;
     procedure estadoInicial;
     procedure estadoEdicao;
@@ -152,9 +152,9 @@ end;
 procedure TfrmProfissionaisRegistrar.btnLocalizarClick(Sender: TObject);
 begin
   try
-    Coordenada := GeocodingService.Geocodificar(edtEndereco.Text);
-    Profissional.Latitude  := Coordenada.Latitude;
-    Profissional.Longitude := Coordenada.Longitude;
+    EnderecoResponse       := GeocodingService.Geocodificar(edtEndereco.Text);
+    Profissional.Latitude  := EnderecoResponse.Latitude;
+    Profissional.Longitude := EnderecoResponse.Longitude;
 
     edtLatitude.Text  := FloatToStr(Profissional.Latitude);
     edtLongitude.Text := FloatToStr(Profissional.Longitude);
