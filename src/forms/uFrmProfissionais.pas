@@ -36,7 +36,7 @@ type
     btnLocalizar: TButton;
     edtLatitude: TEdit;
     lblCidade: TLabel;
-    Label3: TLabel;
+    lblEstado: TLabel;
     edtLongitude: TEdit;
     lblRaioAtendimento: TLabel;
     tbRaioAtendimento: TTrackBar;

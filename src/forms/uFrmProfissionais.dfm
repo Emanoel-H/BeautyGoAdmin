@@ -144,12 +144,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object Label3: TLabel
+    object lblEstado: TLabel
       Left = 182
       Top = 354
-      Width = 67
+      Width = 75
       Height = 17
-      Caption = 'Longitude:'
+      Caption = 'Estado (UF):'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
