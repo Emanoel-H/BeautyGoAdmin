@@ -31,7 +31,7 @@ type
     edtTelefone: TEdit;
     btnServicos: TToolButton;
     cbxMostrarSenha: TCheckBox;
-    edtEndereco: TEdit;
+    edtCEP: TEdit;
     lblCEP: TLabel;
     btnLocalizar: TButton;
     lblCidade: TLabel;

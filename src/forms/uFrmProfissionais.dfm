@@ -361,7 +361,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       TabOrder = 3
       OnClick = cbxMostrarSenhaClick
     end
-    object edtEndereco: TEdit
+    object edtCEP: TEdit
       Left = 14
       Top = 326
       Width = 422
@@ -374,6 +374,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Font.Style = []
       ImeName = 'edtTelefone'
       MaxLength = 10
+      NumbersOnly = True
       ParentFont = False
       TabOrder = 6
       ExplicitWidth = 416
