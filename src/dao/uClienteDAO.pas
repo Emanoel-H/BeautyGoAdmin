@@ -85,6 +85,7 @@ begin
             'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
             'ST_X(clientes.localizacao::geometry) AS longitude, '+
             'enderecos.logradouro,                              '+
+            'enderecos.complemento,                             '+
             'enderecos.bairro,                                  '+
             'enderecos.numero,                                  '+
             'enderecos.referencia,                              '+
@@ -104,21 +105,22 @@ begin
 
     if not fGet.IsEmpty then
     begin
-      Cliente                     := TCliente.Create;
-      Cliente.Id                  := fGet.FieldByName('id').AsInteger;
-      Cliente.Nome                := fGet.FieldByName('nome').AsString;
-      Cliente.Codigo              := fGet.FieldByName('codigo').AsString;
-      Cliente.Email               := fGet.FieldByName('email').AsString;
-      Cliente.Telefone            := fGet.FieldByName('telefone').AsString;
-      Cliente.Endereco.Latitude   := fGet.FieldByName('latitude').AsFloat;
-      Cliente.Endereco.Longitude  := fGet.FieldByName('longitude').AsFloat;
-      Cliente.Endereco.Logradouro := fGet.FieldByName('logradouro').AsString;
-      Cliente.Endereco.Bairro     := fGet.FieldByName('bairro').AsString;
-      Cliente.Endereco.Numero     := fGet.FieldByName('bairro').AsString;
-      Cliente.Endereco.Referencia := fGet.FieldByName('referencia').AsString;
-      Cliente.Endereco.Cidade     := fGet.FieldByName('cidade').AsString;
-      Cliente.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsInteger;
-      Cliente.Endereco.Estado     := fGet.FieldByName('estado').AsString;
+      Cliente                      := TCliente.Create;
+      Cliente.Id                   := fGet.FieldByName('id').AsInteger;
+      Cliente.Nome                 := fGet.FieldByName('nome').AsString;
+      Cliente.Codigo               := fGet.FieldByName('codigo').AsString;
+      Cliente.Email                := fGet.FieldByName('email').AsString;
+      Cliente.Telefone             := fGet.FieldByName('telefone').AsString;
+      Cliente.Endereco.Latitude    := fGet.FieldByName('latitude').AsFloat;
+      Cliente.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
+      Cliente.Endereco.Logradouro  := fGet.FieldByName('logradouro').AsString;
+      Cliente.Endereco.Bairro      := fGet.FieldByName('bairro').AsString;
+      Cliente.Endereco.Numero      := fGet.FieldByName('bairro').AsString;
+      Cliente.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
+      Cliente.Endereco.Complemento := fGet.FieldByName('complemento').AsString;
+      Cliente.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
+      Cliente.Endereco.CodigoIBGE  := fGet.FieldByName('codigo_ibge').AsInteger;
+      Cliente.Endereco.Estado      := fGet.FieldByName('estado').AsString;
       Result := Cliente;
     end;
 
