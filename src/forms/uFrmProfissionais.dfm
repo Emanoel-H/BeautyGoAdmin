@@ -145,7 +145,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblEstado: TLabel
-      Left = 270
+      Left = 282
       Top = 355
       Width = 75
       Height = 17
@@ -198,6 +198,22 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Width = 76
       Height = 17
       Caption = 'Logradouro:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblBairro: TLabel
+      Left = 282
+      Top = 407
+      Width = 41
+      Height = 17
+      Caption = 'Bairro:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
@@ -355,7 +371,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ExplicitWidth = 243
     end
     object edtEstado: TEdit
-      Left = 270
+      Left = 282
       Top = 378
       Width = 62
       Height = 23
@@ -370,7 +386,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 10
-      ExplicitWidth = 75
     end
     object edtLogradouro: TEdit
       Left = 14
