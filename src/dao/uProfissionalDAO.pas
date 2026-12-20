@@ -126,6 +126,7 @@ begin
             'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
             'ST_X(profissionais.localizacao::geometry) AS longitude, '+
             'enderecos.logradouro,                                   '+
+            'enderecos.complemento,                                  '+
             'enderecos.bairro,                                       '+
             'enderecos.numero,                                       '+
             'enderecos.referencia,                                   '+
@@ -145,22 +146,24 @@ begin
 
     if not fGet.IsEmpty then
     begin
-      Profissional                     := TProfissional.Create;
-      Profissional.Id                  := fGet.FieldByName('id').AsInteger;
-      Profissional.Nome                := fGet.FieldByName('nome').AsString;
-      Profissional.Bio                 := fGet.FieldByName('bio').AsString;
-      Profissional.Codigo              := fGet.FieldByName('codigo').AsString;
-      Profissional.Email               := fGet.FieldByName('email').AsString;
-      Profissional.Telefone            := fGet.FieldByName('telefone').AsString;
-      Profissional.RaioAtendimentoKm   := fGet.FieldByName('raio').AsFloat;
-      Profissional.Endereco.Latitude   := fGet.FieldByName('latitude').AsFloat;
-      Profissional.Endereco.Longitude  := fGet.FieldByName('longitude').AsFloat;
-      Profissional.Endereco.Bairro     := fGet.FieldByName('bairro').AsString;
-      Profissional.Endereco.Numero     := fGet.FieldByName('numero').AsString;
-      Profissional.Endereco.Referencia := fGet.FieldByName('referencia').AsString;
-      Profissional.Endereco.Cidade     := fGet.FieldByName('cidade').AsString;
-      Profissional.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsInteger;
-      Profissional.Endereco.Estado     := fGet.FieldByName('estado').AsString;
+      Profissional                      := TProfissional.Create;
+      Profissional.Id                   := fGet.FieldByName('id').AsInteger;
+      Profissional.Nome                 := fGet.FieldByName('nome').AsString;
+      Profissional.Bio                  := fGet.FieldByName('bio').AsString;
+      Profissional.Codigo               := fGet.FieldByName('codigo').AsString;
+      Profissional.Email                := fGet.FieldByName('email').AsString;
+      Profissional.Telefone             := fGet.FieldByName('telefone').AsString;
+      Profissional.RaioAtendimentoKm    := fGet.FieldByName('raio').AsFloat;
+      Profissional.Endereco.Latitude    := fGet.FieldByName('latitude').AsFloat;
+      Profissional.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
+      Profissional.Endereco.Bairro      := fGet.FieldByName('bairro').AsString;
+      Profissional.Endereco.Numero      := fGet.FieldByName('numero').AsString;
+      Profissional.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
+      Profissional.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
+      Profissional.Endereco.Complemento := fGet.FieldByName('complemento').AsString;
+      Profissional.Endereco.CodigoIBGE  := fGet.FieldByName('codigo_ibge').AsInteger;
+      Profissional.Endereco.Estado      := fGet.FieldByName('estado').AsString;
+
       Result := Profissional;
     end;
 
