@@ -107,13 +107,19 @@ end;
 
 procedure TfrmProfissionaisRegistrar.btnConfirmarClick(Sender: TObject);
 begin
-  Profissional.Nome              := trim(edtNome.Text);
-  Profissional.Bio               := trim(mmBio.Text);
-  Profissional.Email             := trim(edtEmail.Text);
-  Profissional.Telefone          := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
-  Profissional.Senha             := trim(edtSenha.Text);
-  Profissional.RaioAtendimentoKm := nbRaioAtendimento.ValueFloat;
-  Profissional.Endereco          := trim(edtEndereco.Text);
+  Profissional.Nome                 := trim(edtNome.Text);
+  Profissional.Bio                  := trim(mmBio.Text);
+  Profissional.Email                := trim(edtEmail.Text);
+  Profissional.Telefone             := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
+  Profissional.Senha                := trim(edtSenha.Text);
+  Profissional.RaioAtendimentoKm    := tbRaioAtendimento.Position;
+  Profissional.Endereco.Cep         := TRegEx.Replace(trim(edtCEP.Text), '\D', '');
+  Profissional.Endereco.Logradouro  := trim(edtLogradouro.Text);
+  Profissional.Endereco.Bairro      := trim(edtBairro.Text);
+  Profissional.Endereco.Estado      := trim(edtEstado.Text);
+  Profissional.Endereco.Numero      := trim(edtNumero.Text);
+  Profissional.Endereco.Complemento := trim(edtComplemento.Text);
+  Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
 
   try
     Profissional.Id := Service.Salvar(Profissional);
