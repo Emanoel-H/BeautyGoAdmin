@@ -4,7 +4,7 @@ interface
 uses
   System.Net.HttpClient, System.JSON, System.NetEncoding, System.StrUtils, System.SysUtils;
 type
-  TCoordenada = record
+  TEnderecoEncontrado = record
     Latitude, Longitude: Double;
   end;
 type
