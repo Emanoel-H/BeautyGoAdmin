@@ -360,6 +360,7 @@ begin
               'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
               'ST_X(profissionais.localizacao::geometry) AS longitude, '+
               'enderecos.logradouro,                                   '+
+              'enderecos.complemento,                                  '+
               'enderecos.bairro,                                       '+
               'enderecos.numero,                                       '+
               'enderecos.referencia,                                   '+
