@@ -176,6 +176,22 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentColor = False
       ParentFont = False
     end
+    object lblRaioValor: TLabel
+      Left = 14
+      Top = 467
+      Width = 148
+      Height = 17
+      Caption = 'Valor Raio Atendimento'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
     object edtNome: TEdit
       Left = 14
       Top = 33
@@ -333,7 +349,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object tbRaioAtendimento: TTrackBar
       Left = 14
-      Top = 434
+      Top = 426
       Width = 331
       Height = 45
       Anchors = [akLeft, akTop, akRight]
