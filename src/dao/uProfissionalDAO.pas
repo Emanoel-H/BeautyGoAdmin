@@ -122,6 +122,7 @@ begin
             'profissionais.email,                                    '+
             'profissionais.senha,                                    '+
             'profissionais.telefone,                                 '+
+            'profissionais.endereco_id,                              '+
             'profissionais.raio_atendimento_km as raio,              '+
             'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
             'ST_X(profissionais.localizacao::geometry) AS longitude, '+
@@ -154,6 +155,7 @@ begin
       Profissional.Email                := fGet.FieldByName('email').AsString;
       Profissional.Telefone             := fGet.FieldByName('telefone').AsString;
       Profissional.RaioAtendimentoKm    := fGet.FieldByName('raio').AsFloat;
+      Profissional.Endereco.Id          := fGet.FieldByName('endereco_id').AsInteger;
       Profissional.Endereco.Latitude    := fGet.FieldByName('latitude').AsFloat;
       Profissional.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
       Profissional.Endereco.Bairro      := fGet.FieldByName('bairro').AsString;
