@@ -117,7 +117,7 @@ begin
       Cliente.Endereco.Numero     := fGet.FieldByName('bairro').AsString;
       Cliente.Endereco.Referencia := fGet.FieldByName('referencia').AsString;
       Cliente.Endereco.Cidade     := fGet.FieldByName('cidade').AsString;
-      Cliente.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsString;
+      Cliente.Endereco.CodigoIBGE := fGet.FieldByName('codigo_ibge').AsInteger;
       Cliente.Endereco.Estado     := fGet.FieldByName('estado').AsString;
       Result := Cliente;
     end;
