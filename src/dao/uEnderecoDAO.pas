@@ -103,15 +103,15 @@ begin
     fSet.Close;
     fSet.SQL.Clear;
     fSet.SQL.Text := sSQL;
-    fSet.ParamByName('logradouro').AsString  := AEntidade.Logradouro;
-    fSet.ParamByName('bairro').AsString      := AEntidade.Bairro;
-    fSet.ParamByName('numero').AsString      := AEntidade.Numero;
-    fSet.ParamByName('referencia').AsString  := AEntidade.Referencia;
-    fSet.ParamByName('cidade').AsString      := AEntidade.Cidade;
-    fSet.ParamByName('codigo_ibge').AsString := AEntidade.CodigoIBGE;
-    fSet.ParamByName('estado').AsString      := AEntidade.Estado;
-    fSet.ParamByName('longitude').AsFloat    := AEntidade.Longitude;
-    fSet.ParamByName('latidade').AsFloat     := AEntidade.Latitude;
+    fSet.ParamByName('logradouro').AsString   := AEntidade.Logradouro;
+    fSet.ParamByName('bairro').AsString       := AEntidade.Bairro;
+    fSet.ParamByName('numero').AsString       := AEntidade.Numero;
+    fSet.ParamByName('referencia').AsString   := AEntidade.Referencia;
+    fSet.ParamByName('cidade').AsString       := AEntidade.Cidade;
+    fSet.ParamByName('codigo_ibge').AsInteger := AEntidade.CodigoIBGE;
+    fSet.ParamByName('estado').AsString       := AEntidade.Estado;
+    fSet.ParamByName('longitude').AsFloat     := AEntidade.Longitude;
+    fSet.ParamByName('latidade').AsFloat      := AEntidade.Latitude;
     fSet.Open;
 
     Result := fSet.FieldByName('id').AsLargeInt;
