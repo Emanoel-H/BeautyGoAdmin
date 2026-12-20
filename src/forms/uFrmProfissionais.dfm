@@ -332,9 +332,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ExplicitWidth = 137
     end
     object tbRaioAtendimento: TTrackBar
-      Left = 216
-      Top = 426
-      Width = 137
+      Left = 14
+      Top = 434
+      Width = 331
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
