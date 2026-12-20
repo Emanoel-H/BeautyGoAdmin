@@ -152,9 +152,16 @@ end;
 procedure TfrmProfissionaisRegistrar.btnLocalizarClick(Sender: TObject);
 begin
   try
-    EnderecoResponse       := GeocodingService.Geocodificar(edtCEP.Text);
-    Profissional.Latitude  := EnderecoResponse.Latitude;
-    Profissional.Longitude := EnderecoResponse.Longitude;
+    EnderecoResponse                 := GeocodingService.Geocodificar(edtCEP.Text);
+
+    Profissional.Endereco.Cep        := EnderecoResponse.sCep;
+    Profissional.Endereco.Cidade     := EnderecoResponse.sCidade;
+    Profissional.Endereco.Estado     := EnderecoResponse.sEstado;
+    Profissional.Endereco.Bairro     := EnderecoResponse.sBairro;
+    Profissional.Endereco.Logradouro := EnderecoResponse.sLogradouro;
+    Profissional.Endereco.Latitude   := EnderecoResponse.dLatitude;
+    Profissional.Endereco.Longitude  := EnderecoResponse.dLongitude;
+    Profissional.Endereco.CodigoIBGE := EnderecoResponse.iCodigoIBGE;
 
     edtLatitude.Text  := FloatToStr(Profissional.Latitude);
     edtLongitude.Text := FloatToStr(Profissional.Longitude);
