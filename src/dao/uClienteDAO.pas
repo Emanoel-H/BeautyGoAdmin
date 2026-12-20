@@ -82,6 +82,7 @@ begin
             'clientes.nome,                                     '+
             'clientes.email,                                    '+
             'clientes.telefone,                                 '+
+            'clientes.endereco_id,                              '+
             'ST_Y(clientes.localizacao::geometry) AS latitude,  '+
             'ST_X(clientes.localizacao::geometry) AS longitude, '+
             'enderecos.logradouro,                              '+
@@ -111,6 +112,7 @@ begin
       Cliente.Codigo               := fGet.FieldByName('codigo').AsString;
       Cliente.Email                := fGet.FieldByName('email').AsString;
       Cliente.Telefone             := fGet.FieldByName('telefone').AsString;
+      Cliente.Endereco.Id          := fGet.FieldByName('endereco_id').AsInteger;
       Cliente.Endereco.Latitude    := fGet.FieldByName('latitude').AsFloat;
       Cliente.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
       Cliente.Endereco.Logradouro  := fGet.FieldByName('logradouro').AsString;
