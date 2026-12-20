@@ -41,6 +41,7 @@ begin
             'cep = :cep,                 '+
             'referencia = :referencia,   '+
             'cidade = :cidade,           '+
+            'complemento = :complemento, '+
             'codigo_ibge = :codigo_ibge, '+
             'estado = :estado,           '+
             'longitude = :longitude,     '+
@@ -55,6 +56,7 @@ begin
     fSet.ParamByName('numero').AsString       := AEntidade.Numero;
     fSet.ParamByName('cep').AsString          := AEntidade.Cep;
     fSet.ParamByName('cidade').AsString       := AEntidade.Cidade;
+    fSet.ParamByName('complemento').AsString  := AEntidade.Complemento;
     fSet.ParamByName('codigo_ibge').AsInteger := AEntidade.CodigoIBGE;
     fSet.ParamByName('estado').AsString       := AEntidade.Estado;
     fSet.ParamByName('longitude').AsFloat     := AEntidade.Longitude;
