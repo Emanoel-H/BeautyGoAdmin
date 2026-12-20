@@ -152,7 +152,7 @@ end;
 procedure TfrmProfissionaisRegistrar.btnLocalizarClick(Sender: TObject);
 begin
   try
-    EnderecoResponse       := GeocodingService.Geocodificar(edtEndereco.Text);
+    EnderecoResponse       := GeocodingService.Geocodificar(edtCEP.Text);
     Profissional.Latitude  := EnderecoResponse.Latitude;
     Profissional.Longitude := EnderecoResponse.Longitude;
 
