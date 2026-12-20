@@ -4,8 +4,8 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Profissionais'
-  ClientHeight = 567
-  ClientWidth = 550
+  ClientHeight = 647
+  ClientWidth = 537
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -20,8 +20,8 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
   object pnPrincipal: TPanel
     Left = 0
     Top = 56
-    Width = 550
-    Height = 511
+    Width = 537
+    Height = 591
     Align = alClient
     Color = clBlack
     Enabled = False
@@ -30,8 +30,8 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     ExplicitWidth = 531
     ExplicitHeight = 450
     DesignSize = (
-      550
-      511)
+      537
+      591)
     object lblName: TLabel
       Left = 14
       Top = 14
@@ -162,7 +162,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object lblRaioAtendimento: TLabel
       Left = 14
-      Top = 403
+      Top = 499
       Width = 169
       Height = 17
       Caption = 'Raio de Atendimento (KM):'
@@ -178,7 +178,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object lblRaioValor: TLabel
       Left = 14
-      Top = 467
+      Top = 563
       Width = 148
       Height = 17
       Caption = 'Valor Raio Atendimento'
@@ -192,10 +192,26 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentColor = False
       ParentFont = False
     end
+    object lblLogradouro: TLabel
+      Left = 14
+      Top = 406
+      Width = 76
+      Height = 17
+      Caption = 'Logradouro:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 435
+      Width = 422
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -212,7 +228,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 435
+      Width = 422
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 5
@@ -221,7 +237,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 435
+      Width = 422
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -238,7 +254,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 154
+      Width = 141
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -256,7 +272,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 154
+      Width = 141
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -284,7 +300,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 326
-      Width = 435
+      Width = 422
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -299,7 +315,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ExplicitWidth = 416
     end
     object btnLocalizar: TButton
-      Left = 458
+      Left = 445
       Top = 326
       Width = 65
       Height = 24
@@ -311,18 +327,19 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     end
     object tbRaioAtendimento: TTrackBar
       Left = 14
-      Top = 426
-      Width = 331
+      Top = 522
+      Width = 318
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
       TabOrder = 8
       OnChange = tbRaioAtendimentoChange
+      ExplicitWidth = 323
     end
     object edtCidade: TEdit
       Left = 14
       Top = 377
-      Width = 243
+      Width = 230
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Enabled = False
@@ -335,11 +352,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 9
+      ExplicitWidth = 243
     end
     object edtEstado: TEdit
       Left = 270
       Top = 378
-      Width = 75
+      Width = 62
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Enabled = False
@@ -352,12 +370,13 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 10
+      ExplicitWidth = 75
     end
   end
   object tbCategorias: TToolBar
     Left = 0
     Top = 0
-    Width = 550
+    Width = 537
     Height = 56
     ButtonHeight = 62
     ButtonWidth = 67
