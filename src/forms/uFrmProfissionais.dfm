@@ -377,6 +377,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 6
+      OnExit = edtCEPExit
     end
     object btnLocalizar: TButton
       Left = 136

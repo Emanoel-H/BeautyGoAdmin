@@ -66,6 +66,7 @@ type
     procedure btnServicosClick(Sender: TObject);
     procedure edtTelefoneExit(Sender: TObject);
     procedure tbRaioAtendimentoChange(Sender: TObject);
+    procedure edtCEPExit(Sender: TObject);
   private
     { Private declarations }
     Profissional: TProfissional;
@@ -214,6 +215,11 @@ begin
     edtSenha.PasswordChar := #0
   else
     edtSenha.PasswordChar := '*';
+end;
+
+procedure TfrmProfissionaisRegistrar.edtCEPExit(Sender: TObject);
+begin
+  btnLocalizar.Click;
 end;
 
 procedure TfrmProfissionaisRegistrar.edtTelefoneExit(Sender: TObject);
