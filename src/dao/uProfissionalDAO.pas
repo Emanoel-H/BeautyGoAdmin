@@ -358,6 +358,7 @@ begin
               'profissionais.email,                                    '+
               'profissionais.senha,                                    '+
               'profissionais.telefone,                                 '+
+              'profissionais.endereco_id,                              '+
               'profissionais.raio_atendimento_km as raio,              '+
               'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
               'ST_X(profissionais.localizacao::geometry) AS longitude, '+
