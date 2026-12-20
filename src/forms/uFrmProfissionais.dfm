@@ -309,25 +309,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       OnClick = btnLocalizarClick
       ExplicitLeft = 439
     end
-    object edtLongitude: TEdit
-      Left = 182
-      Top = 377
-      Width = 156
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ImeName = 'edtTelefone'
-      MaxLength = 150
-      NumbersOnly = True
-      ParentFont = False
-      ReadOnly = True
-      TabOrder = 8
-      ExplicitWidth = 137
-    end
     object tbRaioAtendimento: TTrackBar
       Left = 14
       Top = 426
@@ -335,7 +316,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
-      TabOrder = 9
+      TabOrder = 8
       OnChange = tbRaioAtendimentoChange
     end
   end
