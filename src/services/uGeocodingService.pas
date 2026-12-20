@@ -7,7 +7,7 @@ type
   TEnderecoEncontrado = record
     sCep, sCidade, sEstado, sBairro, sLogradouro: string;
     dLatitude, dLongitude: Double;
-
+    iCodigoIBGE: integer;
   end;
 type
   TGeocodingService = class
