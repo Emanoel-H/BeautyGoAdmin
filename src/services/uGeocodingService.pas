@@ -5,7 +5,9 @@ uses
   System.Net.HttpClient, System.JSON, System.NetEncoding, System.StrUtils, System.SysUtils;
 type
   TEnderecoEncontrado = record
-    Latitude, Longitude: Double;
+
+    dLatitude, dLongitude: Double;
+
   end;
 type
   TGeocodingService = class
