@@ -163,8 +163,10 @@ begin
     Profissional.Endereco.Longitude  := EnderecoResponse.dLongitude;
     Profissional.Endereco.CodigoIBGE := EnderecoResponse.iCodigoIBGE;
 
-    edtLatitude.Text  := FloatToStr(Profissional.Latitude);
-    edtLongitude.Text := FloatToStr(Profissional.Longitude);
+    edtCidade.Text     := Profissional.Endereco.Cidade;
+    edtEstado.Text     := Profissional.Endereco.Estado;
+    edtLogradouro.Text := Profissional.Endereco.Logradouro;
+    edtBairro.Text     := Profissional.Endereco.Bairro;
   except
     on E: Exception do
     begin
