@@ -60,7 +60,7 @@ begin
         Result.sLogradouro := JSON.Items[0].GetValue<string>('address');
         Result.dLatitude   := StrToFloat(JSON.Items[0].GetValue<string>('lat'), TFormatSettings.Invariant);
         Result.dLongitude  := StrToFloat(JSON.Items[0].GetValue<string>('lon'), TFormatSettings.Invariant);
-        Result.iCodigoIBGE := StrToIntDef(JSON.Items[0].GetValue<string>('city_ibge'), TFormatSettings.Invariant, 0);
+        Result.iCodigoIBGE := StrToIntDef(JSON.Items[0].GetValue<string>('city_ibge'), 0);
       finally
         JSON.Free
       end;
