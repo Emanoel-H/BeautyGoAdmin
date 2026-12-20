@@ -14,6 +14,7 @@ type
     sNumero: string;
     sCep: string;
     sReferencia: string;
+    sComplemento: string;
     sCidade: string;
     iCodigoIBGE: integer;
     sEstado: string;
@@ -30,6 +31,7 @@ type
     property Cidade: string read sCidade write sCidade;
     property CodigoIBGE: integer read iCodigoIBGE write iCodigoIBGE;
     property Estado: string read sEstado write sEstado;
+    property Complemento: string read sComplemento write sComplemento;
     property Latitude: Double read dLatitude write dLatitude;
     property Longitude: Double read dLongitude write dLongitude;
   end;
