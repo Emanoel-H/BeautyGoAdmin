@@ -462,9 +462,25 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Font.Name = 'Segoe UI'
       Font.Style = []
       ImeName = 'edtTelefone'
-      MaxLength = 150
+      MaxLength = 5
       ParentFont = False
       TabOrder = 13
+    end
+    object edtComplemento: TEdit
+      Left = 77
+      Top = 481
+      Width = 106
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 150
+      ParentFont = False
+      TabOrder = 14
     end
   end
   object tbCategorias: TToolBar
