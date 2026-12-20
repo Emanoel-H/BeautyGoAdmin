@@ -5,7 +5,7 @@ uses
   System.Net.HttpClient, System.JSON, System.NetEncoding, System.StrUtils, System.SysUtils;
 type
   TEnderecoEncontrado = record
-    sCep, sCidade: string;
+    sCep, sCidade, sEstado: string;
     dLatitude, dLongitude: Double;
 
   end;
