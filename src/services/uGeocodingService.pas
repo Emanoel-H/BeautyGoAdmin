@@ -15,7 +15,6 @@ type
     private
 
     public
-      function getEndereco(dLat, dLng: double): string;
       function Geocodificar(sCep: string): TEnderecoResponse;
   end;
 
@@ -71,51 +70,6 @@ begin
       end;
     end;
   finally
-    Http.Free;
-  end;
-end;
-
-function TGeocodingService.getEndereco(dLat, dLng: double): string;
-var
-  Http: THttpClient;
-  Response: IHTTPResponse;
-  JSON: TJSONObject;
-  sURL, sEndereco: string;
-begin
-  Http := THTTPClient.Create;
-  try
-    try
-      Http.CustomHeaders['User-Agent'] := 'BeautyGoAdmin/1.0';
-
-      sUrl := 'https://cep.awesomeapi.com.br/search?'+
-              'lat='+FloatToStr(dLat, TFormatSettings.Invariant)+
-              '&lon='+FloatToStr(dLng, TFormatSettings.Invariant);
-
-      Response := Http.Get(sURL);
-
-      if Response.StatusCode <> 200 then
-        Exit;
-
-      JSON := TJSONObject.ParseJSONValue(Response.ContentAsString()) as TJSONObject;
-      try
-        if (JSON <> nil) and (JSON.Count > 0) then
-        begin
-          if not JSON.TryGetValue<string>('display_name', sEndereco) then
-            sEndereco := '';
-        end
-        else
-          raise Exception.Create('Endereço não encontrado conforme as coordenadas.');
-      finally
-        JSON.Free;
-      end;
-    except
-      on E: ENetHttpClientException do
-      begin
-        raise Exception.Create(PChar('Não foi possível acessar o serviço de localização: ' + E.Message));
-      end;
-    end;
-  finally
-    Result := sEndereco;
     Http.Free;
   end;
 end;
