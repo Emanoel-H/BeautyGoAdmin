@@ -364,7 +364,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtCEP: TEdit
       Left = 14
       Top = 326
-      Width = 422
+      Width = 107
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -377,10 +377,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       NumbersOnly = True
       ParentFont = False
       TabOrder = 6
-      ExplicitWidth = 416
     end
     object btnLocalizar: TButton
-      Left = 445
+      Left = 136
       Top = 326
       Width = 65
       Height = 24
@@ -388,7 +387,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Caption = 'Localizar'
       TabOrder = 7
       OnClick = btnLocalizarClick
-      ExplicitLeft = 439
     end
     object tbRaioAtendimento: TTrackBar
       Left = 14
