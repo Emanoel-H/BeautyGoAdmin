@@ -372,6 +372,22 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       TabOrder = 10
       ExplicitWidth = 75
     end
+    object edtLogradouro: TEdit
+      Left = 14
+      Top = 429
+      Width = 254
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 150
+      ParentFont = False
+      TabOrder = 11
+    end
   end
   object tbCategorias: TToolBar
     Left = 0
