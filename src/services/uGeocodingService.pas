@@ -2,7 +2,8 @@ unit uGeocodingService;
 
 interface
 uses
-  System.Net.HttpClient, System.JSON, System.NetEncoding, System.StrUtils, System.SysUtils;
+  System.Net.HttpClient, System.JSON, System.NetEncoding,
+  System.StrUtils, System.SysUtils, System.RegularExpressions;
 type
   TEnderecoResponse = record
     sCep, sCidade, sEstado, sBairro, sLogradouro: string;
@@ -31,6 +32,9 @@ var
 begin
   if Trim(sCep) = '' then
     raise Exception.Create('Digite um CEP para localizar.');
+
+  if (TRegEx.Replace(sCep, '\D', '').Length <> 8) then
+    raise Exception.Create('O CEP deve conter 8 números (NNNNN-NNN)');
 
   Http := THTTPClient.Create;
   try
