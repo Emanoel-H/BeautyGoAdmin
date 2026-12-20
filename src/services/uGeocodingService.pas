@@ -4,7 +4,7 @@ interface
 uses
   System.Net.HttpClient, System.JSON, System.NetEncoding, System.StrUtils, System.SysUtils;
 type
-  TEnderecoEncontrado = record
+  TEnderecoResponse = record
     sCep, sCidade, sEstado, sBairro, sLogradouro: string;
     dLatitude, dLongitude: Double;
     iCodigoIBGE: integer;
