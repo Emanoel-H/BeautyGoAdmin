@@ -39,6 +39,7 @@ type
     lblRaioAtendimento: TLabel;
     tbRaioAtendimento: TTrackBar;
     lblRaioValor: TLabel;
+    edtCidade: TEdit;
     procedure FormCreate(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormShow(Sender: TObject);

@@ -145,8 +145,8 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblEstado: TLabel
-      Left = 182
-      Top = 354
+      Left = 270
+      Top = 355
       Width = 75
       Height = 17
       Caption = 'Estado (UF):'
@@ -318,6 +318,23 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Max = 50
       TabOrder = 8
       OnChange = tbRaioAtendimentoChange
+    end
+    object edtCidade: TEdit
+      Left = 14
+      Top = 377
+      Width = 243
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Enabled = False
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 150
+      ParentFont = False
+      TabOrder = 9
     end
   end
   object tbCategorias: TToolBar
