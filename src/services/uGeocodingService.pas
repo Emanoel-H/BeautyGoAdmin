@@ -87,8 +87,8 @@ begin
     try
       Http.CustomHeaders['User-Agent'] := 'BeautyGoAdmin/1.0';
 
-      sUrl := 'https://nominatim.openstreetmap.org/reverse?&format=json'+
-              '&lat='+FloatToStr(dLat, TFormatSettings.Invariant)+
+      sUrl := 'https://cep.awesomeapi.com.br/search?'+
+              'lat='+FloatToStr(dLat, TFormatSettings.Invariant)+
               '&lon='+FloatToStr(dLng, TFormatSettings.Invariant);
 
       Response := Http.Get(sURL);
