@@ -337,7 +337,6 @@ begin
   edtEmail.Text                     := '';
   edtSenha.Text                     := '';
   edtTelefone.Text                  := '';
-  edtEndereco.Text                  := '';
   edtCEP.Text                       := '';
   edtLogradouro.Text                := '';
   edtCidade.Text                    := '';
