@@ -15,14 +15,14 @@ type
 
     public
       function getEndereco(dLat, dLng: double): string;
-      function Geocodificar(sCep: string): TCoordenada;
+      function Geocodificar(sCep: string): TEnderecoResponse;
   end;
 
 implementation
 
 { TGeocodingService }
 
-function TGeocodingService.Geocodificar(sCep: string): TCoordenada;
+function TGeocodingService.Geocodificar(sCep: string): TEnderecoResponse;
 var
   Http: THttpClient;
   Response: IHTTPResponse;
