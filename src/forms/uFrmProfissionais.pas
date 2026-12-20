@@ -35,7 +35,7 @@ type
     Label2: TLabel;
     btnLocalizar: TButton;
     edtLatitude: TEdit;
-    lblLatitude: TLabel;
+    lblCidade: TLabel;
     Label3: TLabel;
     edtLongitude: TEdit;
     lblRaioAtendimento: TLabel;

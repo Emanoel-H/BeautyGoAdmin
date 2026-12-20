@@ -128,12 +128,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object lblLatitude: TLabel
+    object lblCidade: TLabel
       Left = 14
       Top = 354
-      Width = 55
+      Width = 46
       Height = 17
-      Caption = 'Latitude:'
+      Caption = 'Cidade:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
