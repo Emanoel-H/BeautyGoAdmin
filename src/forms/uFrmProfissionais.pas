@@ -328,32 +328,37 @@ procedure TfrmProfissionaisRegistrar.recebeProfissional(
 begin
   edtSenha.Text := '';
 
-  Profissional.Id                := AProfissional.Id;
-  Profissional.Nome              := AProfissional.Nome;
-  Profissional.Bio               := AProfissional.Bio;
-  Profissional.Email             := AProfissional.Email;
-  Profissional.Telefone          := AProfissional.Telefone;
-  Profissional.Latitude          := AProfissional.Latitude;
-  Profissional.Longitude         := AProfissional.Longitude;
-  Profissional.RaioAtendimentoKm := AProfissional.RaioAtendimentoKm;
+  Profissional.Id                  := AProfissional.Id;
+  Profissional.Nome                := AProfissional.Nome;
+  Profissional.Bio                 := AProfissional.Bio;
+  Profissional.Email               := AProfissional.Email;
+  Profissional.Telefone            := AProfissional.Telefone;
+  Profissional.Endereco.Id         := AProfissional.Endereco.Id;
+  Profissional.Endereco.Cep        := AProfissional.Endereco.Cep;
+  Profissional.Endereco.Latitude   := AProfissional.Endereco.Latitude;
+  Profissional.Endereco.Longitude  := AProfissional.Endereco.Longitude;
+  Profissional.Endereco.Logradouro := AProfissional.Endereco.Logradouro;
+  Profissional.Endereco.Bairro     := AProfissional.Endereco.Bairro;
+  Profissional.Endereco.Cidade     := AProfissional.Endereco.Cidade;
+  Profissional.Endereco.Estado     := AProfissional.Endereco.Estado;
+  Profissional.Endereco.Numero     := AProfissional.Endereco.Numero;
+  Profissional.Endereco.CodigoIBGE := AProfissional.Endereco.CodigoIBGE;
+  Profissional.Endereco.Referencia := AProfissional.Endereco.Referencia;
+  Profissional.RaioAtendimentoKm   := AProfissional.RaioAtendimentoKm;
 
-  edtNome.Text                 := Profissional.Nome;
-  edtEmail.Text                := Profissional.Email;
-  edtTelefone.Text             := FormatarTelefone(Profissional.Telefone);
-  mmBio.Text                   := Profissional.Bio;
-  edtLongitude.Text            := FloatToStr(Profissional.Longitude).Replace('.', FormatSettings.DecimalSeparator);
-  edtLatitude.Text             := FloatToStr(Profissional.Latitude).Replace('.', FormatSettings.DecimalSeparator);
-  nbRaioAtendimento.ValueFloat := Profissional.RaioAtendimentoKm;
-
-  try
-    edtEndereco.Text := GeocodingService.getEndereco(Profissional.Latitude, Profissional.Longitude);
-  except
-    on E: Exception do
-    begin
-      edtEndereco.Text := '';
-      Application.MessageBox(PChar(E.Message), 'Atenção', MB_OK + MB_ICONWARNING);
-    end;
-  end;
+  edtNome.Text                     := Profissional.Nome;
+  edtEmail.Text                    := Profissional.Email;
+  edtTelefone.Text                 := FormatarTelefone(Profissional.Telefone);
+  mmBio.Text                       := Profissional.Bio;
+  tbRaioAtendimento.Position       := Round(Profissional.RaioAtendimentoKm);
+  edtCEP.Text                      := Profissional.Endereco.Cep;
+  edtCidade.Text                   := Profissional.Endereco.Cidade;
+  edtEstado.Text                   := Profissional.Endereco.Estado;
+  edtLogradouro.Text               := Profissional.Endereco.Logradouro;
+  edtBairro.Text                   := Profissional.Endereco.Bairro;
+  edtNumero.Text                   := Profissional.Endereco.Numero;
+  edtComplemento.Text              := Profissional.Endereco.Complemento;
+  mmReferencia.Text                := Profissional.Endereco.Referencia;
 end;
 
 procedure TfrmProfissionaisRegistrar.tbRaioAtendimentoChange(Sender: TObject);
