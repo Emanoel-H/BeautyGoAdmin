@@ -29,8 +29,8 @@ var
   JSON: TJSONArray;
   sURL: string;
 begin
-  if Trim(sEndereco) = '' then
-    raise Exception.Create('Digite um endereço para localizar.');
+  if Trim(sCep) = '' then
+    raise Exception.Create('Digite um CEP para localizar.');
 
   Http := THTTPClient.Create;
   try
