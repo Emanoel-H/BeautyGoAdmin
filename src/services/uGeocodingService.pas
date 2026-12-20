@@ -51,10 +51,16 @@ begin
       JSON := TJSONObject.ParseJSONValue(Response.ContentAsString()) as TJSONArray;
       try
         if (JSON = nil) or (JSON.Count = 0) then
-          raise Exception.Create('Endereço não encontrado. Tente ser mais específico.');
+          raise Exception.Create('CEP não encontrado. Digite um CEP existente.');
 
-        Result.Latitude  := StrToFloat(JSON.Items[0].GetValue<string>('lat'), TFormatSettings.Invariant);
-        Result.Longitude := StrToFloat(JSON.Items[0].GetValue<string>('lon'), TFormatSettings.Invariant);
+        Result.sCep        := JSON.Items[0].GetValue<string>('cep');
+        Result.sCidade     := JSON.Items[0].GetValue<string>('city');
+        Result.sEstado     := JSON.Items[0].GetValue<string>('state');
+        Result.sBairro     := JSON.Items[0].GetValue<string>('district');
+        Result.sLogradouro := JSON.Items[0].GetValue<string>('address');
+        Result.dLatitude   := StrToFloat(JSON.Items[0].GetValue<string>('lat'), TFormatSettings.Invariant);
+        Result.dLongitude  := StrToFloat(JSON.Items[0].GetValue<string>('lon'), TFormatSettings.Invariant);
+        Result.iCodigoIBGE := StrToIntDef(JSON.Items[0].GetValue<string>('city_ibge'), TFormatSettings.Invariant, 0);
       finally
         JSON.Free
       end;
