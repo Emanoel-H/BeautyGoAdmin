@@ -15,7 +15,7 @@ type
     sCep: string;
     sReferencia: string;
     sCidade: string;
-    sCodigoIBGE: string;
+    iCodigoIBGE: integer;
     sEstado: string;
     dLatitude: Double;
     dLongitude: Double;
@@ -28,7 +28,7 @@ type
     property Cep: string read sCep write sCep;
     property Referencia: string read sReferencia write sReferencia;
     property Cidade: string read sCidade write sCidade;
-    property CodigoIBGE: string read sCodigoIBGE write sCodigoIBGE;
+    property CodigoIBGE: integer read iCodigoIBGE write iCodigoIBGE;
     property Estado: string read sEstado write sEstado;
     property Latitude: Double read dLatitude write dLatitude;
     property Longitude: Double read dLongitude write dLongitude;
