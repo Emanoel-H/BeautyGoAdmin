@@ -34,7 +34,6 @@ type
     edtEndereco: TEdit;
     lblCEP: TLabel;
     btnLocalizar: TButton;
-    edtLatitude: TEdit;
     lblCidade: TLabel;
     lblEstado: TLabel;
     edtLongitude: TEdit;
