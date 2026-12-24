@@ -371,6 +371,7 @@ begin
               'enderecos.referencia,                                   '+
               'enderecos.cidade,                                       '+
               'enderecos.codigo_ibge,                                  '+
+              'enderecos.cep,                                          '+
               'enderecos.estado                                        '+
               'FROM profissionais                                      '+
               'LEFT JOIN enderecos                                     '+
