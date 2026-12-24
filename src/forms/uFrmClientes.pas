@@ -21,7 +21,6 @@ type
     edtSenha: TEdit;
     edtTelefone: TEdit;
     cbxMostrarSenha: TCheckBox;
-    edtEndereco: TEdit;
     btnLocalizar: TButton;
     tbCategorias: TToolBar;
     btnVoltar: TToolButton;
@@ -45,6 +44,7 @@ type
     edtComplemento: TEdit;
     lblReferencia: TLabel;
     mmReferencia: TMemo;
+    edtCEP: TEdit;
     procedure FormCreate(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormShow(Sender: TObject);

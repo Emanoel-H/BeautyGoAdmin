@@ -101,7 +101,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Top = 203
       Width = 27
       Height = 17
-      Caption = 'Cep:'
+      Caption = 'CEP:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
@@ -304,30 +304,14 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       TabOrder = 3
       OnClick = cbxMostrarSenhaClick
     end
-    object edtEndereco: TEdit
-      Left = 14
-      Top = 222
-      Width = 139
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ImeName = 'edtTelefone'
-      MaxLength = 150
-      ParentFont = False
-      TabOrder = 5
-    end
     object btnLocalizar: TButton
       Left = 176
-      Top = 222
+      Top = 226
       Width = 65
       Height = 24
       Anchors = [akTop, akRight]
       Caption = 'Localizar'
-      TabOrder = 6
+      TabOrder = 5
       OnClick = btnLocalizarClick
     end
     object edtCidade: TEdit
@@ -345,7 +329,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 100
       ParentFont = False
-      TabOrder = 7
+      TabOrder = 6
     end
     object edtEstado: TEdit
       Left = 283
@@ -362,7 +346,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 10
       ParentFont = False
-      TabOrder = 8
+      TabOrder = 7
     end
     object edtLogradouro: TEdit
       Left = 14
@@ -378,7 +362,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 100
       ParentFont = False
-      TabOrder = 9
+      TabOrder = 8
     end
     object edtBairro: TEdit
       Left = 283
@@ -394,7 +378,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 100
       ParentFont = False
-      TabOrder = 10
+      TabOrder = 9
     end
     object edtNumero: TEdit
       Left = 14
@@ -410,7 +394,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 5
       ParentFont = False
-      TabOrder = 11
+      TabOrder = 10
     end
     object edtComplemento: TEdit
       Left = 78
@@ -426,7 +410,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ImeName = 'edtTelefone'
       MaxLength = 16
       ParentFont = False
-      TabOrder = 12
+      TabOrder = 11
     end
     object mmReferencia: TMemo
       Left = 187
@@ -434,6 +418,23 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Width = 288
       Height = 60
       Anchors = [akLeft, akTop, akRight]
+      TabOrder = 12
+    end
+    object edtCEP: TEdit
+      Left = 14
+      Top = 226
+      Width = 139
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 9
+      NumbersOnly = True
+      ParentFont = False
       TabOrder = 13
     end
   end
