@@ -142,12 +142,21 @@ end;
 procedure TfrmClientesRegistrar.btnLocalizarClick(Sender: TObject);
 begin
   try
-    EnderecoResponse  := GeocodingService.Geocodificar(edtCep.Text);
-    Cliente.Latitude  := EnderecoResponse.Latitude;
-    Cliente.Longitude := EnderecoResponse.Longitude;
+    EnderecoResponse            := GeocodingService.Geocodificar(edtCep.Text);
 
-    edtLatitude.Text  := FloatToStr(Cliente.Latitude);
-    edtLongitude.Text := FloatToStr(Cliente.Longitude);
+    Cliente.Endereco.Cep        := EnderecoResponse.sCep;
+    Cliente.Endereco.Cidade     := EnderecoResponse.sCidade;
+    Cliente.Endereco.Estado     := EnderecoResponse.sEstado;
+    Cliente.Endereco.Bairro     := EnderecoResponse.sBairro;
+    Cliente.Endereco.Logradouro := EnderecoResponse.sLogradouro;
+    Cliente.Endereco.Latitude   := EnderecoResponse.dLatitude;
+    Cliente.Endereco.Longitude  := EnderecoResponse.dLongitude;
+    Cliente.Endereco.CodigoIBGE := EnderecoResponse.iCodigoIBGE;
+
+    edtCidade.Text     := Cliente.Endereco.Cidade;
+    edtEstado.Text     := Cliente.Endereco.Estado;
+    edtLogradouro.Text := Cliente.Endereco.Logradouro;
+    edtBairro.Text     := Cliente.Endereco.Bairro;
   except
     on E: Exception do
     begin
