@@ -16,8 +16,6 @@ type
     lblSenha: TLabel;
     lblTelefone: TLabel;
     lblCep: TLabel;
-    lblLatitude: TLabel;
-    Label3: TLabel;
     edtNome: TEdit;
     edtEmail: TEdit;
     edtSenha: TEdit;
@@ -25,8 +23,6 @@ type
     cbxMostrarSenha: TCheckBox;
     edtEndereco: TEdit;
     btnLocalizar: TButton;
-    edtLatitude: TEdit;
-    edtLongitude: TEdit;
     tbCategorias: TToolBar;
     btnVoltar: TToolButton;
     btnCancelar: TToolButton;

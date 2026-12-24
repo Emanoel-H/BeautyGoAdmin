@@ -112,38 +112,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object lblLatitude: TLabel
-      Left = 14
-      Top = 251
-      Width = 55
-      Height = 17
-      Caption = 'Latitude:'
-      Color = clWhite
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clWhite
-      Font.Height = -13
-      Font.Name = 'Segoe UI'
-      Font.Style = [fsBold]
-      Font.Quality = fqClearType
-      ParentColor = False
-      ParentFont = False
-    end
-    object Label3: TLabel
-      Left = 169
-      Top = 251
-      Width = 67
-      Height = 17
-      Caption = 'Longitude:'
-      Color = clWhite
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clWhite
-      Font.Height = -13
-      Font.Name = 'Segoe UI'
-      Font.Style = [fsBold]
-      Font.Quality = fqClearType
-      ParentColor = False
-      ParentFont = False
-    end
     object edtNome: TEdit
       Left = 14
       Top = 33
@@ -251,44 +219,6 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       TabOrder = 6
       OnClick = btnLocalizarClick
       ExplicitLeft = 380
-    end
-    object edtLatitude: TEdit
-      Left = 14
-      Top = 273
-      Width = 136
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ImeName = 'edtTelefone'
-      MaxLength = 150
-      NumbersOnly = True
-      ParentFont = False
-      ReadOnly = True
-      TabOrder = 7
-      ExplicitWidth = 130
-    end
-    object edtLongitude: TEdit
-      Left = 169
-      Top = 273
-      Width = 148
-      Height = 23
-      Anchors = [akLeft, akTop, akRight]
-      Font.Charset = DEFAULT_CHARSET
-      Font.Color = clBlack
-      Font.Height = -12
-      Font.Name = 'Segoe UI'
-      Font.Style = []
-      ImeName = 'edtTelefone'
-      MaxLength = 150
-      NumbersOnly = True
-      ParentFont = False
-      ReadOnly = True
-      TabOrder = 8
-      ExplicitWidth = 142
     end
   end
   object tbCategorias: TToolBar
