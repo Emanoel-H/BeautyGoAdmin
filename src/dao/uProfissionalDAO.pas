@@ -163,6 +163,7 @@ begin
       Profissional.Endereco.Numero      := fGet.FieldByName('numero').AsString;
       Profissional.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
       Profissional.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
+      Profissional.Endereco.Cep         := fGet.FieldByName('cep').AsString;
       Profissional.Endereco.Complemento := fGet.FieldByName('complemento').AsString;
       Profissional.Endereco.CodigoIBGE  := fGet.FieldByName('codigo_ibge').AsInteger;
       Profissional.Endereco.Estado      := fGet.FieldByName('estado').AsString;
