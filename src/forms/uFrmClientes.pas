@@ -142,7 +142,7 @@ end;
 procedure TfrmClientesRegistrar.btnLocalizarClick(Sender: TObject);
 begin
   try
-    EnderecoResponse        := GeocodingService.Geocodificar(edtEndereco.Text);
+    EnderecoResponse  := GeocodingService.Geocodificar(edtCep.Text);
     Cliente.Latitude  := EnderecoResponse.Latitude;
     Cliente.Longitude := EnderecoResponse.Longitude;
 
