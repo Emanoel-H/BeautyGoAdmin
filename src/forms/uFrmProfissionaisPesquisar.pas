@@ -62,14 +62,24 @@ procedure TfrmProfissionaisPesquisar.btnConfirmarClick(Sender: TObject);
 begin
   if (frmProfissionaisRegistrar <> nil) and not (fdqProfissionais.IsEmpty) then
   begin
-    Profissional.Id                := dbgProfissionais.DataSource.DataSet.FieldByName('id').AsInteger;
-    Profissional.Nome              := dbgProfissionais.DataSource.DataSet.FieldByName('nome').AsString;
-    Profissional.Bio               := dbgProfissionais.DataSource.DataSet.FieldByName('bio').AsString;
-    Profissional.Email             := dbgProfissionais.DataSource.DataSet.FieldByName('email').AsString;
-    Profissional.Telefone          := dbgProfissionais.DataSource.DataSet.FieldByName('telefone').AsString;
-    Profissional.Latitude          := dbgProfissionais.DataSource.DataSet.FieldByName('latitude').AsFloat;
-    Profissional.Longitude         := dbgProfissionais.DataSource.DataSet.FieldByName('longitude').AsFloat;
-    Profissional.RaioAtendimentoKm := dbgProfissionais.DataSource.DataSet.FieldByName('raio').AsFloat;
+    Profissional.Id                   := dbgProfissionais.DataSource.DataSet.FieldByName('id').AsInteger;
+    Profissional.Nome                 := dbgProfissionais.DataSource.DataSet.FieldByName('nome').AsString;
+    Profissional.Bio                  := dbgProfissionais.DataSource.DataSet.FieldByName('bio').AsString;
+    Profissional.Email                := dbgProfissionais.DataSource.DataSet.FieldByName('email').AsString;
+    Profissional.Telefone             := dbgProfissionais.DataSource.DataSet.FieldByName('telefone').AsString;
+    Profissional.Endereco.Id          := dbgProfissionais.DataSource.DataSet.FieldByName('endereco_id').AsInteger;
+    Profissional.Endereco.Complemento := dbgProfissionais.DataSource.DataSet.FieldByName('complemento').AsString;
+    Profissional.Endereco.Cep         := dbgProfissionais.DataSource.DataSet.FieldByName('cep').AsString;
+    Profissional.Endereco.Latitude    := dbgProfissionais.DataSource.DataSet.FieldByName('latitude').AsFloat;
+    Profissional.Endereco.Longitude   := dbgProfissionais.DataSource.DataSet.FieldByName('longitude').AsFloat;
+    Profissional.Endereco.Logradouro  := dbgProfissionais.DataSource.DataSet.FieldByName('logradouro').AsString;
+    Profissional.Endereco.Bairro      := dbgProfissionais.DataSource.DataSet.FieldByName('bairro').AsString;
+    Profissional.Endereco.Cidade      := dbgProfissionais.DataSource.DataSet.FieldByName('cidade').AsString;
+    Profissional.Endereco.Estado      := dbgProfissionais.DataSource.DataSet.FieldByName('estado').AsString;
+    Profissional.Endereco.Numero      := dbgProfissionais.DataSource.DataSet.FieldByName('numero').AsString;
+    Profissional.Endereco.CodigoIBGE  := dbgProfissionais.DataSource.DataSet.FieldByName('codigo_ibge').AsInteger;
+    Profissional.Endereco.Referencia  := dbgProfissionais.DataSource.DataSet.FieldByName('referencia').AsString;
+    Profissional.RaioAtendimentoKm    := dbgProfissionais.DataSource.DataSet.FieldByName('raio').AsFloat;
 
     frmProfissionaisRegistrar.recebeProfissional(Profissional);
     Close;
