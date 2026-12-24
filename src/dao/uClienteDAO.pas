@@ -247,6 +247,7 @@ begin
               'enderecos.referencia,                              '+
               'enderecos.cidade,                                  '+
               'enderecos.codigo_ibge,                             '+
+              'enderecos.cep,                                     '+
               'enderecos.estado                                   '+
               'FROM clientes                                      '+
               'LEFT JOIN enderecos                                '+
