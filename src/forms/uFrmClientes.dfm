@@ -80,7 +80,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object Label1: TLabel
+    object lblTelefone: TLabel
       Left = 14
       Top = 147
       Width = 57
@@ -147,7 +147,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 365
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -159,12 +159,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 359
+      ExplicitWidth = 353
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 365
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -176,12 +176,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 1
-      ExplicitWidth = 359
+      ExplicitWidth = 353
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 142
+      Width = 136
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -194,12 +194,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 2
-      ExplicitWidth = 136
+      ExplicitWidth = 130
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 142
+      Width = 136
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -213,7 +213,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       TabOrder = 4
       OnExit = edtTelefoneExit
-      ExplicitWidth = 136
+      ExplicitWidth = 130
     end
     object cbxMostrarSenha: TCheckBox
       Left = 176
@@ -227,7 +227,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 222
-      Width = 365
+      Width = 359
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -239,10 +239,10 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 5
-      ExplicitWidth = 359
+      ExplicitWidth = 353
     end
     object btnLocalizar: TButton
-      Left = 392
+      Left = 386
       Top = 222
       Width = 65
       Height = 24
@@ -250,12 +250,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Caption = 'Localizar'
       TabOrder = 6
       OnClick = btnLocalizarClick
-      ExplicitLeft = 386
+      ExplicitLeft = 380
     end
     object edtLatitude: TEdit
       Left = 14
       Top = 273
-      Width = 142
+      Width = 136
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -269,12 +269,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 7
-      ExplicitWidth = 136
+      ExplicitWidth = 130
     end
     object edtLongitude: TEdit
       Left = 169
       Top = 273
-      Width = 154
+      Width = 148
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -288,7 +288,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentFont = False
       ReadOnly = True
       TabOrder = 8
-      ExplicitWidth = 148
+      ExplicitWidth = 142
     end
   end
   object tbCategorias: TToolBar
