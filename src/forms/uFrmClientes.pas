@@ -15,7 +15,7 @@ type
     lblEmail: TLabel;
     lblSenha: TLabel;
     lblTelefone: TLabel;
-    Label2: TLabel;
+    lblCep: TLabel;
     lblLatitude: TLabel;
     Label3: TLabel;
     edtNome: TEdit;

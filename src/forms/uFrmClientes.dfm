@@ -96,12 +96,12 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentColor = False
       ParentFont = False
     end
-    object Label2: TLabel
+    object lblCep: TLabel
       Left = 14
       Top = 203
-      Width = 60
+      Width = 27
       Height = 17
-      Caption = 'Endere'#231'o:'
+      Caption = 'Cep:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
