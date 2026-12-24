@@ -131,6 +131,46 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
         FieldName = 'raio'
         Title.Caption = 'Raio'
         Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'endereco_id'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'logradouro'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'bairro'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'complemento'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'referencia'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'cidade'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'codigo_ibge'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'estado'
+        Visible = False
       end>
   end
   object pnMenu: TPanel
@@ -142,6 +182,7 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
     Color = clBlack
     ParentBackground = False
     TabOrder = 1
+    ExplicitWidth = 829
     object lblCodigo: TLabel
       Left = 6
       Top = 2
@@ -221,6 +262,8 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
     Color = clBlack
     ParentBackground = False
     TabOrder = 2
+    ExplicitTop = 575
+    ExplicitWidth = 829
     object pnRegistros: TPanel
       Left = 1
       Top = 1
@@ -284,6 +327,7 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
     ParentColor = False
     ParentFont = False
     TabOrder = 3
+    ExplicitWidth = 829
     object btnVoltar: TToolButton
       Left = 0
       Top = 0
