@@ -95,12 +95,12 @@ begin
   try
     fSet.Connection := FConexao;
 
-    sSQL := 'INSERT INTO enderecos                                                '+
-            '(logradouro, bairro, numero, referencia, cidade,                     '+
-            'codigo_ibge, estado, longitude, latitude, complemento)               '+
-            'VALUES(:logradouro,  :bairro, :numero, :referencia,                  '+
-            ':cidade, :codigo_ibge, :estado, :longitude, :latitude, :complemento) '+
-            'RETURNING id;                                                        ';
+    sSQL := 'INSERT INTO enderecos                                             '+
+            '(logradouro, bairro, numero, referencia, cidade,                  '+
+            'codigo_ibge, estado, longitude, latitude, complemento, cep)       '+
+            'VALUES(:logradouro,  :bairro, :numero, :referencia, :cidade,      '+
+            ':codigo_ibge, :estado, :longitude, :latitude, :complemento, :cep) '+
+            'RETURNING id;                                                     ';
 
     fSet.Close;
     fSet.SQL.Clear;
@@ -115,6 +115,7 @@ begin
     fSet.ParamByName('estado').AsString       := AEntidade.Estado;
     fSet.ParamByName('longitude').AsFloat     := AEntidade.Longitude;
     fSet.ParamByName('latidade').AsFloat      := AEntidade.Latitude;
+    fSet.ParamByName('cep').AsString          := AEntidade.Cep;
     fSet.Open;
 
     Result := fSet.FieldByName('id').AsLargeInt;
