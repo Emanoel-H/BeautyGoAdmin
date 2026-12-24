@@ -92,6 +92,7 @@ begin
             'enderecos.referencia,                              '+
             'enderecos.cidade,                                  '+
             'enderecos.codigo_ibge,                             '+
+            'enderecos.cep,                                     '+
             'enderecos.estado                                   '+
             'FROM clientes                                      '+
             'LEFT JOIN enderecos                                '+
@@ -121,6 +122,7 @@ begin
       Cliente.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
       Cliente.Endereco.Complemento := fGet.FieldByName('complemento').AsString;
       Cliente.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
+      Cliente.Endereco.Cep         := fGet.FieldByName('cep').AsString;
       Cliente.Endereco.CodigoIBGE  := fGet.FieldByName('codigo_ibge').AsInteger;
       Cliente.Endereco.Estado      := fGet.FieldByName('estado').AsString;
 
