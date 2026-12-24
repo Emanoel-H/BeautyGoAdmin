@@ -4,8 +4,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Clientes'
-  ClientHeight = 369
-  ClientWidth = 476
+  ClientHeight = 530
+  ClientWidth = 479
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
@@ -20,8 +20,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
   object pnPrincipal: TPanel
     Left = 0
     Top = 56
-    Width = 476
-    Height = 313
+    Width = 479
+    Height = 474
     Align = alClient
     Color = clBlack
     Enabled = False
@@ -30,8 +30,8 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     ExplicitWidth = 470
     ExplicitHeight = 304
     DesignSize = (
-      476
-      313)
+      479
+      474)
     object lblName: TLabel
       Left = 14
       Top = 14
@@ -112,10 +112,122 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       ParentColor = False
       ParentFont = False
     end
+    object lblCidade: TLabel
+      Left = 14
+      Top = 258
+      Width = 46
+      Height = 17
+      Caption = 'Cidade:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblEstado: TLabel
+      Left = 283
+      Top = 259
+      Width = 75
+      Height = 17
+      Caption = 'Estado (UF):'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblLogradouro: TLabel
+      Left = 14
+      Top = 310
+      Width = 76
+      Height = 17
+      Caption = 'Logradouro:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblBairro: TLabel
+      Left = 283
+      Top = 311
+      Width = 41
+      Height = 17
+      Caption = 'Bairro:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblNumero: TLabel
+      Left = 14
+      Top = 362
+      Width = 54
+      Height = 17
+      Caption = 'N'#250'mero:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblComplemento: TLabel
+      Left = 81
+      Top = 362
+      Width = 91
+      Height = 17
+      Caption = 'Complemento:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblReferencia: TLabel
+      Left = 190
+      Top = 362
+      Width = 68
+      Height = 17
+      Caption = 'Refer'#234'ncia:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 359
+      Width = 362
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -132,7 +244,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 359
+      Width = 362
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -149,7 +261,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 136
+      Width = 139
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -167,7 +279,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 136
+      Width = 139
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -195,7 +307,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
     object edtEndereco: TEdit
       Left = 14
       Top = 222
-      Width = 359
+      Width = 139
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -207,10 +319,9 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 5
-      ExplicitWidth = 353
     end
     object btnLocalizar: TButton
-      Left = 386
+      Left = 176
       Top = 222
       Width = 65
       Height = 24
@@ -218,13 +329,118 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Caption = 'Localizar'
       TabOrder = 6
       OnClick = btnLocalizarClick
-      ExplicitLeft = 380
+    end
+    object edtCidade: TEdit
+      Left = 14
+      Top = 281
+      Width = 227
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Enabled = False
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 100
+      ParentFont = False
+      TabOrder = 7
+    end
+    object edtEstado: TEdit
+      Left = 283
+      Top = 281
+      Width = 75
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Enabled = False
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 10
+      ParentFont = False
+      TabOrder = 8
+    end
+    object edtLogradouro: TEdit
+      Left = 14
+      Top = 333
+      Width = 251
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 100
+      ParentFont = False
+      TabOrder = 9
+    end
+    object edtBairro: TEdit
+      Left = 283
+      Top = 333
+      Width = 93
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 100
+      ParentFont = False
+      TabOrder = 10
+    end
+    object edtNumero: TEdit
+      Left = 14
+      Top = 385
+      Width = 54
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 5
+      ParentFont = False
+      TabOrder = 11
+    end
+    object edtComplemento: TEdit
+      Left = 78
+      Top = 385
+      Width = 103
+      Height = 23
+      Anchors = [akLeft, akTop, akRight]
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clBlack
+      Font.Height = -12
+      Font.Name = 'Segoe UI'
+      Font.Style = []
+      ImeName = 'edtTelefone'
+      MaxLength = 16
+      ParentFont = False
+      TabOrder = 12
+    end
+    object mmReferencia: TMemo
+      Left = 187
+      Top = 385
+      Width = 288
+      Height = 60
+      Anchors = [akLeft, akTop, akRight]
+      TabOrder = 13
     end
   end
   object tbCategorias: TToolBar
     Left = 0
     Top = 0
-    Width = 476
+    Width = 479
     Height = 56
     ButtonHeight = 62
     ButtonWidth = 67
