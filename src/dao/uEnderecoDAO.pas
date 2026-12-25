@@ -98,7 +98,7 @@ begin
     fSet.ParamByName('codigo_ibge').AsInteger := AEntidade.CodigoIBGE;
     fSet.ParamByName('estado').AsString       := AEntidade.Estado;
     fSet.ParamByName('longitude').AsFloat     := AEntidade.Longitude;
-    fSet.ParamByName('latidade').AsFloat      := AEntidade.Latitude;
+    fSet.ParamByName('latitude').AsFloat      := AEntidade.Latitude;
     fSet.ParamByName('cep').AsString          := AEntidade.Cep;
     fSet.Open;
 
