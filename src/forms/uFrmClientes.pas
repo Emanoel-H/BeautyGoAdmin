@@ -312,28 +312,34 @@ procedure TfrmClientesRegistrar.recebeCliente(ACliente: TCliente);
 begin
   edtSenha.Text := '';
 
-  Cliente.Id        := ACliente.Id;
-  Cliente.Nome      := ACliente.Nome;
-  Cliente.Email     := ACliente.Email;
-  Cliente.Telefone  := ACliente.Telefone;
-  Cliente.Latitude  := ACliente.Latitude;
-  Cliente.Longitude := ACliente.Longitude;
+  Cliente.Id                   := ACliente.Id;
+  Cliente.Nome                 := ACliente.Nome;
+  Cliente.Email                := ACliente.Email;
+  Cliente.Telefone             := ACliente.Telefone;
+  Cliente.Endereco.Id          := ACliente.Endereco.Id;
+  Cliente.Endereco.Complemento := ACliente.Endereco.Complemento;
+  Cliente.Endereco.Cep         := ACliente.Endereco.Cep;
+  Cliente.Endereco.Latitude    := ACliente.Endereco.Latitude;
+  Cliente.Endereco.Longitude   := ACliente.Endereco.Longitude;
+  Cliente.Endereco.Logradouro  := ACliente.Endereco.Logradouro;
+  Cliente.Endereco.Bairro      := ACliente.Endereco.Bairro;
+  Cliente.Endereco.Cidade      := ACliente.Endereco.Cidade;
+  Cliente.Endereco.Estado      := ACliente.Endereco.Estado;
+  Cliente.Endereco.Numero      := ACliente.Endereco.Numero;
+  Cliente.Endereco.CodigoIBGE  := ACliente.Endereco.CodigoIBGE;
+  Cliente.Endereco.Referencia  := ACliente.Endereco.Referencia;
 
-  edtNome.Text      := Cliente.Nome;
-  edtEmail.Text     := Cliente.Email;
-  edtTelefone.Text  := FormatarTelefone(Cliente.Telefone);
-  edtLongitude.Text := FloatToStr(Cliente.Longitude).Replace('.', FormatSettings.DecimalSeparator);
-  edtLatitude.Text  := FloatToStr(Cliente.Latitude).Replace('.', FormatSettings.DecimalSeparator);
-
-  try
-    edtEndereco.Text := GeocodingService.getEndereco(Cliente.Latitude, Cliente.Longitude);
-  except
-    on E: Exception do
-    begin
-      edtEndereco.Text := '';
-      Application.MessageBox(PChar(E.Message), 'Atenção', MB_OK + MB_ICONWARNING);
-    end;
-  end;
+  edtNome.Text                 := Cliente.Nome;
+  edtEmail.Text                := Cliente.Email;
+  edtTelefone.Text             := FormatarTelefone(Cliente.Telefone);
+  edtCEP.Text                  := Cliente.Endereco.Cep;
+  edtCidade.Text               := Cliente.Endereco.Cidade;
+  edtEstado.Text               := Cliente.Endereco.Estado;
+  edtLogradouro.Text           := Cliente.Endereco.Logradouro;
+  edtBairro.Text               := Cliente.Endereco.Bairro;
+  edtNumero.Text               := Cliente.Endereco.Numero;
+  edtComplemento.Text          := Cliente.Endereco.Complemento;
+  mmReferencia.Text            := Cliente.Endereco.Referencia;
 end;
 
 end.
