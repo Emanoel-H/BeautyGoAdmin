@@ -274,22 +274,38 @@ end;
 
 procedure TfrmClientesRegistrar.limparCampos;
 begin
-  Cliente.Id                := 0;
-  Cliente.Nome              := '';
-  Cliente.Telefone          := '';
-  Cliente.Email             := '';
-  Cliente.Senha             := '';
-  Cliente.Codigo            := '';
-  Cliente.Latitude          := 0;
-  Cliente.Longitude         := 0;
+  Cliente.Id                   := 0;
+  Cliente.Nome                 := '';
+  Cliente.Telefone             := '';
+  Cliente.Email                := '';
+  Cliente.Senha                := '';
+  Cliente.Codigo               := '';
+  Cliente.Endereco.Id          := 0;
+  Cliente.Endereco.CodigoIBGE  := 0;
+  Cliente.Endereco.Latitude    := 0;
+  Cliente.Endereco.Longitude   := 0;
+  Cliente.Endereco.Complemento := '';
+  Cliente.Endereco.Cep         := '';
+  Cliente.Endereco.Logradouro  := '';
+  Cliente.Endereco.Bairro      := '';
+  Cliente.Endereco.Cidade      := '';
+  Cliente.Endereco.Estado      := '';
+  Cliente.Endereco.Numero      := '';
+  Cliente.Endereco.Referencia  := '';
 
-  edtNome.Text            := '';
-  edtEmail.Text           := '';
-  edtSenha.Text           := '';
-  edtTelefone.Text        := '';
-  edtEndereco.Text        := '';
-  edtLatitude.Text        := '';
-  edtLongitude.Text       := '';
+  edtNome.Text                 := '';
+  edtEmail.Text                := '';
+  edtSenha.Text                := '';
+  edtTelefone.Text             := '';
+  edtCEP.Text                  := '';
+  edtLogradouro.Text           := '';
+  edtCidade.Text               := '';
+  edtEstado.Text               := '';
+  edtNumero.Text               := '';
+  edtComplemento.Text          := '';
+  edtBairro.Text               := '';
+
+  mmReferencia.Clear;
 end;
 
 procedure TfrmClientesRegistrar.recebeCliente(ACliente: TCliente);
