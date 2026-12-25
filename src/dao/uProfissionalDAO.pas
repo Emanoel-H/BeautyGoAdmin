@@ -159,6 +159,7 @@ begin
       Profissional.Endereco.Latitude    := fGet.FieldByName('latitude').AsFloat;
       Profissional.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
       Profissional.Endereco.Bairro      := fGet.FieldByName('bairro').AsString;
+      Profissional.Endereco.Logradouro  := fGet.FieldByName('logradouro').AsString;
       Profissional.Endereco.Numero      := fGet.FieldByName('numero').AsString;
       Profissional.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
       Profissional.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
