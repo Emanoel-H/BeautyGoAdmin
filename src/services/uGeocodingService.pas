@@ -43,7 +43,7 @@ begin
     try
       Http.CustomHeaders['User-Agent'] := 'BeautyGoAdmin/1.0';
 
-      sUrl := 'https://cep.awesomeapi.com.br/json/' + TNetEncoding.URL.Encode(Trim(sCep));
+      sUrl := 'https://cep.awesomeapi.com.br/json/' + TNetEncoding.URL.Encode(Trim(sCepLimpo));
 
       Response := Http.Get(sURL);
 
