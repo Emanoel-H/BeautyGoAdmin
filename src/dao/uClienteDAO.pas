@@ -118,7 +118,7 @@ begin
       Cliente.Endereco.Longitude   := fGet.FieldByName('longitude').AsFloat;
       Cliente.Endereco.Logradouro  := fGet.FieldByName('logradouro').AsString;
       Cliente.Endereco.Bairro      := fGet.FieldByName('bairro').AsString;
-      Cliente.Endereco.Numero      := fGet.FieldByName('bairro').AsString;
+      Cliente.Endereco.Numero      := fGet.FieldByName('numero').AsString;
       Cliente.Endereco.Referencia  := fGet.FieldByName('referencia').AsString;
       Cliente.Endereco.Complemento := fGet.FieldByName('complemento').AsString;
       Cliente.Endereco.Cidade      := fGet.FieldByName('cidade').AsString;
