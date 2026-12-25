@@ -150,6 +150,7 @@ begin
     dsClientes.DataSet := nil;
     FreeAndNil(fdqClientes);
 
+    dsClientes.Free;
     Cliente.Free;
     Service.Free;
   finally
