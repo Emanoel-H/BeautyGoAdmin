@@ -55,6 +55,7 @@ begin
     fSet.ParamByName('complemento').AsString  := AEntidade.Complemento;
     fSet.ParamByName('codigo_ibge').AsInteger := AEntidade.CodigoIBGE;
     fSet.ParamByName('estado').AsString       := AEntidade.Estado;
+    fSet.ParamByName('referencia').AsString   := AEntidade.Referencia;
     fSet.ParamByName('longitude').AsFloat     := AEntidade.Longitude;
     fSet.ParamByName('latitude').AsFloat      := AEntidade.Latitude;
     fSet.ParamByName('id').AsInteger          := AEntidade.Id;
