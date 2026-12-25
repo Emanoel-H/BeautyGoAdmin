@@ -33,7 +33,7 @@ end;
 
 destructor TClienteService.Destroy;
 begin
-
+  EnderecoService.Free;
   inherited;
 end;
 
