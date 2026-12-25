@@ -16,6 +16,7 @@ type
       fEndereco: TEndereco;
     public
       constructor Create();
+      destructor Destroy; override;
 
       property Id: Int64 read iId write iId;
       property Nome: string read sNome write sNome;
@@ -32,6 +33,12 @@ implementation
 constructor TCliente.Create;
 begin
   fEndereco := TEndereco.Create;
+end;
+
+destructor TCliente.Destroy;
+begin
+  fEndereco.Free;
+  inherited;
 end;
 
 end.
