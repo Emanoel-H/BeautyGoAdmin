@@ -26,13 +26,16 @@ function TGeocodingService.Geocodificar(sCep: string): TEnderecoResponse;
 var
   Http: THttpClient;
   Response: IHTTPResponse;
-  JSON: TJSONArray;
-  sURL: string;
+  JSON: TJSONObject;
+  JSONValue: TJSONValue;
+  sURL, sCepLimpo: string;
 begin
   if Trim(sCep) = '' then
     raise Exception.Create('Digite um CEP para localizar.');
 
-  if (TRegEx.Replace(sCep, '\D', '').Length <> 8) then
+  sCepLimpo := TRegEx.Replace(sCep, '\D', '');
+
+  if (sCepLimpo.Length <> 8) then
     raise Exception.Create('O CEP deve conter 8 números (NNNNN-NNN)');
 
   Http := THTTPClient.Create;
@@ -40,28 +43,37 @@ begin
     try
       Http.CustomHeaders['User-Agent'] := 'BeautyGoAdmin/1.0';
 
-      sUrl := 'https://cep.awesomeapi.com.br/json/' +
-              TNetEncoding.URL.Encode(Trim(sCep));
+      sUrl := 'https://cep.awesomeapi.com.br/json/' + TNetEncoding.URL.Encode(Trim(sCep));
 
       Response := Http.Get(sURL);
+
+      if Response.StatusCode = 400 then
+        raise Exception.Create('CEP não encontrado. Digite um CEP existente.');
+
       if Response.StatusCode <> 200 then
         raise Exception.CreateFmt('Serviço de localização indisponível (HTTP %d)', [Response.StatusCode]);
 
-      JSON := TJSONObject.ParseJSONValue(Response.ContentAsString()) as TJSONArray;
-      try
-        if (JSON = nil) or (JSON.Count = 0) then
-          raise Exception.Create('CEP não encontrado. Digite um CEP existente.');
+      JSONValue := TJSONObject.ParseJSONValue(Response.ContentAsString());
 
-        Result.sCep        := JSON.Items[0].GetValue<string>('cep');
-        Result.sCidade     := JSON.Items[0].GetValue<string>('city');
-        Result.sEstado     := JSON.Items[0].GetValue<string>('state');
-        Result.sBairro     := JSON.Items[0].GetValue<string>('district');
-        Result.sLogradouro := JSON.Items[0].GetValue<string>('address');
-        Result.dLatitude   := StrToFloat(JSON.Items[0].GetValue<string>('lat'), TFormatSettings.Invariant);
-        Result.dLongitude  := StrToFloat(JSON.Items[0].GetValue<string>('lon'), TFormatSettings.Invariant);
-        Result.iCodigoIBGE := StrToIntDef(JSON.Items[0].GetValue<string>('city_ibge'), 0);
+      if JSONValue = nil then
+        raise Exception.Create('Resposta inválida do serviço de localização!');
+
+      try
+        if not (JSONValue is TJSONObject) then
+          raise Exception.Create('Formato de resposta inesperado do serviço de localização.');
+
+        JSON := TJSONObject(JSONValue);
+
+        Result.sCep        := JSON.GetValue<string>('cep', '');
+        Result.sCidade     := JSON.GetValue<string>('city', '');
+        Result.sEstado     := JSON.GetValue<string>('state', '');
+        Result.sBairro     := JSON.GetValue<string>('district', '');
+        Result.sLogradouro := JSON.GetValue<string>('address', '');
+        Result.dLatitude   := StrToFloatDef(JSON.GetValue<string>('lat', ''), 0, TFormatSettings.Invariant);
+        Result.dLongitude  := StrToFloatDef(JSON.GetValue<string>('lon', ''), 0, TFormatSettings.Invariant);
+        Result.iCodigoIBGE := StrToIntDef(JSON.GetValue<string>('city_ibge', ''), 0);
       finally
-        JSON.Free
+        JSONValue.Free;
       end;
     except
       on E: ENetHttpClientException do

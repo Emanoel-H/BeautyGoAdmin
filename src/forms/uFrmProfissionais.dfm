@@ -241,7 +241,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblComplemento: TLabel
-      Left = 105
+      Left = 122
       Top = 458
       Width = 91
       Height = 17
@@ -257,7 +257,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblReferencia: TLabel
-      Left = 214
+      Left = 268
       Top = 458
       Width = 68
       Height = 17
@@ -417,8 +417,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtEstado: TEdit
       Left = 351
       Top = 377
-      Width = 75
+      Width = 106
       Height = 23
+      Alignment = taRightJustify
       Anchors = [akLeft, akTop, akRight]
       Enabled = False
       Font.Charset = DEFAULT_CHARSET
@@ -466,8 +467,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtNumero: TEdit
       Left = 14
       Top = 481
-      Width = 76
+      Width = 102
       Height = 23
+      Alignment = taRightJustify
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clBlack
@@ -480,10 +482,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       TabOrder = 13
     end
     object edtComplemento: TEdit
-      Left = 102
+      Left = 122
       Top = 481
-      Width = 106
+      Width = 140
       Height = 23
+      Alignment = taRightJustify
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clBlack
@@ -496,9 +499,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       TabOrder = 14
     end
     object mmReferencia: TMemo
-      Left = 214
+      Left = 268
       Top = 481
-      Width = 320
+      Width = 266
       Height = 60
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 15
