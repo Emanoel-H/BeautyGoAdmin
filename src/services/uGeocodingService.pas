@@ -70,7 +70,7 @@ begin
         Result.sBairro     := JSON.GetValue<string>('district', '');
         Result.sLogradouro := JSON.GetValue<string>('address', '');
         Result.dLatitude   := StrToFloatDef(JSON.GetValue<string>('lat', ''), 0, TFormatSettings.Invariant);
-        Result.dLongitude  := StrToFloatDef(JSON.GetValue<string>('lon', ''), 0, TFormatSettings.Invariant);
+        Result.dLongitude  := StrToFloatDef(JSON.GetValue<string>('lng', ''), 0, TFormatSettings.Invariant);
         Result.iCodigoIBGE := StrToIntDef(JSON.GetValue<string>('city_ibge', ''), 0);
       finally
         JSONValue.Free;
