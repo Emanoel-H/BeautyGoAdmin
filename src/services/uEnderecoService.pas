@@ -3,14 +3,14 @@ unit uEnderecoService;
 interface
 
 uses
-  System.SysUtils, IRepositorio, uEndereco, FireDAC.Comp.Client, uEnderecoDAO,
+  System.SysUtils, uEndereco, FireDAC.Comp.Client, uEnderecoDAO,
   Vcl.Forms, Winapi.Windows;
 
 type
   TEnderecoService = class
 
   private
-    FDAO: Repositorio<TEndereco>;
+    FDAO: TEnderecoDAO;
   public
     constructor Create(AConexao: TFDConnection);
     destructor Destroy; override;
@@ -29,7 +29,7 @@ end;
 
 destructor TEnderecoService.Destroy;
 begin
-
+  FDAO.Free;
   inherited;
 end;
 
