@@ -24,6 +24,7 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
     Height = 455
     Align = alClient
     Color = clBlack
+    DataSource = dsProfissionais
     FixedColor = clBlack
     Font.Charset = DEFAULT_CHARSET
     Font.Color = clWhite
