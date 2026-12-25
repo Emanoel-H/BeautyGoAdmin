@@ -358,7 +358,6 @@ begin
               'profissionais.nome,                                     '+
               'profissionais.bio::VARCHAR(200),                        '+
               'profissionais.email,                                    '+
-              'profissionais.senha,                                    '+
               'profissionais.telefone,                                 '+
               'profissionais.endereco_id,                              '+
               'profissionais.raio_atendimento_km as raio,              '+
