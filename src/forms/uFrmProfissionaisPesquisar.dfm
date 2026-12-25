@@ -171,6 +171,11 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
         Expanded = False
         FieldName = 'estado'
         Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'cep'
+        Visible = False
       end>
   end
   object pnMenu: TPanel
