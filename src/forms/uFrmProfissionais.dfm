@@ -145,7 +145,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblEstado: TLabel
-      Left = 282
+      Left = 351
       Top = 355
       Width = 75
       Height = 17
@@ -209,7 +209,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblBairro: TLabel
-      Left = 282
+      Left = 351
       Top = 407
       Width = 41
       Height = 17
@@ -241,7 +241,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblComplemento: TLabel
-      Left = 80
+      Left = 105
       Top = 458
       Width = 91
       Height = 17
@@ -257,7 +257,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblReferencia: TLabel
-      Left = 189
+      Left = 214
       Top = 458
       Width = 68
       Height = 17
@@ -275,7 +275,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtNome: TEdit
       Left = 14
       Top = 33
-      Width = 416
+      Width = 410
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -287,21 +287,21 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 0
-      ExplicitWidth = 410
+      ExplicitWidth = 404
     end
     object mmBio: TMemo
       Left = 14
       Top = 209
-      Width = 416
+      Width = 410
       Height = 89
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 5
-      ExplicitWidth = 410
+      ExplicitWidth = 404
     end
     object edtEmail: TEdit
       Left = 14
       Top = 78
-      Width = 416
+      Width = 410
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -313,12 +313,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 150
       ParentFont = False
       TabOrder = 1
-      ExplicitWidth = 410
+      ExplicitWidth = 404
     end
     object edtSenha: TEdit
       Left = 14
       Top = 123
-      Width = 135
+      Width = 159
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -331,12 +331,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       PasswordChar = '*'
       TabOrder = 2
-      ExplicitWidth = 129
     end
     object edtTelefone: TEdit
       Left = 14
       Top = 166
-      Width = 135
+      Width = 159
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -350,7 +349,6 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       TabOrder = 4
       OnExit = edtTelefoneExit
-      ExplicitWidth = 129
     end
     object cbxMostrarSenha: TCheckBox
       Left = 179
@@ -364,7 +362,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
     object edtCEP: TEdit
       Left = 14
       Top = 326
-      Width = 101
+      Width = 169
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -378,10 +376,9 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
       TabOrder = 6
       OnExit = edtCEPExit
-      ExplicitWidth = 95
     end
     object btnLocalizar: TButton
-      Left = 130
+      Left = 189
       Top = 326
       Width = 65
       Height = 24
@@ -389,23 +386,21 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Caption = 'Localizar'
       TabOrder = 7
       OnClick = btnLocalizarClick
-      ExplicitLeft = 124
     end
     object tbRaioAtendimento: TTrackBar
       Left = 14
       Top = 570
-      Width = 312
+      Width = 339
       Height = 45
       Anchors = [akLeft, akTop, akRight]
       Max = 50
       TabOrder = 8
       OnChange = tbRaioAtendimentoChange
-      ExplicitWidth = 306
     end
     object edtCidade: TEdit
       Left = 14
       Top = 377
-      Width = 224
+      Width = 268
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Enabled = False
@@ -418,12 +413,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 100
       ParentFont = False
       TabOrder = 9
-      ExplicitWidth = 218
     end
     object edtEstado: TEdit
-      Left = 282
+      Left = 351
       Top = 377
-      Width = 56
+      Width = 75
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Enabled = False
@@ -436,12 +430,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 10
       ParentFont = False
       TabOrder = 10
-      ExplicitWidth = 50
     end
     object edtLogradouro: TEdit
       Left = 14
       Top = 429
-      Width = 248
+      Width = 268
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -453,12 +446,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 100
       ParentFont = False
       TabOrder = 11
-      ExplicitWidth = 242
     end
     object edtBairro: TEdit
-      Left = 282
+      Left = 351
       Top = 429
-      Width = 189
+      Width = 183
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -470,12 +462,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 100
       ParentFont = False
       TabOrder = 12
-      ExplicitWidth = 183
     end
     object edtNumero: TEdit
       Left = 14
       Top = 481
-      Width = 51
+      Width = 76
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -487,12 +478,11 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 5
       ParentFont = False
       TabOrder = 13
-      ExplicitWidth = 45
     end
     object edtComplemento: TEdit
-      Left = 77
+      Left = 102
       Top = 481
-      Width = 100
+      Width = 106
       Height = 23
       Anchors = [akLeft, akTop, akRight]
       Font.Charset = DEFAULT_CHARSET
@@ -504,16 +494,14 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       MaxLength = 16
       ParentFont = False
       TabOrder = 14
-      ExplicitWidth = 94
     end
     object mmReferencia: TMemo
-      Left = 189
+      Left = 214
       Top = 481
-      Width = 326
+      Width = 320
       Height = 60
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 15
-      ExplicitWidth = 320
     end
   end
   object tbCategorias: TToolBar
