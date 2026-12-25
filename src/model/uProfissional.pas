@@ -15,7 +15,7 @@ type
       sTelefone: string;
       sSenha: string;
       dRaioAtendimentoKm: Double;
-      Endereco: TEndereco;
+      fEndereco: TEndereco;
     public
       constructor Create();
 
@@ -27,7 +27,7 @@ type
       property Telefone: string read sTelefone write sTelefone;
       property Senha: string read sSenha write sSenha;
       property RaioAtendimentoKm: Double read dRaioAtendimentoKm write dRaioAtendimentoKm;
-      property Endereco: TEndereco read Endereco write Endereco;
+      property Endereco: TEndereco read fEndereco write fEndereco;
   end;
 
 implementation
@@ -36,7 +36,7 @@ implementation
 
 constructor TProfissional.Create;
 begin
-  Endereco := TEndereco.Create;
+  fEndereco := TEndereco.Create;
 end;
 
 end.
