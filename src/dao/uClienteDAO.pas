@@ -266,7 +266,7 @@ begin
       if (AEntidade.Telefone <> '') then
         sSQL := sSQL + 'AND clientes.telefone ILIKE :telefone ';
 
-      sSQL := sSQL + 'ORDER BY nome DESC';
+      sSQL := sSQL + 'ORDER BY clientes.nome DESC';
 
       fGet.Close;
       fGet.SQL.Clear;
