@@ -39,7 +39,7 @@ end;
 
 destructor TProfissionalService.Destroy;
 begin
-
+  EnderecoService.Free;
   inherited;
 end;
 
