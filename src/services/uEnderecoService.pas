@@ -36,13 +36,13 @@ end;
 function TEnderecoService.Salvar(AEndereco: TEndereco): Int64;
 begin
   if AEndereco.CEP = '' then
-    raise Exception.Create('Informe o CEP do Cliente!');
+    raise Exception.Create('Informe o CEP!');
 
   if AEndereco.Logradouro = '' then
-    raise Exception.Create('Informe o Logradouro do Cliente!');
+    raise Exception.Create('Informe o Logradouro!');
 
   if AEndereco.Bairro = '' then
-    raise Exception.Create('Informe o Bairro do Cliente!');
+    raise Exception.Create('Informe o Bairro!');
 
   if AEndereco.Id = 0 then
     AEndereco.Id := FDAO.Inserir(AEndereco)
