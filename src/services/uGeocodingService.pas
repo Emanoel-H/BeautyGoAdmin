@@ -47,7 +47,7 @@ begin
 
       Response := Http.Get(sURL);
 
-      if Response.StatusCode = 400 then
+      if (Response.StatusCode = 400) or (Response.StatusCode = 404) then
         raise Exception.Create('CEP não encontrado. Digite um CEP existente.');
 
       if Response.StatusCode <> 200 then
