@@ -62,12 +62,22 @@ procedure TfrmClientesPesquisar.btnConfirmarClick(Sender: TObject);
 begin
   if (frmClientesRegistrar <> nil) and not (fdqClientes.IsEmpty) then
   begin
-    Cliente.Id                := dbgClientes.DataSource.DataSet.FieldByName('id').AsInteger;
-    Cliente.Nome              := dbgClientes.DataSource.DataSet.FieldByName('nome').AsString;
-    Cliente.Email             := dbgClientes.DataSource.DataSet.FieldByName('email').AsString;
-    Cliente.Telefone          := dbgClientes.DataSource.DataSet.FieldByName('telefone').AsString;
-    Cliente.Latitude          := dbgClientes.DataSource.DataSet.FieldByName('latitude').AsFloat;
-    Cliente.Longitude         := dbgClientes.DataSource.DataSet.FieldByName('longitude').AsFloat;
+    Cliente.Id                   := dbgClientes.DataSource.DataSet.FieldByName('id').AsInteger;
+    Cliente.Nome                 := dbgClientes.DataSource.DataSet.FieldByName('nome').AsString;
+    Cliente.Email                := dbgClientes.DataSource.DataSet.FieldByName('email').AsString;
+    Cliente.Telefone             := dbgClientes.DataSource.DataSet.FieldByName('telefone').AsString;
+    Cliente.Endereco.Id          := dbgClientes.DataSource.DataSet.FieldByName('endereco_id').AsInteger;
+    Cliente.Endereco.Complemento := dbgClientes.DataSource.DataSet.FieldByName('complemento').AsString;
+    Cliente.Endereco.Cep         := dbgClientes.DataSource.DataSet.FieldByName('cep').AsString;
+    Cliente.Endereco.Latitude    := dbgClientes.DataSource.DataSet.FieldByName('latitude').AsFloat;
+    Cliente.Endereco.Longitude   := dbgClientes.DataSource.DataSet.FieldByName('longitude').AsFloat;
+    Cliente.Endereco.Logradouro  := dbgClientes.DataSource.DataSet.FieldByName('logradouro').AsString;
+    Cliente.Endereco.Bairro      := dbgClientes.DataSource.DataSet.FieldByName('bairro').AsString;
+    Cliente.Endereco.Cidade      := dbgClientes.DataSource.DataSet.FieldByName('cidade').AsString;
+    Cliente.Endereco.Estado      := dbgClientes.DataSource.DataSet.FieldByName('estado').AsString;
+    Cliente.Endereco.Numero      := dbgClientes.DataSource.DataSet.FieldByName('numero').AsString;
+    Cliente.Endereco.CodigoIBGE  := dbgClientes.DataSource.DataSet.FieldByName('codigo_ibge').AsInteger;
+    Cliente.Endereco.Referencia  := dbgClientes.DataSource.DataSet.FieldByName('referencia').AsString;
 
     frmClientesRegistrar.recebeCliente(Cliente);
     Close;
