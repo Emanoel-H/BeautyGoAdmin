@@ -112,6 +112,51 @@ object frmClientesPesquisar: TfrmClientesPesquisar
         FieldName = 'longitude'
         Title.Caption = 'Longitude'
         Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'endereco_id'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'logradouro'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'bairro'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'complemento'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'referencia'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'cidade'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'codigo_ibge'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'estado'
+        Visible = False
+      end
+      item
+        Expanded = False
+        FieldName = 'cep'
+        Visible = False
       end>
   end
   object pnMenu: TPanel
