@@ -4,7 +4,7 @@ object frmMain: TfrmMain
   BorderIcons = [biSystemMenu]
   BorderStyle = bsSingle
   Caption = 'Tela Principal'
-  ClientHeight = 579
+  ClientHeight = 738
   ClientWidth = 505
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -20,8 +20,8 @@ object frmMain: TfrmMain
     Left = 8
     Top = 8
     Width = 490
-    Height = 564
-    ActivePage = Categorias
+    Height = 729
+    ActivePage = Profissionais
     TabOrder = 0
     object Categorias: TTabSheet
       Caption = 'Categorias'
