@@ -379,18 +379,18 @@ begin
               'WHERE 1=1                                               ';
 
       if (AEntidade.Codigo <> '') then
-        sSQL := sSQL + 'AND code = :codigo ';
+        sSQL := sSQL + 'AND profissionais.code = :codigo ';
 
       if (AEntidade.Nome <> '') then
-        sSQL := sSQL + 'AND nome ILIKE :nome ';
+        sSQL := sSQL + 'AND profissionais.nome ILIKE :nome ';
 
       if (AEntidade.Email <> '') then
-        sSQL := sSQL + 'AND email ILIKE :email ';
+        sSQL := sSQL + 'AND profissionais.email ILIKE :email ';
 
       if (AEntidade.Telefone <> '') then
-        sSQL := sSQL + 'AND telefone ILIKE :telefone ';
+        sSQL := sSQL + 'AND profissionais.telefone ILIKE :telefone ';
 
-      sSQL := sSQL + 'ORDER BY nome DESC';
+      sSQL := sSQL + 'ORDER BY profissionais.nome DESC';
 
       fGet.Close;
       fGet.SQL.Clear;
