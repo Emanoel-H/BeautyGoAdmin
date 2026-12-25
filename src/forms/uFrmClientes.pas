@@ -99,11 +99,17 @@ end;
 
 procedure TfrmClientesRegistrar.btnConfirmarClick(Sender: TObject);
 begin
-  Cliente.Nome              := trim(edtNome.Text);
-  Cliente.Email             := trim(edtEmail.Text);
-  Cliente.Telefone          := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
-  Cliente.Senha             := trim(edtSenha.Text);
-  Cliente.Endereco          := trim(edtEndereco.Text);
+  Cliente.Nome                 := trim(edtNome.Text);
+  Cliente.Email                := trim(edtEmail.Text);
+  Cliente.Telefone             := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
+  Cliente.Senha                := trim(edtSenha.Text);
+  Cliente.Endereco.Cep         := TRegEx.Replace(trim(edtCEP.Text), '\D', '');
+  Cliente.Endereco.Logradouro  := trim(edtLogradouro.Text);
+  Cliente.Endereco.Bairro      := trim(edtBairro.Text);
+  Cliente.Endereco.Estado      := trim(edtEstado.Text);
+  Cliente.Endereco.Numero      := trim(edtNumero.Text);
+  Cliente.Endereco.Complemento := trim(edtComplemento.Text);
+  Cliente.Endereco.Referencia  := trim(mmReferencia.Text);
 
   try
     Cliente.Id := Service.Salvar(Cliente);
