@@ -44,6 +44,9 @@ begin
   if AEndereco.Bairro = '' then
     raise Exception.Create('Informe o Bairro!');
 
+  if (AEndereco.Latitude = 0) or (AEndereco.Longitude = 0) then
+    raise Exception.Create('A Latitude e Longitude devem ser diferentes de 0!');
+
   if AEndereco.Id = 0 then
     AEndereco.Id := FDAO.Inserir(AEndereco)
   else
