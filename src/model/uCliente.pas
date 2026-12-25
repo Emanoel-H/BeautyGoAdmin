@@ -13,7 +13,7 @@ type
       sEmail: string;
       sTelefone: string;
       sSenha: string;
-      Endereco: TEndereco;
+      fEndereco: TEndereco;
     public
       constructor Create();
 
@@ -23,7 +23,7 @@ type
       property Email: string read sEmail write sEmail;
       property Telefone: string read sTelefone write sTelefone;
       property Senha: string read sSenha write sSenha;
-      property Endereco: TEndereco read Endereco write Endereco;
+      property Endereco: TEndereco read fEndereco write fEndereco;
   end;
 implementation
 
@@ -31,7 +31,7 @@ implementation
 
 constructor TCliente.Create;
 begin
-  Endereco := TEndereco.Create;
+  fEndereco := TEndereco.Create;
 end;
 
 end.
