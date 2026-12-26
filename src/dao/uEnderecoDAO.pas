@@ -15,6 +15,7 @@ type
 
       function Inserir(AEntidade: TEndereco): int64;
       procedure Atualizar(AEntidade: TEndereco);
+      procedure Deletar(AEntidade: TEndereco);
   end;
 
 implementation
