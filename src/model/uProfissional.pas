@@ -14,6 +14,7 @@ type
       sEmail: string;
       sTelefone: string;
       sSenha: string;
+      sAtendimento: string;
       dRaioAtendimentoKm: Double;
       fEndereco: TEndereco;
     public
@@ -27,6 +28,7 @@ type
       property Email: string read sEmail write sEmail;
       property Telefone: string read sTelefone write sTelefone;
       property Senha: string read sSenha write sSenha;
+      property Atendimento: string read sAtendimento write sAtendimento;
       property RaioAtendimentoKm: Double read dRaioAtendimentoKm write dRaioAtendimentoKm;
       property Endereco: TEndereco read fEndereco write fEndereco;
   end;
