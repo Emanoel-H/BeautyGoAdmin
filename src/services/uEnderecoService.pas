@@ -36,7 +36,7 @@ end;
 
 procedure TEnderecoService.Excluir(AEndereco: TEndereco);
 begin
-
+  FDAO.Deletar(AEndereco);
 end;
 
 function TEnderecoService.Salvar(AEndereco: TEndereco): Int64;
