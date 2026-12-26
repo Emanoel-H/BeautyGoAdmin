@@ -99,7 +99,7 @@ begin
   if Length(AProfissional.Telefone) < 10 then
     raise Exception.Create('O número de telefone deve conter no mínimo 10 dígitos!');
 
-  if AProfissional.RaioAtendimentoKm <= 0 then
+  if (AProfissional.RaioAtendimentoKm <= 0) and (AProfissional.Atendimento <> 'local') then
     raise Exception.Create('O raio de atendimento do Profissional deve ser maior que 0!');
 
   iProfissionalId := AProfissional.Id;
