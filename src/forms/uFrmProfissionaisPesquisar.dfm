@@ -284,6 +284,7 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       Top = 26
       Width = 145
       Height = 23
+      Style = csDropDownList
       DropDownCount = 3
       ItemIndex = 0
       TabOrder = 2
