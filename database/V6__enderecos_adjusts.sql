@@ -27,3 +27,5 @@ WHERE atendimento IS NULL;
 ALTER TABLE profissionais
 ALTER COLUMN atendimento SET DEFAULT 'a_domicilio';
 
+ALTER TABLE profissionais
+ALTER COLUMN atendimento SET NOT NULL;
