@@ -363,6 +363,7 @@ begin
               'profissionais.telefone,                                 '+
               'profissionais.endereco_id,                              '+
               'profissionais.raio_atendimento_km as raio,              '+
+              'profissionais.atendimento,                              '+
               'ST_Y(profissionais.localizacao::geometry) AS latitude,  '+
               'ST_X(profissionais.localizacao::geometry) AS longitude, '+
               'enderecos.logradouro,                                   '+
@@ -391,6 +392,9 @@ begin
       if (AEntidade.Telefone <> '') then
         sSQL := sSQL + 'AND profissionais.telefone ILIKE :telefone ';
 
+      if (AEntidade.Atendimento <> '') then
+        sSQL := sSQL + 'AND profissionais.atendimento ILIKE :atendimento ';
+
       sSQL := sSQL + 'ORDER BY profissionais.nome DESC';
 
       fGet.Close;
@@ -408,6 +412,9 @@ begin
 
       if (AEntidade.Telefone <> '') then
         fGet.ParamByName('telefone').AsString := TRegEx.Replace(AEntidade.Telefone, '\D', '');
+
+      if (AEntidade.Atendimento <> '') then
+        fGet.ParamByName('atendimento').AsString := AEntidade.Atendimento;
 
       fGet.Open;
     finally
