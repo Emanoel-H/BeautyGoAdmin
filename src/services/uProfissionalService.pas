@@ -32,6 +32,7 @@ constructor TProfissionalService.Create(AConexao: TFDConnection);
 var
   DAO: TProfissionalDAO;
 begin
+  FConexao        := AConexao;
   DAO             := TProfissionalDAO.Create(AConexao);
   FDAO            := DAO;
   ProfissionalDAO := DAO;
