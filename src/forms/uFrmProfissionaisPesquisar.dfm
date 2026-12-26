@@ -286,7 +286,6 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       Height = 23
       DropDownCount = 4
       TabOrder = 2
-      Text = 'cbTipoAtendimento'
       Items.Strings = (
         ''
         'No Local'

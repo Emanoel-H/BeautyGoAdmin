@@ -94,6 +94,12 @@ begin
   Profissional.Nome   := edtNome.Text;
   Profissional.Codigo := edtCodigo.Text;
 
+  case cbTipoAtendimento.ItemIndex of
+    1: Profissional.Atendimento := 'local';
+    2: Profissional.Atendimento := 'a_domicilio';
+    3: Profissional.Atendimento := 'ambos';
+  end;
+
   fdqProfissionais    := Service.Listar(Profissional);
 
   if fdqProfissionais.IsEmpty then
