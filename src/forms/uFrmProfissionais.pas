@@ -118,6 +118,7 @@ begin
   Profissional.Endereco.Logradouro  := trim(edtLogradouro.Text);
   Profissional.Endereco.Bairro      := trim(edtBairro.Text);
   Profissional.Endereco.Estado      := trim(edtEstado.Text);
+  Profissional.Endereco.Cidade      := trim(edtCidade.Text);
   Profissional.Endereco.Numero      := trim(edtNumero.Text);
   Profissional.Endereco.Complemento := trim(edtComplemento.Text);
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
