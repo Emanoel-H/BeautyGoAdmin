@@ -16,6 +16,7 @@ type
     destructor Destroy; override;
 
     function Salvar(AEndereco: TEndereco): Int64;
+    procedure Excluir(AEndereco: TEndereco);
   end;
 
 implementation
@@ -31,6 +32,11 @@ destructor TEnderecoService.Destroy;
 begin
   FDAO.Free;
   inherited;
+end;
+
+procedure TEnderecoService.Excluir(AEndereco: TEndereco);
+begin
+
 end;
 
 function TEnderecoService.Salvar(AEndereco: TEndereco): Int64;
