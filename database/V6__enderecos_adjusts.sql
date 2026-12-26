@@ -20,3 +20,7 @@ FOREIGN KEY (endereco_id)
 REFERENCES enderecos(id)
 ON DELETE RESTRICT;
 
+UPDATE profissionais
+SET atendimento = 'a_domicilio'
+WHERE atendimento IS NULL;
+
