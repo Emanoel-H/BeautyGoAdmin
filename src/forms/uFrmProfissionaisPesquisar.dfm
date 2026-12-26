@@ -284,10 +284,11 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       Top = 26
       Width = 145
       Height = 23
-      DropDownCount = 4
+      DropDownCount = 3
+      ItemIndex = 0
       TabOrder = 2
+      Text = 'No Local'
       Items.Strings = (
-        ''
         'No Local'
         'A Domic'#237'lio'
         'Ambos')
