@@ -69,6 +69,8 @@ begin
 end;
 
 function TProfissionalService.Salvar(AProfissional: TProfissional): Int64;
+var
+  iProfissionalId, iEnderecoId: integer;
 begin
   if AProfissional.Nome = '' then
     raise Exception.Create('O Profissional deve possuir um nome!');
