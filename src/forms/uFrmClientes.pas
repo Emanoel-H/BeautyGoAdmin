@@ -108,6 +108,7 @@ begin
   Cliente.Endereco.Logradouro  := trim(edtLogradouro.Text);
   Cliente.Endereco.Bairro      := trim(edtBairro.Text);
   Cliente.Endereco.Estado      := trim(edtEstado.Text);
+  Cliente.Endereco.Cidade      := trim(edtCidade.Text);
   Cliente.Endereco.Numero      := trim(edtNumero.Text);
   Cliente.Endereco.Complemento := trim(edtComplemento.Text);
   Cliente.Endereco.Referencia  := trim(mmReferencia.Text);
