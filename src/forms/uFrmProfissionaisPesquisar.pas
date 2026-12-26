@@ -29,6 +29,7 @@ type
     btnConfirmar: TToolButton;
     fdqProfissionais: TFDQuery;
     dsProfissionais: TDataSource;
+    cbTipoAtendimento: TComboBox;
     procedure FormCreate(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormShow(Sender: TObject);

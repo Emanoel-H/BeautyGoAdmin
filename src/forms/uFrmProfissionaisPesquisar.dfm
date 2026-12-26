@@ -263,6 +263,20 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       TabOrder = 1
       OnKeyPress = edtNomeKeyPress
     end
+    object cbTipoAtendimento: TComboBox
+      Left = 464
+      Top = 26
+      Width = 145
+      Height = 23
+      DropDownCount = 4
+      TabOrder = 2
+      Text = 'cbTipoAtendimento'
+      Items.Strings = (
+        ''
+        'No Local'
+        'A Domic'#237'lio'
+        'Ambos')
+    end
   end
   object pnRodape: TPanel
     Left = 0
