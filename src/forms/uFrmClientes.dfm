@@ -346,7 +346,7 @@ object frmClientesRegistrar: TfrmClientesRegistrar
       Font.Name = 'Segoe UI'
       Font.Style = []
       ImeName = 'edtTelefone'
-      MaxLength = 10
+      MaxLength = 2
       ParentFont = False
       TabOrder = 7
       ExplicitWidth = 57
