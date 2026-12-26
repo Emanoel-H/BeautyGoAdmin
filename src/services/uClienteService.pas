@@ -13,6 +13,7 @@ type
       FDAO: Repositorio<TCliente>;
       ClienteDAO: TClienteDAO;
       EnderecoService: TEnderecoService;
+      FConexao: TFDConnection;
     public
       constructor Create(AConexao: TFDConnection);
       destructor Destroy; override;
