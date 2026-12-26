@@ -10,6 +10,7 @@ type
       FDAO: Repositorio<TProfissional>;
       ProfissionalDAO: TProfissionalDAO;
       EnderecoService: TEnderecoService;
+      FConexao: TFDConnection;
     public
       constructor Create(AConexao: TFDConnection);
       destructor Destroy; override;
