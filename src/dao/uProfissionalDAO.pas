@@ -294,11 +294,12 @@ begin
   try
     fSet.Connection := FConexao;
 
-    sSQL := 'INSERT INTO profissionais                                                          '+
-            '(nome, bio, email, telefone, senha, raio_atendimento_km, localizacao, endereco_id) '+
-            'VALUES(:nome, :bio, :email, :telefone, crypt(:senha, gen_salt(''bf'')),            '+
-            ':raio, ST_MakePoint(:lng, :lat)::geography, :endereco_id)                          '+
-            'RETURNING id;                                                                      ';
+    sSQL := 'INSERT INTO profissionais                                                                  '+
+            '(nome, bio, email, telefone, senha,                                                        '+
+            'raio_atendimento_km, localizacao, endereco_id, atendimento)                                '+
+            'VALUES(:nome, :bio, :email, :telefone, crypt(:senha, gen_salt(''bf'')), :raio,             '+
+            'ST_MakePoint(:lng, :lat)::geography, :endereco_id, CAST(:atendimento AS tipo_atendimento)) '+
+            'RETURNING id;                                                                              ';
 
     fSet.Close;
     fSet.SQL.Clear;
@@ -308,6 +309,7 @@ begin
     fSet.ParamByName('email').AsString        := AEntidade.Email;
     fSet.ParamByName('telefone').AsString     := AEntidade.Telefone;
     fSet.ParamByName('senha').AsString        := AEntidade.Senha;
+    fSet.ParamByName('atendimento').AsString  := AEntidade.Atendimento;
     fSet.ParamByName('raio').AsFloat          := AEntidade.RaioAtendimentoKm;
     fSet.ParamByName('lng').AsFloat           := AEntidade.Endereco.Longitude;
     fSet.ParamByName('lat').AsFloat           := AEntidade.Endereco.Latitude;
