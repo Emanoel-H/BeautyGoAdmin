@@ -58,6 +58,7 @@ type
     procedure edtTelefoneExit(Sender: TObject);
     procedure btnLocalizarClick(Sender: TObject);
     procedure btnPesquisarClick(Sender: TObject);
+    procedure edtCEPExit(Sender: TObject);
   private
     { Private declarations }
     Cliente: TCliente;
@@ -194,6 +195,15 @@ begin
     edtSenha.PasswordChar := #0
   else
     edtSenha.PasswordChar := '*';
+end;
+
+procedure TfrmClientesRegistrar.edtCEPExit(Sender: TObject);
+var
+  sCep: string;
+begin
+  sCep := TRegEx.Replace(edtCep.Text, '/D', '');
+  if pnPrincipal.Enabled and (sCep.Length = 8) and (sCep <> Cliente.Endereco.Cep) then
+    btnLocalizar.Click;
 end;
 
 procedure TfrmClientesRegistrar.edtTelefoneExit(Sender: TObject);
