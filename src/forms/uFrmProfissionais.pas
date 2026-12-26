@@ -349,7 +349,7 @@ begin
   edtNumero.Text                    := '';
   edtComplemento.Text               := '';
   edtBairro.Text                    := '';
-  tbRaioAtendimento.Position        := 0;
+  tbRaioAtendimento.Position        := 10;
 
   mmReferencia.Clear;
   mmBio.Clear;
