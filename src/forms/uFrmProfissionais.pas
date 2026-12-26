@@ -116,7 +116,6 @@ begin
   Profissional.Email                := trim(edtEmail.Text);
   Profissional.Telefone             := TRegEx.Replace(trim(edtTelefone.Text), '\D', '');
   Profissional.Senha                := trim(edtSenha.Text);
-  Profissional.RaioAtendimentoKm    := tbRaioAtendimento.Position;
   Profissional.Endereco.Cep         := TRegEx.Replace(trim(edtCEP.Text), '\D', '');
   Profissional.Endereco.Logradouro  := trim(edtLogradouro.Text);
   Profissional.Endereco.Bairro      := trim(edtBairro.Text);
@@ -125,6 +124,15 @@ begin
   Profissional.Endereco.Numero      := trim(edtNumero.Text);
   Profissional.Endereco.Complemento := trim(edtComplemento.Text);
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
+
+  case cbTipoAtendimento.ItemIndex of
+    0: Profissional.Atendimento := 'local';
+    1: Profissional.Atendimento := 'a_domicilio';
+    2: Profissional.Atendimento := 'ambos';
+  end;
+
+  if cbTipoAtendimento.ItemIndex > 0 then
+    Profissional.RaioAtendimentoKm := tbRaioAtendimento.Position;
 
   try
     Profissional.Id := Service.Salvar(Profissional);
