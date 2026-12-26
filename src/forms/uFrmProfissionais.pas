@@ -218,8 +218,12 @@ begin
 end;
 
 procedure TfrmProfissionaisRegistrar.edtCEPExit(Sender: TObject);
+var
+  sCep: string;
 begin
-  btnLocalizar.Click;
+  sCep := TRegEx.Replace(edtCep.Text, '/D', '');
+  if pnPrincipal.Enabled and (sCep.Length = 8) and (sCep <> Profissional.Endereco.Cep) then
+    btnLocalizar.Click;
 end;
 
 procedure TfrmProfissionaisRegistrar.edtTelefoneExit(Sender: TObject);
