@@ -14,3 +14,9 @@ FOREIGN KEY (endereco_id)
 REFERENCES enderecos(id)
 ON DELETE RESTRICT;
 
+ALTER TABLE profissionais 
+ADD CONSTRAINT fk_profissionais_enderecos
+FOREIGN KEY (endereco_id) 
+REFERENCES enderecos(id)
+ON DELETE RESTRICT;
+
