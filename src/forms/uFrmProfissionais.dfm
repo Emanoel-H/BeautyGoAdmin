@@ -541,6 +541,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Top = 570
       Width = 145
       Height = 23
+      Style = csDropDownList
       Anchors = [akLeft, akTop, akRight]
       DropDownCount = 3
       ItemIndex = 0
