@@ -67,6 +67,7 @@ begin
     Profissional.Bio                  := dbgProfissionais.DataSource.DataSet.FieldByName('bio').AsString;
     Profissional.Email                := dbgProfissionais.DataSource.DataSet.FieldByName('email').AsString;
     Profissional.Telefone             := dbgProfissionais.DataSource.DataSet.FieldByName('telefone').AsString;
+    Profissional.Atendimento          := dbgProfissionais.DataSource.DataSet.FieldByName('atendimento').AsString;
     Profissional.Endereco.Id          := dbgProfissionais.DataSource.DataSet.FieldByName('endereco_id').AsInteger;
     Profissional.Endereco.Complemento := dbgProfissionais.DataSource.DataSet.FieldByName('complemento').AsString;
     Profissional.Endereco.Cep         := dbgProfissionais.DataSource.DataSet.FieldByName('cep').AsString;
