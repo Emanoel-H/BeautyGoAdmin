@@ -28,6 +28,7 @@ implementation
 
 constructor TClienteService.Create(AConexao: TFDConnection);
 begin
+  FConexao        := AConexao;
   FDAO            := TClienteDAO.Create(AConexao);
   EnderecoService := TEnderecoService.Create(AConexao);
 end;
