@@ -72,6 +72,11 @@ begin
   FConexao := AConexao;
 end;
 
+procedure TEnderecoDAO.Deletar(AEntidade: TEndereco);
+begin
+
+end;
+
 function TEnderecoDAO.Inserir(AEntidade: TEndereco): int64;
 var
   sSQL: string;
