@@ -8,3 +8,9 @@ DROP CONSTRAINT fk_clientes_enderecos;
 ALTER TABLE profissionais 
 DROP CONSTRAINT fk_profissionais_enderecos;
 
+ALTER TABLE clientes 
+ADD CONSTRAINT fk_clientes_enderecos
+FOREIGN KEY (endereco_id) 
+REFERENCES enderecos(id)
+ON DELETE RESTRICT;
+
