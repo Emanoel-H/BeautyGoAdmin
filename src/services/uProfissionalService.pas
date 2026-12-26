@@ -90,12 +90,28 @@ begin
   if AProfissional.RaioAtendimentoKm <= 0 then
     raise Exception.Create('O raio de atendimento do Profissional deve ser maior que 0!');
 
-  AProfissional.Endereco.Id := EnderecoService.Salvar(AProfissional.Endereco);
+  iProfissionalId := AProfissional.Id;
+  iEnderecoId     := AProfissional.Endereco.Id;
 
-  if AProfissional.Id = 0 then
-    AProfissional.Id := FDAO.Inserir(AProfissional)
-  else
-    FDAO.Atualizar(AProfissional);
+  FConexao.StartTransaction;
+  try
+    AProfissional.Endereco.Id := EnderecoService.Salvar(AProfissional.Endereco);
+
+    if AProfissional.Id = 0 then
+      AProfissional.Id := FDAO.Inserir(AProfissional)
+    else
+      FDAO.Atualizar(AProfissional);
+
+    FConexao.Commit;
+  except
+    on E: Exception do
+    begin
+      FConexao.Rollback;
+      AProfissional.Id          := iProfissionalId;
+      AProfissional.Endereco.Id := iEnderecoId;
+      raise;
+    end;
+  end;
 
   Result := AProfissional.Id;
 end;
