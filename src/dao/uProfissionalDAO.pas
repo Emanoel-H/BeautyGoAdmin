@@ -40,34 +40,36 @@ begin
   try
     fSet.Connection := FConexao;
 
-    sSQL := 'UPDATE profissionais SET                           '+
-            'nome = :nome,                                      '+
-            'bio = :bio,                                        '+
-            'email = :email,                                    '+
-            'telefone = :telefone,                              '+
-            'localizacao = ST_MakePoint(:lng, :lat)::geography, '+
-            'raio_atendimento_km = :raio                        '+
+    sSQL := 'UPDATE profissionais SET                             '+
+            'nome = :nome,                                        '+
+            'bio = :bio,                                          '+
+            'email = :email,                                      '+
+            'telefone = :telefone,                                '+
+            'localizacao = ST_MakePoint(:lng, :lat)::geography,   '+
+            'raio_atendimento_km = :raio,                         '+
+            'atendimento = CAST(:atendimento AS tipo_atendimento) '+
 
             IfThen(AEntidade.Senha <> '',
             ', senha = crypt(:senha, gen_salt(''bf'')) ', '')+
 
-            'WHERE id = :id                                     ';
+            'WHERE id = :id                                       ';
 
     fSet.Close;
     fSet.SQL.Clear;
     fSet.SQL.Text := sSQL;
-    fSet.ParamByName('nome').AsString     := AEntidade.Nome;
-    fSet.ParamByName('bio').AsString      := AEntidade.Bio;
-    fSet.ParamByName('email').AsString    := AEntidade.Email;
-    fSet.ParamByName('telefone').AsString := AEntidade.Telefone;
+    fSet.ParamByName('nome').AsString        := AEntidade.Nome;
+    fSet.ParamByName('bio').AsString         := AEntidade.Bio;
+    fSet.ParamByName('email').AsString       := AEntidade.Email;
+    fSet.ParamByName('telefone').AsString    := AEntidade.Telefone;
 
     if AEntidade.Senha <> '' then
-      fSet.ParamByName('senha').AsString  := AEntidade.Senha;
+      fSet.ParamByName('senha').AsString     := AEntidade.Senha;
 
-    fSet.ParamByName('lng').AsFloat       := AEntidade.Endereco.Longitude;
-    fSet.ParamByName('lat').AsFloat       := AEntidade.Endereco.Latitude;
-    fSet.ParamByName('raio').AsFloat      := AEntidade.RaioAtendimentoKm;
-    fSet.ParamByName('id').AsInteger      := AEntidade.Id;
+    fSet.ParamByName('lng').AsFloat          := AEntidade.Endereco.Longitude;
+    fSet.ParamByName('lat').AsFloat          := AEntidade.Endereco.Latitude;
+    fSet.ParamByName('raio').AsFloat         := AEntidade.RaioAtendimentoKm;
+    fSet.ParamByName('atendimento').AsString := AEntidade.Atendimento;
+    fSet.ParamByName('id').AsInteger         := AEntidade.Id;
     fSet.ExecSQL;
   finally
     fSet.Close;
