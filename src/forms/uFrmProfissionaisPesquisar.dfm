@@ -226,6 +226,22 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       ParentColor = False
       ParentFont = False
     end
+    object lblTipoAtendimento: TLabel
+      Left = 464
+      Top = 2
+      Width = 117
+      Height = 17
+      Caption = 'Tipo Atendimento:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
     object edtCodigo: TEdit
       Left = 6
       Top = 25
