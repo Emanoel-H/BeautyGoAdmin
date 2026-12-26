@@ -50,7 +50,19 @@ begin
   if FDAO.Existe(AProfissional) then
     raise Exception.Create('Este profissional possui serviços vinculados e não pode ser excluída.');
 
-  FDAO.Deletar(AProfissional);
+  FConexao.StartTransaction;
+  try
+    FDAO.Deletar(AProfissional);
+    EnderecoService.Excluir(AProfissional.Endereco);
+
+    FConexao.Commit;
+  except
+    on E: Exception do
+    begin
+      FConexao.Rollback;
+      raise;
+    end;
+  end;
 end;
 
 procedure TProfissionalService.Excluir(AServico: TServicoOferecido);
