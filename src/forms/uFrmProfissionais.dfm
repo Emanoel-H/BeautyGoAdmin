@@ -541,10 +541,12 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Top = 570
       Width = 145
       Height = 23
+      Anchors = [akLeft, akTop, akRight]
       DropDownCount = 3
-      ItemIndex = 1
+      ItemIndex = 0
       TabOrder = 16
-      Text = 'A Domic'#237'lio'
+      Text = 'No Local'
+      OnChange = cbTipoAtendimentoChange
       Items.Strings = (
         'No Local'
         'A Domic'#237'lio'

@@ -69,6 +69,7 @@ type
     procedure edtTelefoneExit(Sender: TObject);
     procedure tbRaioAtendimentoChange(Sender: TObject);
     procedure edtCEPExit(Sender: TObject);
+    procedure cbTipoAtendimentoChange(Sender: TObject);
   private
     { Private declarations }
     Profissional: TProfissional;
@@ -210,6 +211,16 @@ end;
 procedure TfrmProfissionaisRegistrar.btnVoltarClick(Sender: TObject);
 begin
   Close;
+end;
+
+procedure TfrmProfissionaisRegistrar.cbTipoAtendimentoChange(Sender: TObject);
+begin
+  if cbTipoAtendimento.ItemIndex <> 0 then
+  begin
+    lblRaioAtendimento.Visible := true;
+    tbRaioAtendimento.Visible  := true;
+    lblRaioValor.Visible       := true;
+  end;
 end;
 
 procedure TfrmProfissionaisRegistrar.cbxMostrarSenhaClick(Sender: TObject);
