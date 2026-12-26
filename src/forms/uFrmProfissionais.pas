@@ -51,6 +51,8 @@ type
     edtComplemento: TEdit;
     lblReferencia: TLabel;
     mmReferencia: TMemo;
+    cbTipoAtendimento: TComboBox;
+    lblTipoAtendimento: TLabel;
     procedure FormCreate(Sender: TObject);
     procedure FormClose(Sender: TObject; var Action: TCloseAction);
     procedure FormShow(Sender: TObject);

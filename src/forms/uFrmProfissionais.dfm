@@ -161,7 +161,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ParentFont = False
     end
     object lblRaioAtendimento: TLabel
-      Left = 206
+      Left = 173
       Top = 547
       Width = 169
       Height = 17
@@ -178,7 +178,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Visible = False
     end
     object lblRaioValor: TLabel
-      Left = 206
+      Left = 173
       Top = 611
       Width = 148
       Height = 17
@@ -264,6 +264,22 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Width = 68
       Height = 17
       Caption = 'Refer'#234'ncia:'
+      Color = clWhite
+      Font.Charset = DEFAULT_CHARSET
+      Font.Color = clWhite
+      Font.Height = -13
+      Font.Name = 'Segoe UI'
+      Font.Style = [fsBold]
+      Font.Quality = fqClearType
+      ParentColor = False
+      ParentFont = False
+    end
+    object lblTipoAtendimento: TLabel
+      Left = 17
+      Top = 547
+      Width = 117
+      Height = 17
+      Caption = 'Tipo Atendimento:'
       Color = clWhite
       Font.Charset = DEFAULT_CHARSET
       Font.Color = clWhite
@@ -394,7 +410,7 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       ExplicitLeft = 171
     end
     object tbRaioAtendimento: TTrackBar
-      Left = 206
+      Left = 173
       Top = 570
       Width = 327
       Height = 45
@@ -519,6 +535,20 @@ object frmProfissionaisRegistrar: TfrmProfissionaisRegistrar
       Anchors = [akLeft, akTop, akRight]
       TabOrder = 15
       ExplicitWidth = 248
+    end
+    object cbTipoAtendimento: TComboBox
+      Left = 16
+      Top = 570
+      Width = 145
+      Height = 23
+      DropDownCount = 3
+      ItemIndex = 1
+      TabOrder = 16
+      Text = 'A Domic'#237'lio'
+      Items.Strings = (
+        'No Local'
+        'A Domic'#237'lio'
+        'Ambos')
     end
   end
   object tbCategorias: TToolBar
