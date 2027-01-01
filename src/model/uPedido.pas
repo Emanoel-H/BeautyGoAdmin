@@ -23,6 +23,7 @@ type
       property Categoria: TCategoria read Categoria write Categoria;
       property Profissional: TProfissional read Profissional write Profissional;
       property ServicoOferecido: TServicoOferecido read ServicoOferecido write ServicoOferecido;
+      property Cliente: TCliente read Cliente write Cliente;
       property Codigo: string read sCodigo write sCodigo;
       property Status: string read sStatus write sStatus;
       property PrecoCobrado: Currency read cPrecoCobrado write cPrecoCobrado;
