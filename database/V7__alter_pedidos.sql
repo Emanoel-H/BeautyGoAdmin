@@ -8,3 +8,5 @@ UPDATE pedidos p
           FROM pedidos
          WHERE code IS NULL) n
  WHERE c.id = n.id;
+
+ALTER TABLE pedidos ALTER COLUMN code SET NOT NULL;
