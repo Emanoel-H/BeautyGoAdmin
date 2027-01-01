@@ -126,12 +126,7 @@ begin
   Profissional.Endereco.Numero      := trim(edtNumero.Text);
   Profissional.Endereco.Complemento := trim(edtComplemento.Text);
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
-
-  case cbTipoAtendimento.ItemIndex of
-    0: Profissional.Atendimento := 'local';
-    1: Profissional.Atendimento := 'a_domicilio';
-    2: Profissional.Atendimento := 'ambos';
-  end;
+  Profissional.Atendimento          := TIPOS[cbTipoAtendimento.ItemIndex];
 
   if cbTipoAtendimento.ItemIndex > 0 then
     Profissional.RaioAtendimentoKm := tbRaioAtendimento.Position;
