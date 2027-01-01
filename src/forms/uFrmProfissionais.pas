@@ -139,9 +139,9 @@ begin
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
 
   if cbTipoAtendimento.ItemIndex >= 0 then
-    Profissional.Atendimento          := TIPOS[cbTipoAtendimento.ItemIndex]
+    Profissional.Atendimento := TIPOS[cbTipoAtendimento.ItemIndex]
   else
-    Profissional.Atendimento          := '';
+    Profissional.Atendimento := '';
 
   if cbTipoAtendimento.ItemIndex > 0 then
     Profissional.RaioAtendimentoKm := tbRaioAtendimento.Position
@@ -367,6 +367,7 @@ begin
   Profissional.Endereco.Estado      := '';
   Profissional.Endereco.Numero      := '';
   Profissional.Endereco.Referencia  := '';
+  Profissional.Atendimento          := '';
 
   edtNome.Text                      := '';
   edtEmail.Text                     := '';
@@ -380,6 +381,9 @@ begin
   edtComplemento.Text               := '';
   edtBairro.Text                    := '';
   tbRaioAtendimento.Position        := 10;
+  cbTipoAtendimento.ItemIndex       := 1;
+
+  atualizarCamposRaio;
 
   mmReferencia.Clear;
   mmBio.Clear;
