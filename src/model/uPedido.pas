@@ -15,6 +15,8 @@ type
       sCodigo: string;
       cPrecoCobrado: Currency;
     public
+      constructor Create();
+
       property Id: Int64 read iId write iId;
       property Categoria: TCategoria read Categoria write Categoria;
       property Profissional: TProfissional read Profissional write Profissional;
@@ -26,5 +28,12 @@ type
 
   end;
 implementation
+
+{ TPedido }
+
+constructor TPedido.Create;
+begin
+
+end;
 
 end.
