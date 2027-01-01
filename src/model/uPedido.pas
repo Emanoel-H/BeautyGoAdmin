@@ -41,7 +41,9 @@ end;
 
 destructor TPedido.Destroy;
 begin
-
+  Categoria.Free;
+  Profissional.Free;
+  ServicoOferecido.Free;
   inherited;
 end;
 
