@@ -397,7 +397,7 @@ begin
         sSQL := sSQL + 'AND profissionais.telefone ILIKE :telefone ';
 
       if (AEntidade.Atendimento <> '') then
-        sSQL := sSQL + 'AND profissionais.atendimento ILIKE :atendimento ';
+        sSQL := sSQL + 'AND profissionais.atendimento = CAST(:atendimento AS tipo_atendimento) ';
 
       sSQL := sSQL + 'ORDER BY profissionais.nome DESC';
 
