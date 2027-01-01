@@ -34,7 +34,9 @@ implementation
 
 constructor TPedido.Create;
 begin
-
+  Categoria        := TCategoria.Create;
+  Profissional     := TProfissional.Create;
+  ServicoOferecido := TServicoOferecido.Create;
 end;
 
 destructor TPedido.Destroy;
