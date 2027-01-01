@@ -44,7 +44,19 @@ begin
   if FDAO.Existe(ACliente) then
     raise Exception.Create('Este cliente possui pedidos vinculados e não pode ser excluído.');
 
-  FDAO.Deletar(ACliente);
+  FConexao.StartTransaction;
+  try
+    FDAO.Deletar(ACliente);
+    EnderecoService.Excluir(ACliente.Endereco);
+
+    FConexao.Commit;
+  except
+    on E: Exception do
+    begin
+      FConexao.Rollback;
+      raise;
+    end;
+  end;
 end;
 
 function TClienteService.Listar(ACliente: TCliente): TFDQuery;
