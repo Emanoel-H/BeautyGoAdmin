@@ -39,6 +39,7 @@ begin
   Categoria        := TCategoria.Create;
   Profissional     := TProfissional.Create;
   ServicoOferecido := TServicoOferecido.Create;
+  Cliente          := TCliente.Create;
 end;
 
 destructor TPedido.Destroy;
