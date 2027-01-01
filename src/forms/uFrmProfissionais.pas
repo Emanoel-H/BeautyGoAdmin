@@ -410,6 +410,7 @@ begin
   edtBairro.Text                    := Profissional.Endereco.Bairro;
   edtNumero.Text                    := Profissional.Endereco.Numero;
   edtComplemento.Text               := Profissional.Endereco.Complemento;
+  cbTipoAtendimento.ItemIndex       := IndexStr(Profissional.Atendimento, TIPOS);
   mmReferencia.Text                 := Profissional.Endereco.Referencia;
 end;
 
