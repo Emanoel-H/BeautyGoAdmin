@@ -10,7 +10,28 @@ type
     private
       FConexao: TFDConnection;
     public
+      constructor Create(AConexao: TFDConnection);
+
+      function Listar(AEntidade: TPedido): TFDQuery;
+      procedure AtualizarStatus(AEntidade: TPedido);
   end;
 implementation
+
+{ TPedidoDAO }
+
+procedure TPedidoDAO.AtualizarStatus(AEntidade: TPedido);
+begin
+
+end;
+
+constructor TPedidoDAO.Create(AConexao: TFDConnection);
+begin
+
+end;
+
+function TPedidoDAO.Listar(AEntidade: TPedido): TFDQuery;
+begin
+
+end;
 
 end.
