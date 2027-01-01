@@ -28,7 +28,8 @@ uses
   uEndereco in 'src\model\uEndereco.pas',
   uEnderecoDAO in 'src\dao\uEnderecoDAO.pas',
   uEnderecoService in 'src\services\uEnderecoService.pas',
-  uPedido in 'src\model\uPedido.pas';
+  uPedido in 'src\model\uPedido.pas',
+  uPedidoDAO in 'src\dao\uPedidoDAO.pas';
 
 {$R *.res}
 
