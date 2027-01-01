@@ -1,3 +1,10 @@
 ALTER TABLE pedidos ADD COLUMN IF NOT EXISTS code VARCHAR(10);
 
 ALTER TABLE pedidos ADD COLUMN preco_cobrado DECIMAL(10,2) NOT NULL;
+
+UPDATE pedidos p
+   SET code = to_char(CURRENT_DATE, 'YYMMDD') || lpad(n.rn::text, 4, '0')
+  FROM (SELECT id, row_number() OVER (ORDER BY id) AS rn
+          FROM pedidos
+         WHERE code IS NULL) n
+ WHERE c.id = n.id;
