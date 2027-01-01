@@ -137,10 +137,16 @@ begin
   Profissional.Endereco.Numero      := trim(edtNumero.Text);
   Profissional.Endereco.Complemento := trim(edtComplemento.Text);
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
-  Profissional.Atendimento          := TIPOS[cbTipoAtendimento.ItemIndex];
+
+  if cbTipoAtendimento.ItemIndex >= 0 then
+    Profissional.Atendimento          := TIPOS[cbTipoAtendimento.ItemIndex]
+  else
+    Profissional.Atendimento          := '';
 
   if cbTipoAtendimento.ItemIndex > 0 then
-    Profissional.RaioAtendimentoKm := tbRaioAtendimento.Position;
+    Profissional.RaioAtendimentoKm := tbRaioAtendimento.Position
+  else
+    Profissional.RaioAtendimentoKm := 0;
 
   try
     Profissional.Id := Service.Salvar(Profissional);
