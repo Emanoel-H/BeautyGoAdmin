@@ -15,7 +15,13 @@ type
       sCodigo: string;
       cPrecoCobrado: Currency;
     public
-      
+      property Id: Int64 read iId write iId;
+      property Categoria: TCategoria read Categoria write Categoria;
+      property Profissional: TProfissional read Profissional write Profissional;
+      property ServicoOferecido: TServicoOferecido read ServicoOferecido write ServicoOferecido;
+      property Codigo: string read sCodigo write sCodigo;
+      property Status: string read sStatus write sStatus;
+      property PrecoCobrado: Currency read cPrecoCobrado write cPrecoCobrado;
     public
 
   end;
