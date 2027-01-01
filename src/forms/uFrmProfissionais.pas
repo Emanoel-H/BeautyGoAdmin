@@ -90,7 +90,7 @@ type
 var
   frmProfissionaisRegistrar: TfrmProfissionaisRegistrar;
 const
-  TIPOS: array[0..2] of string = ('local', 'a_domicilio', 'ambos');
+  TIPOS_ATENDIMENTOS: array[0..2] of string = ('local', 'a_domicilio', 'ambos');
 
 implementation
 
@@ -139,7 +139,7 @@ begin
   Profissional.Endereco.Referencia  := trim(mmReferencia.Text);
 
   if cbTipoAtendimento.ItemIndex >= 0 then
-    Profissional.Atendimento := TIPOS[cbTipoAtendimento.ItemIndex]
+    Profissional.Atendimento := TIPOS_ATENDIMENTO[cbTipoAtendimento.ItemIndex]
   else
     Profissional.Atendimento := '';
 
@@ -426,8 +426,13 @@ begin
   edtBairro.Text                    := Profissional.Endereco.Bairro;
   edtNumero.Text                    := Profissional.Endereco.Numero;
   edtComplemento.Text               := Profissional.Endereco.Complemento;
-  cbTipoAtendimento.ItemIndex       := IndexStr(Profissional.Atendimento, TIPOS);
+  cbTipoAtendimento.ItemIndex       := IndexStr(Profissional.Atendimento, TIPOS_ATENDIMENTO);
   mmReferencia.Text                 := Profissional.Endereco.Referencia;
+
+  if cbTipoAtendimento.ItemIndex < 0 then
+    cbTipoAtendimento.ItemIndex := 1;
+
+  atualizarCamposRaio;
 end;
 
 procedure TfrmProfissionaisRegistrar.tbRaioAtendimentoChange(Sender: TObject);
