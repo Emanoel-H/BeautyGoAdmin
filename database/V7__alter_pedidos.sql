@@ -12,3 +12,5 @@ UPDATE pedidos p
 ALTER TABLE pedidos ALTER COLUMN code SET NOT NULL;
 
 CREATE UNIQUE INDEX IF NOT EXISTS uq_pedidos_code ON pedidos (code);
+
+DROP TRIGGER IF EXISTS trg_generate_pedidos_code ON pedidos;
