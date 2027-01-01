@@ -2,7 +2,7 @@ unit uPedido;
 
 interface
 uses
-  System.SysUtils, uCategoria, uServicoOferecido, uProfissional;
+  System.SysUtils, uCategoria, uServicoOferecido, uProfissional, uCliente;
 type
   TPedido = class
     private
@@ -10,6 +10,7 @@ type
       iId: Int64;
       Categoria: TCategoria;
       Profissional: TProfissional;
+      Cliente: TCliente;
       ServicoOferecido: TServicoOferecido;
       sStatus: string;
       sCodigo: string;
