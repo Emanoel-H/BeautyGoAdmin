@@ -288,8 +288,8 @@ object frmProfissionaisPesquisar: TfrmProfissionaisPesquisar
       DropDownCount = 3
       ItemIndex = 0
       TabOrder = 2
-      Text = 'No Local'
       Items.Strings = (
+        ''
         'No Local'
         'A Domic'#237'lio'
         'Ambos')
