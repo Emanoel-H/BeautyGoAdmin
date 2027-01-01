@@ -88,6 +88,8 @@ type
 
 var
   frmProfissionaisRegistrar: TfrmProfissionaisRegistrar;
+const
+  TIPOS: array[0..2] of string = ('local', 'a_domicilio', 'ambos');
 
 implementation
 
