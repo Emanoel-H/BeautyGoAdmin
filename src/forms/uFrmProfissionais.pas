@@ -81,6 +81,7 @@ type
     procedure estadoEdicao;
     procedure estadoPesquisar;
     procedure limparCampos;
+    procedure atualizarCamposRaio;
   public
     { Public declarations }
     procedure recebeProfissional(AProfissional: TProfissional);
@@ -99,6 +100,16 @@ uses
 {$R *.dfm}
 
 { TfrmProfissionaisRegistrar }
+
+procedure TfrmProfissionaisRegistrar.atualizarCamposRaio;
+var
+  bDomicilio: boolean;
+begin
+  bDomicilio                 := cbTipoAtendimento.ItemIndex <> 0;
+  lblRaioAtendimento.Visible := bDomicilio;
+  tbRaioAtendimento.Visible  := bDomicilio;
+  lblRaioValor.Visible       := bDomicilio;
+end;
 
 procedure TfrmProfissionaisRegistrar.btnAtualizarClick(Sender: TObject);
 begin
