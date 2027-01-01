@@ -47,6 +47,7 @@ begin
   Categoria.Free;
   Profissional.Free;
   ServicoOferecido.Free;
+  Cliente.Free;
   inherited;
 end;
 
