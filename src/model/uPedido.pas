@@ -28,6 +28,7 @@ type
       property Codigo: string read sCodigo write sCodigo;
       property Status: string read sStatus write sStatus;
       property PrecoCobrado: Currency read cPrecoCobrado write cPrecoCobrado;
+      property DataAgendamento: TDateTime read dataAgendamento write dataAgendamento;
     public
 
   end;
