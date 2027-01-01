@@ -231,12 +231,7 @@ end;
 
 procedure TfrmProfissionaisRegistrar.cbTipoAtendimentoChange(Sender: TObject);
 begin
-  if cbTipoAtendimento.ItemIndex <> 0 then
-  begin
-    lblRaioAtendimento.Visible := true;
-    tbRaioAtendimento.Visible  := true;
-    lblRaioValor.Visible       := true;
-  end;
+  atualizarCamposRaio;
 end;
 
 procedure TfrmProfissionaisRegistrar.cbxMostrarSenhaClick(Sender: TObject);
