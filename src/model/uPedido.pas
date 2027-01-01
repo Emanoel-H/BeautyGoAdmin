@@ -15,6 +15,7 @@ type
       sStatus: string;
       sCodigo: string;
       cPrecoCobrado: Currency;
+      dataAgendamento: TDateTime;
     public
       constructor Create();
       destructor Destroy; override;
