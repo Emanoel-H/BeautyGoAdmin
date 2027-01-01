@@ -10,3 +10,5 @@ UPDATE pedidos p
  WHERE c.id = n.id;
 
 ALTER TABLE pedidos ALTER COLUMN code SET NOT NULL;
+
+CREATE UNIQUE INDEX IF NOT EXISTS uq_pedidos_code ON pedidos (code);
