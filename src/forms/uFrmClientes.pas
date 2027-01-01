@@ -202,7 +202,7 @@ procedure TfrmClientesRegistrar.edtCEPExit(Sender: TObject);
 var
   sCep: string;
 begin
-  sCep := TRegEx.Replace(edtCep.Text, '/D', '');
+  sCep := TRegEx.Replace(edtCep.Text, '\D', '');
   if pnPrincipal.Enabled and (sCep.Length = 8) and (sCep <> Cliente.Endereco.Cep) then
     btnLocalizar.Click;
 end;
