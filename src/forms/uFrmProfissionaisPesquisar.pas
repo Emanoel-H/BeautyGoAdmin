@@ -203,9 +203,8 @@ end;
 
 procedure TfrmProfissionaisPesquisar.FormShow(Sender: TObject);
 begin
-  cbTipoAtendimento.ItemIndex := -1;
-  fdqProfissionais            := Service.Listar(Profissional);
-  cbTipoAtendimento.ItemIndex := 0;
+  fdqProfissionais := Service.Listar(Profissional);
+
 
   if fdqProfissionais.IsEmpty then
     Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
