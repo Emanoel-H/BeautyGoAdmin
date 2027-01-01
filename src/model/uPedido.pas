@@ -16,6 +16,7 @@ type
       cPrecoCobrado: Currency;
     public
       constructor Create();
+      destructor Destroy; override;
 
       property Id: Int64 read iId write iId;
       property Categoria: TCategoria read Categoria write Categoria;
@@ -34,6 +35,12 @@ implementation
 constructor TPedido.Create;
 begin
 
+end;
+
+destructor TPedido.Destroy;
+begin
+
+  inherited;
 end;
 
 end.
