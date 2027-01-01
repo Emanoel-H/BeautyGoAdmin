@@ -90,17 +90,18 @@ begin
 end;
 
 procedure TfrmProfissionaisPesquisar.btnPesquisarClick(Sender: TObject);
+const
+  TIPOS: array[0..3] of string = ('', 'local', 'a_domicilio', 'ambos');
 begin
-  Profissional.Nome   := edtNome.Text;
-  Profissional.Codigo := edtCodigo.Text;
+  Profissional.Nome        := edtNome.Text;
+  Profissional.Codigo      := edtCodigo.Text;
 
-  case cbTipoAtendimento.ItemIndex of
-    0: Profissional.Atendimento := 'local';
-    1: Profissional.Atendimento := 'a_domicilio';
-    2: Profissional.Atendimento := 'ambos';
-  end;
+  if cbTipoAtendimento.ItemIndex >= 0 then
+    Profissional.Atendimento := TIPOS[cbTipoAtendimento.ItemIndex]
+  else
+    Profissional.Atendimento := '';
 
-  fdqProfissionais    := Service.Listar(Profissional);
+  fdqProfissionais           := Service.Listar(Profissional);
 
   if fdqProfissionais.IsEmpty then
     Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
