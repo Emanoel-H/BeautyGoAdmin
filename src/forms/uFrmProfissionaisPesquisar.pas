@@ -205,7 +205,6 @@ procedure TfrmProfissionaisPesquisar.FormShow(Sender: TObject);
 begin
   fdqProfissionais := Service.Listar(Profissional);
 
-
   if fdqProfissionais.IsEmpty then
     Application.MessageBox('Não há registros na consulta!', 'Atenção!', MB_OK + MB_ICONWARNING);
 

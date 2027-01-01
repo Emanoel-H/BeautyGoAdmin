@@ -399,6 +399,7 @@ begin
   Profissional.Endereco.CodigoIBGE  := AProfissional.Endereco.CodigoIBGE;
   Profissional.Endereco.Referencia  := AProfissional.Endereco.Referencia;
   Profissional.RaioAtendimentoKm    := AProfissional.RaioAtendimentoKm;
+  Profissional.Atendimento          := AProfissional.Atendimento;
 
   edtNome.Text                      := Profissional.Nome;
   edtEmail.Text                     := Profissional.Email;
