@@ -96,6 +96,9 @@ begin
   if AProfissional.Telefone = '' then
     raise Exception.Create('O Profissional deve possuir um telefone!');
 
+  if AProfissional.Atendimento = '' then
+    raise Exception.Create('Informe o tipo de atendimento do Profissional!');
+
   if Length(AProfissional.Telefone) < 10 then
     raise Exception.Create('O número de telefone deve conter no mínimo 10 dígitos!');
 
