@@ -66,7 +66,7 @@ end;
 
 function TClienteService.Salvar(ACliente: TCliente): Int64;
 var
-  iClienteId, iEnderecoId: integer;
+  iClienteId, iEnderecoId: Int64;
 begin
   if ACliente.Nome = '' then
     raise Exception.Create('O Cliente deve possuir um nome!');
